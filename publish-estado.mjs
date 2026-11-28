@@ -251,6 +251,7 @@ const ROSTER = [
   { id: "creador", name: "Creador", task: "Diseño de Grok Bots" },
   { id: "auditor", name: "Auditor", task: "Auditoría de la flota" },
   { id: "rebalanceo", name: "Rebalanceo", task: "Simulación rebalanceo 50/50 EUR/BTC (Kraken)" },
+  { id: "juranconomista", name: "Juranconomista", task: "Economía personal" },
 ];
 const NO_PARTE = "Sin parte reciente en el tablero.";
 

@@ -385,7 +385,7 @@ const FLOORS = [
   { id:"julietas", name:"Julietas", n:"1", label:"Planta 1", theme:"boutique", sub:"PLANTA 1 · TALLER",
     zones:[ { id:"taller", name:"Taller", ids:["julieta","julietas-redes","julietas-pinterest","julietas-crecimiento"], o:[2.4, 2.4], cols:2, sx:2.7, sy:2.7, tint:"#d9707f", nosign:true } ] },
   { id:"mas", name:"Más", n:"+", label:"Anexo", theme:"annex", sub:"ANEXO · MADRID",
-    zones:[ { id:"anexo", name:"Anexo", ids:["sabueso","creador","auditor","rebalanceo"], o:[2.6, 3.0], cols:3, sx:2.8, sy:3.8, tint:"#9b6a3f", nosign:true, catchall:true } ] }
+    zones:[ { id:"anexo", name:"Anexo", ids:["sabueso","creador","auditor","rebalanceo","juranconomista"], o:[2.6, 3.0], cols:3, sx:2.8, sy:3.8, tint:"#9b6a3f", nosign:true, catchall:true } ] }
 ];
 const FLOOR_BY = {}, FLOOR_OF = {}, ZONE_OF = {};
 FLOORS.forEach(f => { FLOOR_BY[f.id] = f; f.zones.forEach(z => z.ids.forEach(id => { FLOOR_OF[id] = f.id; ZONE_OF[id] = z; })); });
@@ -414,7 +414,8 @@ const LOOK = {
   "tdd-comentarios":     { c:"#6b5ce7", sh:"cone" },
   "creador":             { c:"#b07cf0", sh:"pent" },
   "auditor":             { c:"#4a6d8c", sh:"diamond" },
-  "rebalanceo":          { c:"#c9a227", sh:"cylinder" }
+  "rebalanceo":          { c:"#c9a227", sh:"cylinder" },
+  "juranconomista":      { c:"#3b7f91", sh:"bars" }
 };
 const LEFTOVER = ["cone", "tri", "pent", "octa", "cube", "cylinder", "pyramid"];
 
