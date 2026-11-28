@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-28T21:56:02+01:00",
-  "sourceMtime": "2026-11-28T21:55:35+01:00",
+  "generatedAt": "2026-11-28T21:58:18+01:00",
+  "sourceMtime": "2026-11-28T21:57:54+01:00",
   "bots": [
     {
       "id": "dev",
@@ -612,5 +612,5 @@
       "text": "TDD E02 r02 publicado y verificado por oEmbed (autor The Die Decides, isUnlisted:false, una sola copia en el feed): . Salió el 17/11 a las 21:00:26 Europe/Madrid. Comentario de votación publicado y fijado por @TheDieDecides:"
     }
   ],
-  "contentHash": "8655276f"
+  "contentHash": "9eb139e8"
 }
