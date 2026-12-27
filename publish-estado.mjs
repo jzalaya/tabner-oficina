@@ -252,6 +252,10 @@ const ROSTER = [
   { id: "auditor", name: "Auditor", task: "Auditoría de la flota" },
   { id: "rebalanceo", name: "Rebalanceo", task: "Simulación rebalanceo 50/50 EUR/BTC (Kraken)" },
   { id: "juranconomista", name: "Juranconomista", task: "Economía personal" },
+  { id: "vision-directora", name: "Vision Directora", task: "Coordinación de Vision" },
+  { id: "vision-monetizacion", name: "Vision Monetización", task: "Modelo de negocio de Vision" },
+  { id: "vision-retencion", name: "Vision Retención", task: "Uso continuado de Vision" },
+  { id: "vision-diseno", name: "Vision Diseño", task: "Marca y diseño de Vision" },
 ];
 const NO_PARTE = "Sin parte reciente en el tablero.";
 
