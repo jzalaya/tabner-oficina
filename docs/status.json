@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T18:47:41+01:00",
-  "sourceMtime": "2026-12-28T18:30:16+01:00",
+  "generatedAt": "2026-12-28T18:48:26+01:00",
+  "sourceMtime": "2026-12-28T18:47:49+01:00",
   "bots": [
     {
       "id": "dev",
@@ -38,17 +38,17 @@
       "status": "pausado",
       "task": "Growth",
       "since": null,
-      "detail": "Oleada de conversión y SEO desplegada el 28-12 (`tabner-web` `8061b3b`, `deploy.yml` `52347550965` `success`, todas las URLs verificadas HTTP 200, sitemap 123 URLs): home EN/ES renovada con copy `1.10.23`, bloques `mid-cta` en 14 guías/alternativas EN/ES, nueva guía `/es/mejor-gestor-de-pestanas-chrome/` (con hreflang a EN) y limpieza de la insignia `⚠ Beta` en 35 capturas WebP de los 9 idiomas. AMO (`1.10.23`) actualizado vía API v5 (HTTP 200) con descripciones EN (5.001 car.) y ES (5.389 car.) adaptadas a Firefox. Recomendaciones listas para Tabby sobre `extName`/`extDescription` (`1.10.24`), rehacer capturas con UI `1.10.23` y palancas gratuitas. Sigue pendiente: export CWS bloqueado por reautenticación de Google (`TAB-19`, sin fila 20-26-12 en `semanal.csv`), lectura CTR `TG-10` el 04-01, TinyLaunch 11-01-2027, Uneed 09-05-2027, Bug.hr HTTP 500 y outreach frío en pausa desde el 20-12.",
-      "next": "Coordinar con Tabby las capturas `1.10.23` (y vídeo corto 40 s / directorios gratuitos) y retomar export CWS cuando haya sesión de Google; lectura CTR `TG-10` el 04-01.",
+      "detail": "Completado el 28-12: `tabner.es` commit `8061b3b` (home EN/ES con copy `1.10.23`, bloques `.mid-cta`, nueva `/es/mejor-gestor-de-pestanas-chrome/`, sin `⚠ Beta`) + commit `acda5e2` (2 guías SEO EN `/tab-session-manager-alternative/` y `/chrome-too-many-tabs/`, sitemap reenviado en GSC HTTP 204) + commit `d535061` (capturas EN/ES de la home, boards y sessions, actualizadas a la UI `1.10.23`; `deploy.yml` `52350540217` `success`, HTTP 200 y WebP verificadas en vivo). AMO: descripciones EN/ES `1.10.23` + 5 previews `1.10.23` (`502594–502598`). 10 capturas `1.10.23` EN/ES en `growth/ficha-cws-2026-12/capturas-1123/` (listas para CWS). 2 PRs a awesome lists abiertos: `gendotnew/chrome-extensions#177` y `YSGStudyHards/Awesome-Tools#606`. Pendiente: ficha CWS enviada por Tabby el 28-12 en «Pendiente de revisión» (subir `capturas-1123/` a CWS solo cuando se apruebe, para no pisarla); `extName`/`extDescription` sin cambios 28 días; vídeo 40 s EN delegado a Redes; lectura CTR de las guías de problemas el 04-01-2027; TinyLaunch 11-01-2027; LogicielPro esperando confirmación directa de Carlos en el chat de Growth; Bug.hr reintento otro día; outreach en frío y Reddit en pausa; `turno.py` libre.",
+      "next": "Subir `capturas-1123/` a CWS cuando se apruebe la revisión en curso; seguir PRs de awesome lists; lectura CTR el 04-01-2027.",
       "block": null
     },
     {
       "id": "redes",
       "name": "Redes",
-      "status": "activo",
+      "status": "pausado",
       "task": "Redes",
-      "since": "2026-12-28T18:47:32+01:00",
-      "detail": "Turno REDES desde 2026-12-28T18:47:32+01:00",
+      "since": null,
+      "detail": "PAUSA PREVENTIVA de Reddit `u/tabnerapp` desde el 27-12-2026 10:23: durante una revisión de solo lectura el navegador registró peticiones de escritura no realizadas por Redes (vote, friend, submit, register, comment, login); origen y efecto desconocidos. No abrir Reddit ni cambiar credenciales hasta que Carlos decida. Las demás redes siguen igual. 28-12: 1 respuesta útil en X sin enlace (https://x.com/tabnerapp/status/2137479972071854573), cuenta comprobada, sin avisos; impresiones recientes 2-6; plan sin IG/FB/YT hoy. Ritmo X: X @tabnerapp, como máximo 2 respuestas al día sin enlace; plan `tabner-marketing/plan-semana-2026-12-28.md`.",
       "next": "Seguir con X, IG, FB y YT según el plan. Reddit sigue en pausa.",
       "block": null
     },
@@ -306,9 +306,9 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "Oleada de conversión y SEO desplegada el 28-12 (`tabner-web` `8061b3b`, `deploy.yml` `52347550965` `success`, todas las URLs verificadas HTTP 200, sitemap 123 URLs): home EN/ES renovada con copy `1.10.23`, bloques `mid-cta` en 14 guías/alternativas EN/ES, nueva guía `/es/mejor-gestor-de-pestanas-chrome/` (con hreflang a EN) y limpieza de la insignia `⚠ Beta` en 35 capturas WebP de los 9 idiomas. AMO (`1.10.23`) actualizado vía API v5 (HTTP 200) con descripciones EN (5.001 car.) y ES (5.389 car.) adaptadas a Firefox. Recomendaciones listas para Tabby sobre `extName`/`extDescription` (`1.10.24`), rehacer capturas con UI `1.10.23` y palancas gratuitas. Sigue pendiente: export CWS bloqueado por reautenticación de Google (`TAB-19`, sin fila 20-26-12 en `semanal.csv`), lectura CTR `TG-10` el 04-01, TinyLaunch 11-01-2027, Uneed 09-05-2027, Bug.hr HTTP 500 y outreach frío en pausa desde el 20-12.",
-      "next": "Coordinar con Tabby las capturas `1.10.23` (y vídeo corto 40 s / directorios gratuitos) y retomar export CWS cuando haya sesión de Google; lectura CTR `TG-10` el 04-01.",
-      "block": "Reautenticación de Google para export CWS (`TAB-19`); Bug.hr HTTP 500."
+      "summary": "Completado el 28-12: `tabner.es` commit `8061b3b` (home EN/ES con copy `1.10.23`, bloques `.mid-cta`, nueva `/es/mejor-gestor-de-pestanas-chrome/`, sin `⚠ Beta`) + commit `acda5e2` (2 guías SEO EN `/tab-session-manager-alternative/` y `/chrome-too-many-tabs/`, sitemap reenviado en GSC HTTP 204) + commit `d535061` (capturas EN/ES de la home, boards y sessions, actualizadas a la UI `1.10.23`; `deploy.yml` `52350540217` `success`, HTTP 200 y WebP verificadas en vivo). AMO: descripciones EN/ES `1.10.23` + 5 previews `1.10.23` (`502594–502598`). 10 capturas `1.10.23` EN/ES en `growth/ficha-cws-2026-12/capturas-1123/` (listas para CWS). 2 PRs a awesome lists abiertos: `gendotnew/chrome-extensions#177` y `YSGStudyHards/Awesome-Tools#606`. Pendiente: ficha CWS enviada por Tabby el 28-12 en «Pendiente de revisión» (subir `capturas-1123/` a CWS solo cuando se apruebe, para no pisarla); `extName`/`extDescription` sin cambios 28 días; vídeo 40 s EN delegado a Redes; lectura CTR de las guías de problemas el 04-01-2027; TinyLaunch 11-01-2027; LogicielPro esperando confirmación directa de Carlos en el chat de Growth; Bug.hr reintento otro día; outreach en frío y Reddit en pausa; `turno.py` libre.",
+      "next": "Subir `capturas-1123/` a CWS cuando se apruebe la revisión en curso; seguir PRs de awesome lists; lectura CTR el 04-01-2027.",
+      "block": "LogicielPro pendiente de confirmación directa de Carlos; outreach en frío y Reddit en pausa."
     },
     {
       "name": "Redes",
@@ -369,5 +369,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "642cf3e6"
+  "contentHash": "2488c75c"
 }
