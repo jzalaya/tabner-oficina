@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T18:37:55+01:00",
+  "generatedAt": "2026-12-28T18:47:41+01:00",
   "sourceMtime": "2026-12-28T18:30:16+01:00",
   "bots": [
     {
@@ -45,10 +45,10 @@
     {
       "id": "redes",
       "name": "Redes",
-      "status": "pausado",
+      "status": "activo",
       "task": "Redes",
-      "since": null,
-      "detail": "PAUSA PREVENTIVA de Reddit `u/tabnerapp` desde el 27-12-2026 10:23: durante una revisión de solo lectura el navegador registró peticiones de escritura no realizadas por Redes (vote, friend, submit, register, comment, login); origen y efecto desconocidos. No abrir Reddit ni cambiar credenciales hasta que Carlos decida. Las demás redes siguen igual. 28-12: 1 respuesta útil en X sin enlace (https://x.com/tabnerapp/status/2137479972071854573), cuenta comprobada, sin avisos; impresiones recientes 2-6; plan sin IG/FB/YT hoy. Ritmo X: X @tabnerapp, como máximo 2 respuestas al día sin enlace; plan `tabner-marketing/plan-semana-2026-12-28.md`.",
+      "since": "2026-12-28T18:47:32+01:00",
+      "detail": "Turno REDES desde 2026-12-28T18:47:32+01:00",
       "next": "Seguir con X, IG, FB y YT según el plan. Reddit sigue en pausa.",
       "block": null
     },
@@ -369,5 +369,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "bc24f3f0"
+  "contentHash": "642cf3e6"
 }
