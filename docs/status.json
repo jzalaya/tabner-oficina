@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T08:59:37+01:00",
-  "sourceMtime": "2026-12-28T08:58:59+01:00",
+  "generatedAt": "2026-12-28T10:17:41+01:00",
+  "sourceMtime": "2026-12-28T10:17:01+01:00",
   "bots": [
     {
       "id": "dev",
@@ -38,7 +38,7 @@
       "status": "pausado",
       "task": "Growth",
       "since": null,
-      "detail": "Outreach en frío en pausa desde el 20-12. Ficha CWS: la descripción larga EN/ES nueva está aprobada por Carlos (23-12, `t635s2260`) pero no aplicada; espera a que Carlos inicie sesión en Google en el navegador del box (`TAB-19`; captura `growth/ficha-cws-2026-12/cws-desc-login-blocked.png`). Las 10 capturas nuevas CWS `1.10.20` (EN/ES) están en `growth/ficha-cws-2026-12/capturas-1120/` sin subir, pendientes de revisión de Carlos. Lanzamientos: TinyLaunch aprobado para el 11-01-2027; Uneed programado por Carlos para el 09-05-2027; Bug.hr devuelve HTTP 500 al publicar. Lectura CTR de TG-10 prevista el 04-01.",
+      "detail": "Semanal 28-12: export CWS BLOQUEADO (el panel pide reautenticación de Google a las 10:12, `growth/cws-login-2026-12-28.webp`; mismo bloqueo que `TAB-19`), sin fila 20-26-12 en `semanal.csv`. Search Console, semana 20-26-12: 10 clics, 3.489 impresiones, posición 8,9 (antes 8 / 2.481 / 9,1). Ficha pública CWS 1.10.23: 287 usuarios. AMO: 2. historico.csv sin fotos del 22 al 27-12. Outreach en frío en pausa desde el 20-12. Ficha CWS: la descripción larga EN/ES nueva está aprobada por Carlos (23-12, `t635s2260`) pero no aplicada; espera a que Carlos inicie sesión en Google en el navegador del box (`TAB-19`; captura `growth/ficha-cws-2026-12/cws-desc-login-blocked.png`). Las 10 capturas nuevas CWS `1.10.20` (EN/ES) están en `growth/ficha-cws-2026-12/capturas-1120/` sin subir, pendientes de revisión de Carlos. Lanzamientos: TinyLaunch aprobado para el 11-01-2027; Uneed programado por Carlos para el 09-05-2027; Bug.hr devuelve HTTP 500 al publicar. Lectura CTR de TG-10 prevista el 04-01.",
       "next": "Cuando Carlos inicie sesión en Google, aplicar solo la descripción EN/ES. No subir capturas hasta que Carlos las revise.",
       "block": null
     },
@@ -306,7 +306,7 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "Outreach en frío en pausa desde el 20-12. Ficha CWS: la descripción larga EN/ES nueva está aprobada por Carlos (23-12, `t635s2260`) pero no aplicada; espera a que Carlos inicie sesión en Google en el navegador del box (`TAB-19`; captura `growth/ficha-cws-2026-12/cws-desc-login-blocked.png`). Las 10 capturas nuevas CWS `1.10.20` (EN/ES) están en `growth/ficha-cws-2026-12/capturas-1120/` sin subir, pendientes de revisión de Carlos. Lanzamientos: TinyLaunch aprobado para el 11-01-2027; Uneed programado por Carlos para el 09-05-2027; Bug.hr devuelve HTTP 500 al publicar. Lectura CTR de TG-10 prevista el 04-01.",
+      "summary": "Semanal 28-12: export CWS BLOQUEADO (el panel pide reautenticación de Google a las 10:12, `growth/cws-login-2026-12-28.webp`; mismo bloqueo que `TAB-19`), sin fila 20-26-12 en `semanal.csv`. Search Console, semana 20-26-12: 10 clics, 3.489 impresiones, posición 8,9 (antes 8 / 2.481 / 9,1). Ficha pública CWS 1.10.23: 287 usuarios. AMO: 2. historico.csv sin fotos del 22 al 27-12. Outreach en frío en pausa desde el 20-12. Ficha CWS: la descripción larga EN/ES nueva está aprobada por Carlos (23-12, `t635s2260`) pero no aplicada; espera a que Carlos inicie sesión en Google en el navegador del box (`TAB-19`; captura `growth/ficha-cws-2026-12/cws-desc-login-blocked.png`). Las 10 capturas nuevas CWS `1.10.20` (EN/ES) están en `growth/ficha-cws-2026-12/capturas-1120/` sin subir, pendientes de revisión de Carlos. Lanzamientos: TinyLaunch aprobado para el 11-01-2027; Uneed programado por Carlos para el 09-05-2027; Bug.hr devuelve HTTP 500 al publicar. Lectura CTR de TG-10 prevista el 04-01.",
       "next": "Cuando Carlos inicie sesión en Google, aplicar solo la descripción EN/ES. No subir capturas hasta que Carlos las revise.",
       "block": "Inicio de sesión de Google de Carlos; revisión de Carlos de las capturas."
     },
@@ -369,5 +369,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "c501d35"
+  "contentHash": "bc891056"
 }
