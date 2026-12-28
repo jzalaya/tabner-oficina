@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T08:28:59+01:00",
-  "sourceMtime": "2026-12-28T08:28:58+01:00",
+  "generatedAt": "2026-12-28T08:37:59+01:00",
+  "sourceMtime": "2026-12-28T08:37:28+01:00",
   "bots": [
     {
       "id": "dev",
@@ -8,8 +8,8 @@
       "status": "pausado",
       "task": "Tabner Dev",
       "since": null,
-      "detail": "Libre. `1.10.23` cerrada en git el 26-12-2026 09:11 CET (`dev/1123` `91041ca531d1`, `origin/main` `051357fb602d`, tag anotado `v1.10.23` `e1e1f763a76e`). `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline de la `1.10.24`. Sin unidad nueva hasta definir el alcance de la `1.10.24`. Pendiente suyo (decisión de Carlos del 28-12): ampliar el borrado automático de perfiles al final de cada lote para que cubra también `ffperf-*` y `*-ext`, además de `*-prof`.",
-      "next": "Esperar el alcance de la `1.10.24`. Hacer el cambio del borrado automático de `ffperf-*` y `*-ext` cuando encaje.",
+      "detail": "Libre. `1.10.23` cerrada en git el 26-12-2026 09:11 CET (`dev/1123` `91041ca531d1`, `origin/main` `051357fb602d`, tag anotado `v1.10.23` `e1e1f763a76e`). `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline de la `1.10.24`. Hecho el 28-12-2026 (decisión de Carlos `t80s478`, `DECISIONES.md` `ea95905`): el borrado automático al final de cada lote de `f4m1` cubre `ffperf-*`, `*-ext` y `*-prof`, solo los perfiles que creó el propio lote, después de cerrar el navegador y guardar los resultados, también si el lote falla. Cambiado en `ffqa/scripts/ffperf-e3e-v5.py`, `v6`, `v7`, `ffqa/scripts-qa-lagff/lag-check-ff.py`, `ffqa/scripts/e2lib.py` y `cr/scripts/e2lib.py` y sus copias `scripts-qa-fc4f704` y `scripts-qa-lag` (en Chromium el borrado pasa de `close()` al final del proceso). Pruebas sintéticas: 63 comprobaciones, 0 fallos. Log `dev/limpieza-f4m1-2026-12-28/verificacion.log`. Sin unidad nueva hasta definir el alcance de la `1.10.24`.",
+      "next": "Esperar el alcance de la `1.10.24`.",
       "block": null
     },
     {
@@ -262,8 +262,8 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "Libre. `1.10.23` cerrada en git el 26-12-2026 09:11 CET (`dev/1123` `91041ca531d1`, `origin/main` `051357fb602d`, tag anotado `v1.10.23` `e1e1f763a76e`). `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline de la `1.10.24`. Sin unidad nueva hasta definir el alcance de la `1.10.24`. Pendiente suyo (decisión de Carlos del 28-12): ampliar el borrado automático de perfiles al final de cada lote para que cubra también `ffperf-*` y `*-ext`, además de `*-prof`.",
-      "next": "Esperar el alcance de la `1.10.24`. Hacer el cambio del borrado automático de `ffperf-*` y `*-ext` cuando encaje.",
+      "summary": "Libre. `1.10.23` cerrada en git el 26-12-2026 09:11 CET (`dev/1123` `91041ca531d1`, `origin/main` `051357fb602d`, tag anotado `v1.10.23` `e1e1f763a76e`). `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline de la `1.10.24`. Hecho el 28-12-2026 (decisión de Carlos `t80s478`, `DECISIONES.md` `ea95905`): el borrado automático al final de cada lote de `f4m1` cubre `ffperf-*`, `*-ext` y `*-prof`, solo los perfiles que creó el propio lote, después de cerrar el navegador y guardar los resultados, también si el lote falla. Cambiado en `ffqa/scripts/ffperf-e3e-v5.py`, `v6`, `v7`, `ffqa/scripts-qa-lagff/lag-check-ff.py`, `ffqa/scripts/e2lib.py` y `cr/scripts/e2lib.py` y sus copias `scripts-qa-fc4f704` y `scripts-qa-lag` (en Chromium el borrado pasa de `close()` al final del proceso). Pruebas sintéticas: 63 comprobaciones, 0 fallos. Log `dev/limpieza-f4m1-2026-12-28/verificacion.log`. Sin unidad nueva hasta definir el alcance de la `1.10.24`.",
+      "next": "Esperar el alcance de la `1.10.24`.",
       "block": "Alcance de la `1.10.24` sin definir."
     },
     {
@@ -369,5 +369,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "635f7383"
+  "contentHash": "3c03fc96"
 }
