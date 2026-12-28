@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:14:21+01:00",
+  "generatedAt": "2026-12-29T00:15:06+01:00",
   "sourceMtime": "2026-12-28T19:58:30+01:00",
   "bots": [
     {
@@ -37,8 +37,8 @@
       "name": "Growth",
       "status": "activo",
       "task": "Growth",
-      "since": "2026-12-29T00:14:04+01:00",
-      "detail": "Turno GROWTH desde 2026-12-29T00:14:04+01:00",
+      "since": null,
+      "detail": "Completado el 28-12: `tabner.es` commit `8061b3b` (home EN/ES con copy `1.10.23`, bloques `.mid-cta`, nueva `/es/mejor-gestor-de-pestanas-chrome/`, sin `⚠ Beta`) + commit `acda5e2` (2 guías SEO EN `/tab-session-manager-alternative/` y `/chrome-too-many-tabs/`, sitemap reenviado en GSC HTTP 204) + commit `d535061` (capturas EN/ES de la home, boards y sessions, actualizadas a la UI `1.10.23`; `deploy.yml` `52350540217` `success`, HTTP 200 y WebP verificadas en vivo). AMO: descripciones EN/ES `1.10.23` + 5 previews `1.10.23` (`502594–502598`). 10 capturas `1.10.23` EN/ES en `growth/ficha-cws-2026-12/capturas-1123/`. Vídeo promocional v3 (https://youtu.be/Y0rycABE5UM) desplegado en `tabner.es` EN/ES (`tabner-web` `9f913f9`, `deploy.yml` `52362812186` `success`): sección «See Tabner in 40 seconds» / «Mira Tabner en 40 segundos» tras el hero, facade ligera con póster WebP local de 12 KB y `youtube-nocookie.com` solo al clic. Ambos (10 capturas `1.10.23` + vídeo https://youtu.be/Y0rycABE5UM) quedan listos para subir a la ficha CWS en cuanto se apruebe la revisión en curso. 2 PRs a awesome lists abiertos: `gendotnew/chrome-extensions#177` y `YSGStudyHards/Awesome-Tools#606`. Pendiente: ficha CWS enviada por Tabby el 28-12 en «Pendiente de revisión» (subir `capturas-1123/` a CWS solo cuando se apruebe, para no pisarla); `extName`/`extDescription` sin cambios 28 días; vídeo 40 s EN publicado por Redes en YouTube e integrado en tabner.es; lectura CTR de las guías de problemas el 04-01-2027; TinyLaunch 11-01-2027; LogicielPro esperando confirmación directa de Carlos en el chat de Growth; Bug.hr reintento otro día; outreach en frío y Reddit en pausa; `turno.py` libre.",
       "next": "Subir `capturas-1123/` y el vídeo https://youtu.be/Y0rycABE5UM a CWS cuando se apruebe la revisión en curso; seguir PRs de awesome lists; lectura CTR el 04-01-2027.",
       "block": null
     },
@@ -369,5 +369,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "78887eef"
+  "contentHash": "fd8b8105"
 }
