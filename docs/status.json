@@ -1,65 +1,65 @@
 {
-  "generatedAt": "2026-12-27T16:37:02+01:00",
-  "sourceMtime": "2026-12-27T10:23:55+01:00",
+  "generatedAt": "2026-12-28T08:28:59+01:00",
+  "sourceMtime": "2026-12-28T08:28:58+01:00",
   "bots": [
     {
       "id": "dev",
       "name": "Dev",
-      "status": "activo",
-      "task": "Tabby",
+      "status": "pausado",
+      "task": "Tabner Dev",
       "since": null,
-      "detail": "Verificado en vivo `2026-12-25 08:52 CET`: **CWS `PUBLISHED 1.10.22`**, **AMO `public` `1.10.22` (`id 6921421`)** (`fuentes=sí`, `notas_en=sí`, `notas_es=sí`, `revisor=sí`). Encargado a Tabner Dev cerrar `dev/1122` (`4987030c5e0e`, con `qa/1.10.22.md` `0463926772c5`) → `main` (`--no-ff`) + tag anotado `v1.10.22` sin `--force` y sin tocar `dev/1123`. Tras confirmación de Dev, avisar a QA para limpieza de perfiles `1.10.22` (`DECISIONES` `d0b94d4`). `1.10.23` (`dev/1123`) sigue en curso en paralelo. `TAB-19` esperando login Google de Carlos en caja.",
-      "next": "2026-12-25 08:52",
+      "detail": "Libre. `1.10.23` cerrada en git el 26-12-2026 09:11 CET (`dev/1123` `91041ca531d1`, `origin/main` `051357fb602d`, tag anotado `v1.10.23` `e1e1f763a76e`). `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline de la `1.10.24`. Sin unidad nueva hasta definir el alcance de la `1.10.24`. Pendiente suyo (decisión de Carlos del 28-12): ampliar el borrado automático de perfiles al final de cada lote para que cubra también `ffperf-*` y `*-ext`, además de `*-prof`.",
+      "next": "Esperar el alcance de la `1.10.24`. Hacer el cambio del borrado automático de `ffperf-*` y `*-ext` cuando encaje.",
       "block": null
     },
     {
       "id": "qa",
       "name": "QA",
       "status": "pausado",
-      "task": "Cerrojo de pruebas (`turno.py` V3)",
+      "task": "Tabner QA",
       "since": null,
-      "detail": "Turno libre.",
-      "next": "Sigue para la cola técnica Dev/QA/UX y las pruebas manuales. El flock de `/workspace/locks/` solo cubre Claude, el buzón cuando lo usa el lanzador, y las tiendas. No borrar locks por edad ni liberar un proceso vivo.",
+      "detail": "Sin versión candidata. Último veredicto: `1.10.23` r10 (`3ac96610a54c`) APROBADO, versión APTA, el 26-12-2026 04:18 CET (`qa/1.10.23.md`). `turno.py ver`: libre.",
+      "next": "Esperar la próxima entrega de Dev de la `1.10.24`.",
       "block": null
     },
     {
       "id": "ux",
       "name": "UX",
       "status": "pausado",
-      "task": "Cerrojo de pruebas (`turno.py` V3)",
+      "task": "Tabner UX",
       "since": null,
-      "detail": "Turno libre.",
-      "next": "Sigue para la cola técnica Dev/QA/UX y las pruebas manuales. El flock de `/workspace/locks/` solo cubre Claude, el buzón cuando lo usa el lanzador, y las tiendas. No borrar locks por edad ni liberar un proceso vivo.",
+      "detail": "Sin encargo en marcha. Última entrega: paquete de criterio y textos de la `1.10.23` (24-12 22:58). La ronda UX semanal toca el martes 29-12.",
+      "next": "Ronda semanal del 29-12; criterio de la `1.10.24` cuando se defina su alcance.",
       "block": null
     },
     {
       "id": "growth",
       "name": "Growth",
-      "status": "bloqueado",
-      "task": "Product Hunt",
+      "status": "pausado",
+      "task": "Growth",
       "since": null,
-      "detail": "Carlos se registró el 9-11. Perfil maker [@carlosjurado](https://www.producthunt.com/@carlosjurado): nombre Carlos Jurado Zalaya, titular «Maker of Tabner, a free tab manager», about, web tabner.es, X @tabnerapp y LinkedIn https://es.linkedin.com/in/carlosjzalaya. Avatar aún no subido (sigue la C; el selector de Product Hunt no abre desde el box). Lanzamiento aplazado sin fecha pública. Self-hunt gratuito.",
-      "next": "Coordinar con Carlos antes de programar el lanzamiento. Foto opcional (Carlos dijo que le da igual).",
-      "block": "Hace falta una fecha nueva."
+      "detail": "Outreach en frío en pausa desde el 20-12. Ficha CWS: la descripción larga EN/ES nueva está aprobada por Carlos (23-12, `t635s2260`) pero no aplicada; espera a que Carlos inicie sesión en Google en el navegador del box (`TAB-19`; captura `growth/ficha-cws-2026-12/cws-desc-login-blocked.png`). Las 10 capturas nuevas CWS `1.10.20` (EN/ES) están en `growth/ficha-cws-2026-12/capturas-1120/` sin subir, pendientes de revisión de Carlos. Lanzamientos: TinyLaunch aprobado para el 11-01-2027; Uneed programado por Carlos para el 09-05-2027; Bug.hr devuelve HTTP 500 al publicar. Lectura CTR de TG-10 prevista el 04-01.",
+      "next": "Cuando Carlos inicie sesión en Google, aplicar solo la descripción EN/ES. No subir capturas hasta que Carlos las revise.",
+      "block": null
     },
     {
       "id": "redes",
       "name": "Redes",
       "status": "pausado",
-      "task": "Contenido diario / Facebook",
+      "task": "Redes",
       "since": null,
-      "detail": "**28-11 12:07 Madrid: X @tabnerapp desbloqueada (lectura del perfil OK; primera respuesta publicada sin errores: https://x.com/tabnerapp/status/2126634025724854641). Carlos autoriza en el chat de Redes publicar en X sin pedir permiso ni borrador. X: 2 respuestas sin enlace desde el navegador con @tabnerapp comprobada, separadas 32 min: @_therealtk (Safari le cerró las pestañas) https://x.com/tabnerapp/status/2133131176428851259 y @vonleight (200 pestañas abiertas) https://x.com/tabnerapp/status/2133139271972487339; sin avisos ni captchas. Impresiones API (16-12 ~10:25): post propio con vídeo recover-tabs-en (15-12) 5; respuesta 15-12 6; 14-12 2 y 6; 13-12 11 y 4; 12-12 3 y 4; 0 seguidores; 60 posts. Sigue limitada (1-11); revisión de 48 h del post con vídeo el 17-12. 15-12 (rutina, apunte hecho el 16-12 porque la rutina del 15-12 no llegó a escribir ESTADO): Reel recover-tabs-en en IG https://www.instagram.com/reel/Dg9tcykoqk6/ y en la Página https://www.facebook.com/reel/1485018447059714; Short https://youtube.com/shorts/IpTLFCdsLyg (1080x1920, cropdetect OK); X: post propio con vídeo https://x.com/tabnerapp/status/2132771423836111338 y 1 respuesta https://x.com/tabnerapp/status/2132772182413763002 (1/2). 14-12 (rutina ~10:20-10:55 Madrid): sin vídeo ni carrusel (lunes, según el plan del 14-12). X: 2 respuestas sin enlace desde el navegador con @tabnerapp comprobada, separadas 32 min: @bansky (Safari del iPhone le borró todas las pestañas; mantener pulsado + para Pestañas cerradas recientemente, Historial, iCloud) https://x.com/tabnerapp/status/2132405876065800438 y @redbluerockss (va a resetear el móvil y perderá las pestañas; Añadir marcadores para N pestañas en Safari con iCloud) https://x.com/tabnerapp/status/2132413998985519258; sin avisos ni captchas. Impresiones API: 13-12 3 y 4; 12-12 4 y 3; 11-12 1; 10-12 2; 9-12 3; 8-12 3; 7-12 2 y 2; 0 menciones; 0 seguidores; 56 posts. Sigue muy limitada (1-4). 13-12 (rutina ~10:15-10:50 Madrid): sin vídeo ni carrusel (domingo, según el plan). X: 2 respuestas sin enlace desde el navegador con @tabnerapp comprobada, separadas 32 min: @celestlias_ (cerró todas las pestañas sin querer; Ctrl+Shift+T, Cerradas recientemente) https://x.com/tabnerapp/status/2132042333965459847 y @Madddddyyyy00 (perdió 20 pestañas con una actualización forzada; Ctrl+Shift+D, Continuar donde lo dejaste) https://x.com/tabnerapp/status/2132050338039599238; sin avisos ni captchas. Impresiones API: 12-12 1 y 1; 11-12 1; 10-12 2; 9-12 3; 8-12 3; 7-12 2 y 2; 0 menciones; 0 seguidores; 54 posts. Ya no hay 0, pero la visibilidad sigue muy limitada: propuesta a Tabby en el plan nuevo. Revisión semanal y plan del 14-12 en tabner-marketing/plan-semana-2026-12-14.md (copia en redes/). 12-12 (rutina ~10:25-10:45 Madrid): sin vídeo (el plan no tiene pieza el sábado) ni carrusel. X: 2 respuestas sin enlace desde el navegador con @tabnerapp comprobada, separadas: @chiikawayuu_ (Chrome le cerró todas las pestañas; Ctrl+Shift+T, Cerradas recientemente, Continuar donde lo dejaste) https://x.com/tabnerapp/status/2131682141847327131 y @rehteleic (Firefox le cerró las pestañas; Ctrl+Shift+T, Restaurar sesión anterior, sessionstore-backups) https://x.com/tabnerapp/status/2131683127034871926; sin avisos ni captchas. Impresiones API de los últimos posts: 1-3 cada uno (11-12: 1; 10-12: 2; 9-12: 3; 8-12: 3): la visibilidad sigue muy limitada (revisión el 13-12). 11-12 (rutina ~10:20-11:00 Madrid): tutorial save-session-en (9:16 1080x1920 verificado con ffprobe y cropdetect) en [YouTube](https://youtube.com/shorts/8fQxgb3uCak) (canal Tabner), [Reel IG](https://www.instagram.com/reel/DgzZg9mo4Nk/) y [Reel Página FB Tabner](https://www.facebook.com/reel/1720887326136529), cada uno por separado, sin vincular ni promocionar; X: 1 respuesta sin enlace desde el navegador con @tabnerapp comprobada (@bbdunni, cerró todas las pestañas: guardarlas antes en una carpeta de marcadores con Ctrl+Shift+D): https://x.com/tabnerapp/status/2131319841680441482; 1/2 hoy. Impresiones: 10-12 2, 9-12 3, 8-12 3, 7-12 2 y 2, 1-12 3, 29-11 0; 0 menciones. 10-12 (rutina ~10:25 Madrid): sin vídeo ni carrusel (según el plan; tutorial save-session-en mañana 11-12). X: 1 respuesta sin enlace desde el navegador con @tabnerapp comprobada (@099rw_, cerró Firefox y perdió las pestañas: Restaurar sesión anterior, Ctrl+Shift+N, abrir ventanas y pestañas anteriores): https://x.com/tabnerapp/status/2130957290824237439; 1/2 hoy (sin segundo hilo adecuado). Impresiones: 9-12 2, 8-12 3, 7-12 2 y 2, 1-12 3, anteriores 0; 0 seguidores; 50 posts; 0 menciones. foto 1: https://www.facebook.com/photo/?fbid=122116693995550689&set=pcb.122116694427550689), sin vincular ni promocionar. X: 1 respuesta sin enlace desde el navegador con @tabnerapp comprobada (@simar_nathan, perdió las pestañas al reiniciar): https://x.com/tabnerapp/status/2130593552522682555; 1/2 hoy (no había un segundo hilo adecuado). Impresiones: 9-12 2, 8-12 3, 7-12 2 y 2, 1-12 3, 28 y 29-11 0; 0 menciones. 8-12 (rutina ~10:40 Madrid): sin vídeo ni carrusel (según el plan; tutorial save-session-en el viernes 11-12, carrusel el 9-12). X: 1 respuesta sin enlace publicada desde el navegador con @tabnerapp comprobada (@auroratvf, el gato le cerró las pestañas): https://x.com/tabnerapp/status/2130231110265442639; 1/2 hoy. Impresiones: las dos del 7-12 tienen 2 y 1, la del 1-12 tiene 3, el resto 0 (algo se mueve, pero sigue muy baja); 0 seguidores; 48 posts; 0 menciones. 7-12 (rutina ~10:30 Madrid): sin vídeo ni carrusel (según el plan del 7-12). X sin publicar (la rutina no publica); 1 respuesta sin enlace preparada (2129661160811319417 @MashinaniMedic, su sobrino le cerró las pestañas de Safari); 0 menciones; las 10 últimas de @tabnerapp (14-11 a 1-12) siguen con 0 impresiones; 0 seguidores; 46 posts. IG sigue en pausa (suspensión del 3-12). 6-12 (rutina ~10:40 Madrid): sin vídeo ni carrusel (domingo, según el plan). X sin publicar (la rutina no publica); 1 respuesta sin enlace preparada (2129400827253293126 @HowDoIStan); 0 menciones; las 10 últimas de @tabnerapp siguen con 0 impresiones; 0 seguidores; 46 posts. Revisión semanal y plan del 7-12 en tabner-marketing/plan-semana-2026-12-07.md. 5-12 (rutina ~10:40 Madrid): X sin publicar (la rutina no publica); 2 respuestas sin enlace preparadas (2128841134856130641 @notjaygardiner, Chrome le borró las pestañas; 2128982253653102927 @horn_shain, se le cerraron las del móvil); 0 menciones; las 10 últimas de @tabnerapp (14-11 a 1-12) siguen con 0 impresiones; 0 seguidores; 46 posts. 4-12 (rutina ~10:40 Madrid): X sin publicar (la rutina no publica); 1 respuesta sin enlace preparada (2128293070219493739, @saninixo, el portátil cerró las pestañas y perdió un ensayo); 0 menciones; las 10 últimas respuestas de @tabnerapp (14-11 a 1-12) siguen con 0 impresiones; 0 seguidores; 46 posts. 3-12 (rutina): X sin publicar (la rutina no publica); 2 respuestas sin enlace preparadas (2128304639875620975, 2128114443011960839); todas las respuestas desde el 15-11 siguen con 0 impresiones; 0 seguidores. 13-11 (rutina ~10:00 Madrid): Short «POV : 87 onglets» FR (9:16 verificado con ffprobe y cropdetect) en [YouTube](https://youtube.com/shorts/M2sDlH_K0p8) (canal Tabner; el navegador de Studio estaba en «Luck is Math», cambiado a Tabner desde youtube.com/channel_switcher y se queda en Tabner); [Reel IG](https://www.instagram.com/reel/DfrQ8G8okNY/) y [Reel Página FB Tabner](https://www.facebook.com/reel/1798198748168250/), sin promoción. X: 0 menciones nuevas y 0 respuestas (la API sigue sin permiso de escritura). Reddit: ver fila u/tabnerapp. FB sin vincular a IG.",
-      "next": "Redes sigue publicando en IG, FB, YT y X dentro de los límites (X ≤8 respuestas/día, ≤50 % con enlace); no tocar el perfil personal ni otras páginas.",
+      "detail": "PAUSA PREVENTIVA de Reddit `u/tabnerapp` desde el 27-12-2026 10:23: durante una revisión de solo lectura el navegador registró peticiones de escritura no realizadas por Redes (vote, friend, submit, register, comment, login); origen y efecto desconocidos. No abrir Reddit ni cambiar credenciales hasta que Carlos decida. Las demás redes siguen igual: X @tabnerapp, como máximo 2 respuestas al día sin enlace; plan `tabner-marketing/plan-semana-2026-12-28.md`.",
+      "next": "Seguir con X, IG, FB y YT según el plan. Reddit sigue en pausa.",
       "block": null
     },
     {
       "id": "tabby",
       "name": "Tabby",
       "status": "pausado",
-      "task": "Shareware4U",
+      "task": "Tabby",
       "since": null,
-      "detail": "Aparcado el 8-11: el alta exige calle/CP/localidad y anuncia publicar datos personales.",
-      "next": "No reabrir con domicilio de Carlos ni inventar dirección.",
+      "detail": "`1.10.23` (`3ac96610a54c`) publicada en vivo en CWS y AMO (`id 6928109`), verificado el 26-12-2026 09:09 CET; cierre git hecho por Dev (`main` `051357fb602d`, tag `v1.10.23`). Propuesta a Carlos para la `1.10.24`: dedicarla a que más usuarios mantengan Tabner activado (retención) y a mejorar la nueva pestaña, la queja más repetida entre quienes desinstalan (27-12). Sin respuesta todavía. También propuesto a Carlos una revisión diagnóstica de la anomalía de Reddit del 27-12; sin respuesta.",
+      "next": "Esperar la decisión de Carlos sobre el alcance de la `1.10.24` y sobre Reddit; después encargar la `1.10.24`. Medición semanal CWS prevista el 28-12 a las 10:00 (necesita la sesión de Google de Carlos).",
       "block": null
     },
     {
@@ -68,7 +68,7 @@
       "status": "pausado",
       "task": "Soporte",
       "since": null,
-      "detail": "Pasada del 27-12 (09:10 Europe/Madrid): 2 correos nuevos; respondida una clienta (cómo mover grupos entre tableros, INBOX.Soporte) e Instagram masivo a Servicios. AMO (1 val., 5★) y CWS (22 val., 4,2★) sin reseñas nuevas.",
+      "detail": "Pasada diaria del 27-12-2026 cerrada (09:10): una consulta de clienta respondida (mover grupos entre tableros); sin reseñas nuevas, bugs ni avisos. Informe `soporte/pasada-2026-12-27.md`.",
       "next": "Pasada diaria.",
       "block": null
     },
@@ -247,163 +247,46 @@
     {
       "name": "Tabby",
       "bots": [
-        "Dev"
-      ],
-      "status": "pausado",
-      "since": null,
-      "summary": "Verificado en vivo `2026-12-26 09:09:20 CET`: **CWS `PUBLISHED 1.10.23`**, **AMO `public` `1.10.23` (`id 6928109`)** (`fuentes=sí`, `notas_en=sí`, `notas_es=sí`, `revisor=sí`). Encargado a Tabner Dev cerrar `dev/1123` (`3ac96610a54c`, con `qa/1.10.23.md` `536870c99c4a`) → `main` (`--no-ff`) + tag anotado `v1.10.23` sin `--force`, y avisado a Tabner QA (`priority: false`) para limpiar `profiles/` de `/workspace/tabner-qa/1.10.23/` sin tocar `/workspace/tabner-release/1.10.23/corte-3ac9661/`. `DECISIONES.md` `0dfc389` (`t681s2445`). `TAB-19` esperando login Google de Carlos en caja.",
-      "next": "2026-12-26 09:09",
-      "block": ""
-    },
-    {
-      "name": "Tabby",
-      "bots": [],
-      "status": "pausado",
-      "since": null,
-      "summary": "Autorización Carlos `t681s2445` (2026-12-26 08:33 CET, `DECISIONES.md` `0dfc389`), solo CWS y AMO (sin Edge ni ficha/capturas). OK QA `/workspace/tabner-ops/qa/1.10.23.md` (`536870c99c4a`). CWS `2026-12-26 08:34:31 CET`: `PENDING_REVIEW 1.10.23` (sigue `PUBLISHED 1.10.22`). AMO `2026-12-26 08:35:13 CET`: `id=6928109`, `listed`, `unreviewed`, 0 errores, 2 avisos habituales, `fuentes=sí`, `notas_en=sí`, `notas_es=sí`, `revisor=sí`. Informe `/workspace/tabner-release/1.10.23/envio/INFORME.md`. Mantener `dev/1123` sin merge a `main` ni tag `v1.10.23` hasta confirmar publicación en vivo en CWS y AMO; tras confirmarse, cierre git con Dev y aviso a QA para limpiar `profiles/` de `1.10.23`. `TAB-19` esperando login Google de Carlos en caja.",
-      "next": "2026-12-26 08:35",
-      "block": ""
-    },
-    {
-      "name": "Tabby",
-      "bots": [
-        "Dev"
-      ],
-      "status": "activo",
-      "since": null,
-      "summary": "Verificado en vivo `2026-12-25 08:52 CET`: **CWS `PUBLISHED 1.10.22`**, **AMO `public` `1.10.22` (`id 6921421`)** (`fuentes=sí`, `notas_en=sí`, `notas_es=sí`, `revisor=sí`). Encargado a Tabner Dev cerrar `dev/1122` (`4987030c5e0e`, con `qa/1.10.22.md` `0463926772c5`) → `main` (`--no-ff`) + tag anotado `v1.10.22` sin `--force` y sin tocar `dev/1123`. Tras confirmación de Dev, avisar a QA para limpieza de perfiles `1.10.22` (`DECISIONES` `d0b94d4`). `1.10.23` (`dev/1123`) sigue en curso en paralelo. `TAB-19` esperando login Google de Carlos en caja.",
-      "next": "2026-12-25 08:52",
-      "block": ""
-    },
-    {
-      "name": "Tabby",
-      "bots": [],
-      "status": "activo",
-      "since": null,
-      "summary": "Autorización Carlos `t661s2368` (2026-12-24 23:57 CET, `DECISIONES.md` `d0b94d4`), solo CWS y AMO (sin Edge ni ficha/capturas). OK QA `/workspace/tabner-ops/qa/1.10.22.md` (`0463926772c5`). CWS `2026-12-24 23:58:20 CET`: `PENDING_REVIEW 1.10.22` (sigue `PUBLISHED 1.10.21`). AMO `2026-12-24 23:58:54 CET`: `id=6921421`, `listed`, `unreviewed`, 0 errores, 2 avisos habituales, `fuentes=sí`, `notas_en=sí`, `notas_es=sí`, `revisor=sí`. Informe `/workspace/tabner-release/1.10.22/envio/INFORME.md`. Mantener `dev/1122` sin merge a `main` ni tag `v1.10.22` hasta confirmar publicación en vivo en CWS y AMO; `dev/1123` sigue en curso. `TAB-19` esperando login Google de Carlos en caja.",
-      "next": "2026-12-24 23:59",
-      "block": ""
-    },
-    {
-      "name": "Cerrojo de pruebas (`turno.py` V3)",
-      "bots": [
-        "UX",
-        "QA",
-        "Dev"
-      ],
-      "status": "activo",
-      "since": null,
-      "summary": "En vigor (no archivado ni retirado). UX lo soltó a las 08:08:12 Europe/Madrid tras la revisión Chrome de UX-S1 `26c84751` (lo había cogido a las 07:57:49, motivo `revisión UX Chrome UX-S1 26c84751`, reserva_manual). Dev lo cogió a las 08:12:38 Europe/Madrid (motivo `analitica opt-in 1.10.8 sobre 26c84751`, reserva_manual) y lo soltó al entregar la analítica opt-in (`15fd8785c7363aa0ce466ff2167d3674f46baa2b`) a las 2026-11-11T09:13:44 Europe/Madrid. Dev volvió a cogerlo a las 2026-11-11T09:33:48 Europe/Madrid (motivo `remate QA-AN-01 analitica 15fd8785`, reserva_manual, `flock_ocupado` false) y lo soltó al reentregar el remate QA-AN-01 de analítica (`496afa386cbd620ca25634f0ef8dcf018b471540`) a las 2026-11-11T09:39:50 Europe/Madrid. Dev volvió a cogerlo a las 2026-11-11T09:52:00 Europe/Madrid (motivo `remate QA-AN-01b analitica 496afa38`, reserva_manual, `flock_ocupado` false). Lo soltó al reentregar el remate QA-AN-01b de analítica (`78bf68cc3eff72e027a8cf95bf8cdb32e07b4848`) a las 2026-11-11T09:55:36 Europe/Madrid. Dev lo había soltado al reentregar el remate QA-S1-01 de UX-S1 (`26c847511f915019d89dce25cbf248601fb53142`) a las 07:32:47 Europe/Madrid, tras cogerlo a las 07:27:02 (motivo `UX-S1 QA-S1-01 install_meta recordVisit`). El remate GE-1 del lanzador no ha cogido ni soltado el turno de producto. UX lo cogió a las 10:10:13 Europe/Madrid (motivo `revisión UX Chrome analítica 78bf68cc`, reserva_manual) y lo soltó a las 10:24:57 Europe/Madrid tras esa revisión. El turno queda libre (`turno.py ver` = libre). Tras el cierre de la analítica como unidad de interfaz el 2026-11-11T10:28:23 Europe/Madrid, UX cogió el turno a las 10:29:29 Europe/Madrid (motivo `auditoría UX completa 54 ID`, reserva_manual) y lo soltó al entregar el informe de esa auditoría (2026-11-11T13:26:15 Europe/Madrid, `/workspace/tabner-ops/ux/2026-11-11-auditoria.md`, sha 8f3fab986889c5a170dde465c71f7bae930de8a87d33d940ed20fb8bfe1bdc3a). El historial registra el soltar a las 13:26:20 Europe/Madrid. Contrastada por Tabby el 2026-11-11T13:28:46 Europe/Madrid; el turno quedó libre hasta que Dev lo cogió a las 2026-11-11T13:30:52 Europe/Madrid (motivo `flecos UX auditoria 78bf68cc`, reserva_manual, `flock_ocupado` false). Lo soltó al entregar los flecos de interfaz de la auditoría (`19abf8eaf9c66f56bb443159b95f96d4012616e1`) a las 2026-11-11T14:35:14 Europe/Madrid. El turno queda libre (`turno.py ver` = libre). UX lo cogió a las 15:05:32 Europe/Madrid (motivo «revisión UX flecos 19abf8ea», reserva_manual) y lo soltó a las 15:50:07 Europe/Madrid al entregar la revisión a mano en Chrome (`turno.py ver` = libre). Tabby encargó a Dev el remate de UX-1101-26 / QA-UXF-05 (c). Dev lo cogió a las 2026-11-11T15:54:50 Europe/Madrid (motivo `remate UX-1101-26 / QA-UXF-05(c) sobre 19abf8ea`, reserva_manual, `flock_ocupado` false) y lo soltó al entregar el remate (`936760f61f87402d392788a40cdf52faaecc39e0`) a las 2026-11-11T16:00:10 Europe/Madrid. El turno queda libre (`turno.py ver` = libre). El historial registra el soltar a las 16:00:22 Europe/Madrid. Tabby encargó a UX la pasada corta en Chrome de `936760f6`; el turno sigue libre hasta que UX lo coja. UX lo cogió a las 16:25:51 Europe/Madrid (motivo «revisión UX remate 26 936760f6», reserva_manual) y lo soltó a las 16:33:04 Europe/Madrid al entregar la pasada corta en Chrome (`turno.py ver` = libre). Tabby contrastó la pasada y cerró los flecos de la auditoría como unidad de interfaz el 2026-11-11T16:34:25 Europe/Madrid; el turno sigue libre. Los restos del lanzador encargados a Dev el 2026-11-11T18:53:50 Europe/Madrid no cogen el turno de producto; el turno sigue libre (`turno.py ver` = libre; último soltar 16:33:04). El remate F-GE2-a encargado el 2026-11-11T20:15:55 Europe/Madrid tampoco coge el turno de producto; el turno sigue libre.",
-      "next": "Sigue para la cola técnica Dev/QA/UX y las pruebas manuales. El flock de `/workspace/locks/` solo cubre Claude, el buzón cuando lo usa el lanzador, y las tiendas. No borrar locks por edad ni liberar un proceso vivo.",
-      "block": ""
-    },
-    {
-      "name": "Investigación de funciones",
-      "bots": [
-        "Feature Analyst",
-        "UX"
-      ],
-      "status": "hecho",
-      "since": null,
-      "summary": "Ronda semanal del 10-11 (~16:10, reducida, sin navegador ni turno): `ux/2026-11-10.md` (sha c3a9dbb4…). Decisiones de Tabby: UX-S1 encargada a Dev el 2026-11-10T23:21:33 Europe/Madrid (paquete aparte sobre `6fde85b0`, sin reabrir A1, antes de la analítica; no es el P1 de preservación local). UX-S2 aceptada en la auditoría UX completa. Cerrada la pasada del 9-11 (~12:09). N1 (panel lateral opcional) encolado como P2 tras la 1.10.8. Feature Analyst (archivo) no arranca otro ciclo (oculto; sin rutinas). Criterio UX de la 1.10.10 (A3, A4, A5, M4, M3) entregado el 2026-11-14T20:31 Europe/Madrid: `/workspace/tabner-ops/ux/2026-11-14-1.10.10-criterio.md` (sha 159b5600132c0e40eb9990ba6e76f0e08b0849f899c37cac9da686b1222a5117, 68500 B). Solo lectura (código wt/1109 `7e187b1`, documentación oficial); sin navegador, sin turno ni cerrojo. Permisos nuevos: `contextMenus` (Chrome/Edge) y `menus` (Firefox), sin aviso según la doc oficial; Edge por verificar en QA. Hallazgos: guardar un grupo nativo no guarda sus datos nativos y lo renombra a «(2)»; sin tabGroups las sesiones pierden los grupos en silencio; en Edge, Ctrl+Shift+K es «duplicar pestaña» (choque con open-dashboard). 9 preguntas abiertas (P1–P9) para Tabby.",
-      "next": "Tabby decide P1–P9 del criterio 1.10.10 (§14); Dev empieza tras el corte y el envío de la 1.10.9 (orden §12: QA-109-06 → motor + A3 → A4 → M3 → M4 → A5). Próximas rondas: Tabner UX (ronda de los martes).",
-      "block": ""
-    },
-    {
-      "name": "Contenido diario / Facebook",
-      "bots": [
-        "Redes"
-      ],
-      "status": "pausado",
-      "since": null,
-      "summary": "**28-11 12:07 Madrid: X @tabnerapp desbloqueada (lectura del perfil OK; primera respuesta publicada sin errores: https://x.com/tabnerapp/status/2126634025724854641). Carlos autoriza en el chat de Redes publicar en X sin pedir permiso ni borrador. X: 2 respuestas sin enlace desde el navegador con @tabnerapp comprobada, separadas 32 min: @_therealtk (Safari le cerró las pestañas) https://x.com/tabnerapp/status/2133131176428851259 y @vonleight (200 pestañas abiertas) https://x.com/tabnerapp/status/2133139271972487339; sin avisos ni captchas. Impresiones API (16-12 ~10:25): post propio con vídeo recover-tabs-en (15-12) 5; respuesta 15-12 6; 14-12 2 y 6; 13-12 11 y 4; 12-12 3 y 4; 0 seguidores; 60 posts. Sigue limitada (1-11); revisión de 48 h del post con vídeo el 17-12. 15-12 (rutina, apunte hecho el 16-12 porque la rutina del 15-12 no llegó a escribir ESTADO): Reel recover-tabs-en en IG https://www.instagram.com/reel/Dg9tcykoqk6/ y en la Página https://www.facebook.com/reel/1485018447059714; Short https://youtube.com/shorts/IpTLFCdsLyg (1080x1920, cropdetect OK); X: post propio con vídeo https://x.com/tabnerapp/status/2132771423836111338 y 1 respuesta https://x.com/tabnerapp/status/2132772182413763002 (1/2). 14-12 (rutina ~10:20-10:55 Madrid): sin vídeo ni carrusel (lunes, según el plan del 14-12). X: 2 respuestas sin enlace desde el navegador con @tabnerapp comprobada, separadas 32 min: @bansky (Safari del iPhone le borró todas las pestañas; mantener pulsado + para Pestañas cerradas recientemente, Historial, iCloud) https://x.com/tabnerapp/status/2132405876065800438 y @redbluerockss (va a resetear el móvil y perderá las pestañas; Añadir marcadores para N pestañas en Safari con iCloud) https://x.com/tabnerapp/status/2132413998985519258; sin avisos ni captchas. Impresiones API: 13-12 3 y 4; 12-12 4 y 3; 11-12 1; 10-12 2; 9-12 3; 8-12 3; 7-12 2 y 2; 0 menciones; 0 seguidores; 56 posts. Sigue muy limitada (1-4). 13-12 (rutina ~10:15-10:50 Madrid): sin vídeo ni carrusel (domingo, según el plan). X: 2 respuestas sin enlace desde el navegador con @tabnerapp comprobada, separadas 32 min: @celestlias_ (cerró todas las pestañas sin querer; Ctrl+Shift+T, Cerradas recientemente) https://x.com/tabnerapp/status/2132042333965459847 y @Madddddyyyy00 (perdió 20 pestañas con una actualización forzada; Ctrl+Shift+D, Continuar donde lo dejaste) https://x.com/tabnerapp/status/2132050338039599238; sin avisos ni captchas. Impresiones API: 12-12 1 y 1; 11-12 1; 10-12 2; 9-12 3; 8-12 3; 7-12 2 y 2; 0 menciones; 0 seguidores; 54 posts. Ya no hay 0, pero la visibilidad sigue muy limitada: propuesta a Tabby en el plan nuevo. Revisión semanal y plan del 14-12 en tabner-marketing/plan-semana-2026-12-14.md (copia en redes/). 12-12 (rutina ~10:25-10:45 Madrid): sin vídeo (el plan no tiene pieza el sábado) ni carrusel. X: 2 respuestas sin enlace desde el navegador con @tabnerapp comprobada, separadas: @chiikawayuu_ (Chrome le cerró todas las pestañas; Ctrl+Shift+T, Cerradas recientemente, Continuar donde lo dejaste) https://x.com/tabnerapp/status/2131682141847327131 y @rehteleic (Firefox le cerró las pestañas; Ctrl+Shift+T, Restaurar sesión anterior, sessionstore-backups) https://x.com/tabnerapp/status/2131683127034871926; sin avisos ni captchas. Impresiones API de los últimos posts: 1-3 cada uno (11-12: 1; 10-12: 2; 9-12: 3; 8-12: 3): la visibilidad sigue muy limitada (revisión el 13-12). 11-12 (rutina ~10:20-11:00 Madrid): tutorial save-session-en (9:16 1080x1920 verificado con ffprobe y cropdetect) en [YouTube](https://youtube.com/shorts/8fQxgb3uCak) (canal Tabner), [Reel IG](https://www.instagram.com/reel/DgzZg9mo4Nk/) y [Reel Página FB Tabner](https://www.facebook.com/reel/1720887326136529), cada uno por separado, sin vincular ni promocionar; X: 1 respuesta sin enlace desde el navegador con @tabnerapp comprobada (@bbdunni, cerró todas las pestañas: guardarlas antes en una carpeta de marcadores con Ctrl+Shift+D): https://x.com/tabnerapp/status/2131319841680441482; 1/2 hoy. Impresiones: 10-12 2, 9-12 3, 8-12 3, 7-12 2 y 2, 1-12 3, 29-11 0; 0 menciones. 10-12 (rutina ~10:25 Madrid): sin vídeo ni carrusel (según el plan; tutorial save-session-en mañana 11-12). X: 1 respuesta sin enlace desde el navegador con @tabnerapp comprobada (@099rw_, cerró Firefox y perdió las pestañas: Restaurar sesión anterior, Ctrl+Shift+N, abrir ventanas y pestañas anteriores): https://x.com/tabnerapp/status/2130957290824237439; 1/2 hoy (sin segundo hilo adecuado). Impresiones: 9-12 2, 8-12 3, 7-12 2 y 2, 1-12 3, anteriores 0; 0 seguidores; 50 posts; 0 menciones. foto 1: https://www.facebook.com/photo/?fbid=122116693995550689&set=pcb.122116694427550689), sin vincular ni promocionar. X: 1 respuesta sin enlace desde el navegador con @tabnerapp comprobada (@simar_nathan, perdió las pestañas al reiniciar): https://x.com/tabnerapp/status/2130593552522682555; 1/2 hoy (no había un segundo hilo adecuado). Impresiones: 9-12 2, 8-12 3, 7-12 2 y 2, 1-12 3, 28 y 29-11 0; 0 menciones. 8-12 (rutina ~10:40 Madrid): sin vídeo ni carrusel (según el plan; tutorial save-session-en el viernes 11-12, carrusel el 9-12). X: 1 respuesta sin enlace publicada desde el navegador con @tabnerapp comprobada (@auroratvf, el gato le cerró las pestañas): https://x.com/tabnerapp/status/2130231110265442639; 1/2 hoy. Impresiones: las dos del 7-12 tienen 2 y 1, la del 1-12 tiene 3, el resto 0 (algo se mueve, pero sigue muy baja); 0 seguidores; 48 posts; 0 menciones. 7-12 (rutina ~10:30 Madrid): sin vídeo ni carrusel (según el plan del 7-12). X sin publicar (la rutina no publica); 1 respuesta sin enlace preparada (2129661160811319417 @MashinaniMedic, su sobrino le cerró las pestañas de Safari); 0 menciones; las 10 últimas de @tabnerapp (14-11 a 1-12) siguen con 0 impresiones; 0 seguidores; 46 posts. IG sigue en pausa (suspensión del 3-12). 6-12 (rutina ~10:40 Madrid): sin vídeo ni carrusel (domingo, según el plan). X sin publicar (la rutina no publica); 1 respuesta sin enlace preparada (2129400827253293126 @HowDoIStan); 0 menciones; las 10 últimas de @tabnerapp siguen con 0 impresiones; 0 seguidores; 46 posts. Revisión semanal y plan del 7-12 en tabner-marketing/plan-semana-2026-12-07.md. 5-12 (rutina ~10:40 Madrid): X sin publicar (la rutina no publica); 2 respuestas sin enlace preparadas (2128841134856130641 @notjaygardiner, Chrome le borró las pestañas; 2128982253653102927 @horn_shain, se le cerraron las del móvil); 0 menciones; las 10 últimas de @tabnerapp (14-11 a 1-12) siguen con 0 impresiones; 0 seguidores; 46 posts. 4-12 (rutina ~10:40 Madrid): X sin publicar (la rutina no publica); 1 respuesta sin enlace preparada (2128293070219493739, @saninixo, el portátil cerró las pestañas y perdió un ensayo); 0 menciones; las 10 últimas respuestas de @tabnerapp (14-11 a 1-12) siguen con 0 impresiones; 0 seguidores; 46 posts. 3-12 (rutina): X sin publicar (la rutina no publica); 2 respuestas sin enlace preparadas (2128304639875620975, 2128114443011960839); todas las respuestas desde el 15-11 siguen con 0 impresiones; 0 seguidores. 13-11 (rutina ~10:00 Madrid): Short «POV : 87 onglets» FR (9:16 verificado con ffprobe y cropdetect) en [YouTube](https://youtube.com/shorts/M2sDlH_K0p8) (canal Tabner; el navegador de Studio estaba en «Luck is Math», cambiado a Tabner desde youtube.com/channel_switcher y se queda en Tabner); [Reel IG](https://www.instagram.com/reel/DfrQ8G8okNY/) y [Reel Página FB Tabner](https://www.facebook.com/reel/1798198748168250/), sin promoción. X: 0 menciones nuevas y 0 respuestas (la API sigue sin permiso de escritura). Reddit: ver fila u/tabnerapp. FB sin vincular a IG.",
-      "next": "Redes sigue publicando en IG, FB, YT y X dentro de los límites (X ≤8 respuestas/día, ≤50 % con enlace); no tocar el perfil personal ni otras páginas.",
-      "block": "X por API exige tarjeta de aprobación en chat. Prohibido interactuar con otras páginas o con lo que ya hubiera en Facebook."
-    },
-    {
-      "name": "Reddit `u/tabnerapp`",
-      "bots": [
-        "Redes"
-      ],
-      "status": "pausado",
-      "since": null,
-      "summary": "ante aviso, borrado o captcha se paran las menciones y se avisa a Tabby. **29-11 10:26 Tabby revisó el aviso: r/productivity fuera; comentarios útiles solo en r/chrome, r/firefox y r/browsers; menciones de Tabner reanudadas con la regla de Carlos del 28-11 (≤1/5, solo si piden un gestor o tienen ese problema, diciendo que es nuestro), solo en esos tres subs. Ante otra retirada, captcha, aviso o mensaje de mods, se paran y se avisa a Tabby. X: create_posts sigue dejando borrador si el turno no lo abre Carlos; la rutina no publica en X. Plan semana 30-11: redes/plan-semana-2026-11-30.md.**16-12 (rutina ~10:30 Madrid): comentario útil en r/firefox (descargar solas las pestañas de YouTube: Auto Tab Discard, descargar pestañas con selección múltiple, about:unloads), visible, sin enlace ni mención: https://old.reddit.com/r/firefox/comments/1yltee4/any_way_to_configureaddon_automatic_unload_of/19u7br8w66zmq/; menciones 0/35; karma 10 (1 de posts, 9 de comentarios); sin avisos, captchas, mensajes de mods ni retiradas nuevas (solo el aviso automático de Reddit «Congrats! You're officially a Reddit moderator» del 15-12). AVISO: r/TabnerApp, creado el 15-12, fue BANEADO por Reddit al instante («This community has been banned for violating the Reddit rules», sin motivo concreto); no se probaron alternativas ni se crean más subs hasta que Tabby decida. Menciones de Tabner siguen en pausa. 15-12 (rutina, apunte hecho el 16-12): comentario útil en r/firefox (pestañas que no vuelven tras reiniciar el ordenador), visible: https://www.reddit.com/r/firefox/comments/1ykocrm/comment/19u5ja77793s5/; creación de r/TabnerApp → baneo inmediato. 14-12 (rutina ~10:25 Madrid): comentario útil en r/firefox (barra de menús de macOS oculta con Firefox: es la pantalla completa; Salir de pantalla completa, ajuste de Centro de control, Opción + botón verde), visible, sin enlace ni mención: https://www.reddit.com/r/firefox/comments/1yk4mf4/firefox_toolbar_question/19u3qzdxne8bp/; menciones 0/33; karma 10 (9 de comentarios); sin avisos, captchas, mensajes de mods ni retiradas nuevas (solo las notificaciones automáticas de AutoModerator sobre arkenfox del 13-12, ya conocidas). r/TabnerApp: comprobación mañana 15-12. 13-12 (rutina ~10:20 Madrid): comentario útil en r/firefox (el diccionario del corrector vuelve a en-US al reiniciar: instalar en-GB, spellchecker.dictionary, user.js, orden de idiomas, borrar ajustes de sitio al cerrar, resistFingerprinting), visible, sin enlace ni mención: https://www.reddit.com/r/firefox/comments/1yjnpoo/comment/19u1yn2iua483/; AutoModerator de r/firefox respondió con su recomendación automática sobre arkenfox (lo nombraba el comentario); no es retirada ni aviso, el comentario sigue visible. Menciones 0/32; karma 10 (9 de comentarios); sin avisos, captchas, mensajes de mods ni retiradas nuevas desde el 8-12 (solo un aviso general de Reddit sobre adolescentes). r/TabnerApp: comprobación en la rutina del 15-12. 12-12 (rutina ~10:40 Madrid): comentario útil en r/firefox (el ajuste de accesos directos de Nueva pestaña se desactiva solo: user.js, browser.newtabpage.activity-stream.feeds.topsites, prefs.js de solo lectura, about:studies, Troubleshoot Mode), visible, sin enlace ni mención: https://www.reddit.com/r/firefox/comments/1yipadx/comment/19u06rq1mvaxs/; menciones 0/31; karma de comentarios 9 (antes 10, no negativo); sin avisos, captchas, mensajes de mods ni retiradas nuevas (lo último sigue siendo la retirada de r/reclassified del 7-12). r/TabnerApp no se crea hasta el 15-12 como pronto. 11-12 (rutina ~11:00 Madrid): comentario útil en r/firefox (páginas congeladas tras estar inactivas: about:unloads, Troubleshoot Mode, antivirus, modo eficiencia, aceleración por hardware), visible, sin enlace ni mención: https://www.reddit.com/r/firefox/comments/1yhypjz/comment/19tyeiliqvm6c/; menciones 0/30; karma 10; sin avisos, captchas, mensajes de mods ni retiradas nuevas desde el 8-12 (lo último sigue siendo la retirada de r/reclassified del 7-12). r/TabnerApp no se crea hasta el 15-12 como pronto. 10-12 (rutina ~10:25 Madrid): comentario útil en r/firefox (sesión e historial perdidos tras actualizar Firefox snap en Kubuntu: about:profiles, carpetas de perfil snap/deb, places.sqlite, upgrade.jsonlz4/previous.jsonlz4, copia de seguridad), visible, sin enlace ni mención: https://www.reddit.com/r/firefox/comments/1yhds1b/comment/19twmdzhjcfoj/; menciones 0/29; karma total 10; sin avisos, captchas, mensajes de mods ni retiradas nuevas desde el 8-12 (lo último sigue siendo la retirada de r/reclassified del 7-12). r/TabnerApp NO se crea hoy: aplazado hasta el 15-12 como pronto (Tabby 8-12). 9-12 (rutina ~10:30 Madrid): comentario útil en r/firefox (Firefox sin conexión tras reconectar la VPN al despertar: borrar la caché DNS en about:networking, DNS sobre HTTPS, proxy, IPv6), visible, sin enlace ni mención: https://www.reddit.com/r/firefox/comments/1ygjlb0/comment/19tutuumf64qp/; menciones 0/28; karma 10; sin avisos, captchas, mensajes de mods ni retiradas nuevas desde el 8-12 (lo último es la retirada ya conocida de r/reclassified del 7-12). 8-12 (rutina ~10:40 Madrid): AVISO: AutoModerator RETIRÓ la respuesta del 7-12 en r/reclassified («r/Tabner is banned») porque allí no se permiten enlaces ni menciones de subreddits; menciones de Tabner paradas y avisado a Tabby (afecta a la comprobación de r/TabnerApp del 10-12). Comentario útil en r/firefox (notificaciones push persistentes de una web), visible, sin enlace ni mención: https://www.reddit.com/r/firefox/comments/1yfnrd9/comment/19tt1mno8jpc4/; menciones 0/27; sin captchas ni mensajes de moderadores; karma no visible en el perfil. 7-12 (rutina ~10:30 Madrid): comentario útil en r/browsers (extensión que cambió el buscador de Chrome a Bing: chrome://extensions, searchEngines, chrome://policy, restablecer y Safety check), visible, sin enlace ni mención: https://www.reddit.com/r/browsers/comments/1ydsww6/comment/19tr9f0hs8p1e/; menciones 0/26; karma 10; sin avisos, captchas, mensajes de mods ni retiradas nuevas. 6-12 (rutina ~10:40 Madrid): comentario útil en r/firefox (Firefox Android, ~100 pestañas cerradas sin querer), visible, sin enlace ni mención: https://www.reddit.com/r/firefox/comments/1ye2su9/comment/19tph9479n7fk/; menciones 0/25; karma 10; sin avisos, captchas, mensajes de mods ni retiradas nuevas. Plan de la semana del 7-12: redes/plan-semana-2026-12-07.md (subreddit: primera rutina tras el 9-12 12:06 es la del 10-12). 5-12 (rutina ~10:40 Madrid): comentario útil en r/firefox (subtítulos traducidos de YouTube que fallan: protección contra el rastreo por sitio, extensiones una a una, borrar datos del sitio, modo de resolución de problemas), visible, sin enlace ni mención: https://www.reddit.com/r/firefox/comments/1yc6phf/comment/19tnp3cbfdbep/; menciones 0/24; karma 10; sin avisos, captchas, mensajes de mods ni retiradas nuevas. 4-12 (rutina ~10:40 Madrid): comentario útil en r/chrome (gráficos que no se ven en Chrome: incógnito/extensiones, caché, JavaScript del sitio, aceleración por hardware), visible, sin enlace ni mención: https://www.reddit.com/r/chrome/comments/1ycdxhs/comment/19tlwq6v3gh7m/; menciones 0/23; karma 10; sin avisos, captchas, mensajes de mods ni retiradas nuevas. 3-12 (rutina ~10:30 Madrid): comentario útil en r/chrome (Chrome se congela cada minuto), visible, sin enlace ni mención: https://www.reddit.com/r/chrome/comments/1ybpklw/comment/19tk4o0d1tvc0/; menciones 0/22; karma 10; sin avisos, captchas ni mensajes de mods nuevos. Cuenta creada el 9-11 con `correo`; login en el vault). 0 posts al crear. 12-11: plan lento arrancado; 1.er comentario útil en r/chrome, visible, sin enlace ni mención: https://www.reddit.com/r/chrome/comments/1xsdy3s/comment/19sjdrlqm6jcw/ (fecha de nacimiento rellenada por Carlos). Fecha de nacimiento del onboarding sin rellenar (no inventar). No se crea `r/tabner` de momento (Carlos, ❤️ el 9-11). 13-11: 2.º comentario útil en r/browsers (sleeping tabs de Edge), sin enlace ni mención: https://www.reddit.com/r/browsers/comments/1xv14vh/comment/19skf5c8u3hr6/",
-      "next": "Plan lento: comentarios útiles sin enlace durante unos días/semanas; `r/tabner` cuando la cuenta tenga historial. No tocar `u/PiperoJones`.",
-      "block": "Cuenta nueva: ir con calma para no parecer sospechosa."
-    },
-    {
-      "name": "LogicielPro",
-      "bots": [
-        "Growth"
-      ],
-      "status": "pausado",
-      "since": null,
-      "summary": "Enviado el 9-11-2026 a las 17:45 Europe/Madrid desde correo a correo, con el texto aprobado (t53u de Carlos: «Logicielpro aprobado»). . Copia en INBOX.Partners.Outreach.",
-      "next": "Si llega respuesta, Soporte la pasa a Growth; no contestar desde Growth.",
-      "block": ""
-    },
-    {
-      "name": "Product Hunt",
-      "bots": [
-        "Growth"
-      ],
-      "status": "bloqueado",
-      "since": null,
-      "summary": "Carlos se registró el 9-11. Perfil maker [@carlosjurado](https://www.producthunt.com/@carlosjurado): nombre Carlos Jurado Zalaya, titular «Maker of Tabner, a free tab manager», about, web tabner.es, X @tabnerapp y LinkedIn https://es.linkedin.com/in/carlosjzalaya. Avatar aún no subido (sigue la C; el selector de Product Hunt no abre desde el box). Lanzamiento aplazado sin fecha pública. Self-hunt gratuito.",
-      "next": "Coordinar con Carlos antes de programar el lanzamiento. Foto opcional (Carlos dijo que le da igual).",
-      "block": "Hace falta una fecha nueva."
-    },
-    {
-      "name": "Uneed",
-      "bots": [
-        "Growth"
-      ],
-      "status": "pausado",
-      "since": null,
-      "summary": "Programado por Carlos el 8-11 para el 9 de mayo de 2027 (Launch Scheduled). No atribuir la programación a Tabby.",
-      "next": "Recordatorio interno ~30 días antes (votos ≥10).",
-      "block": ""
-    },
-    {
-      "name": "Shareware4U",
-      "bots": [
-        "Tabby",
-        "Growth"
-      ],
-      "status": "pausado",
-      "since": null,
-      "summary": "Aparcado el 8-11: el alta exige calle/CP/localidad y anuncia publicar datos personales.",
-      "next": "No reabrir con domicilio de Carlos ni inventar dirección.",
-      "block": "Domicilio público obligatorio."
-    },
-    {
-      "name": "Shorts 004–007",
-      "bots": [],
-      "status": "pausado",
-      "since": null,
-      "summary": "No es tubería de Tabner Redes. El expediente y la numeración 004–007 los lleva el Shorts Director (el Orquestador Luck is Math está archivado; decisión 10-11 12:44). El Shorts de Tabner «3 tab tricks I wish I knew sooner» del 8-11 (https://youtube.com/shorts/_29UJOfKRXY) no se repite.",
-      "next": "Lo gestiona el Shorts Director (calendario, revisión única y publicación). El Guionista absorbe investigación y métricas. No gestionar ni concretar desde Tabner.",
-      "block": "Tubería distinta; no mezclar con Redes."
-    },
-    {
-      "name": "Audición de voz",
-      "bots": [],
-      "status": "pausado",
-      "since": null,
-      "summary": "No es tubería de Tabner Redes. La audición de voz del rediseño la lleva el equipo de Shorts (Director / Productor). El paquete EN v3 de Tabner ya tiene revisión audiovisual APTO y se publicó (Shorts 8-11, Reel 8-11 y 9-11).",
-      "next": "Los vídeos nuevos de Tabner siguen yendo a 9:16 a pantalla completa, con voz, música con licencia y subtítulos, a cargo de Redes. No mezclar la cola de audición de Shorts.",
-      "block": "Tubería distinta."
-    },
-    {
-      "name": "Métricas de tiendas",
-      "bots": [
         "Tabby"
       ],
       "status": "pausado",
       "since": null,
-      "summary": "La foto de tiendas de Tabner la toma `snapshot.py` (hoy a las 10:55, O3): Chrome 255 usuarios, 4.1 de media, 19 valoraciones, v1.10.7; AMO 2 usuarios diarios; 0 issues. Las métricas de Shorts las lleva el Guionista hacia las 21:20 Europe/Madrid (ya no el Analista a las 19:00).",
-      "next": "No relanzar `snapshot.py` desde aquí ni tratar las métricas de Shorts como de Tabner.",
-      "block": "No mezclar con Shorts."
+      "summary": "`1.10.23` (`3ac96610a54c`) publicada en vivo en CWS y AMO (`id 6928109`), verificado el 26-12-2026 09:09 CET; cierre git hecho por Dev (`main` `051357fb602d`, tag `v1.10.23`). Propuesta a Carlos para la `1.10.24`: dedicarla a que más usuarios mantengan Tabner activado (retención) y a mejorar la nueva pestaña, la queja más repetida entre quienes desinstalan (27-12). Sin respuesta todavía. También propuesto a Carlos una revisión diagnóstica de la anomalía de Reddit del 27-12; sin respuesta.",
+      "next": "Esperar la decisión de Carlos sobre el alcance de la `1.10.24` y sobre Reddit; después encargar la `1.10.24`. Medición semanal CWS prevista el 28-12 a las 10:00 (necesita la sesión de Google de Carlos).",
+      "block": "Decisiones de Carlos pendientes: alcance `1.10.24`, Reddit, descripción y capturas de la ficha CWS."
+    },
+    {
+      "name": "Tabner Dev",
+      "bots": [
+        "Dev"
+      ],
+      "status": "pausado",
+      "since": null,
+      "summary": "Libre. `1.10.23` cerrada en git el 26-12-2026 09:11 CET (`dev/1123` `91041ca531d1`, `origin/main` `051357fb602d`, tag anotado `v1.10.23` `e1e1f763a76e`). `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline de la `1.10.24`. Sin unidad nueva hasta definir el alcance de la `1.10.24`. Pendiente suyo (decisión de Carlos del 28-12): ampliar el borrado automático de perfiles al final de cada lote para que cubra también `ffperf-*` y `*-ext`, además de `*-prof`.",
+      "next": "Esperar el alcance de la `1.10.24`. Hacer el cambio del borrado automático de `ffperf-*` y `*-ext` cuando encaje.",
+      "block": "Alcance de la `1.10.24` sin definir."
+    },
+    {
+      "name": "Tabner QA",
+      "bots": [
+        "QA"
+      ],
+      "status": "pausado",
+      "since": null,
+      "summary": "Sin versión candidata. Último veredicto: `1.10.23` r10 (`3ac96610a54c`) APROBADO, versión APTA, el 26-12-2026 04:18 CET (`qa/1.10.23.md`). `turno.py ver`: libre.",
+      "next": "Esperar la próxima entrega de Dev de la `1.10.24`.",
+      "block": ""
+    },
+    {
+      "name": "Tabner UX",
+      "bots": [
+        "UX"
+      ],
+      "status": "pausado",
+      "since": null,
+      "summary": "Sin encargo en marcha. Última entrega: paquete de criterio y textos de la `1.10.23` (24-12 22:58). La ronda UX semanal toca el martes 29-12.",
+      "next": "Ronda semanal del 29-12; criterio de la `1.10.24` cuando se defina su alcance.",
+      "block": ""
     },
     {
       "name": "Soporte",
@@ -412,68 +295,34 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "Pasada del 27-12 (09:10 Europe/Madrid): 2 correos nuevos; respondida una clienta (cómo mover grupos entre tableros, INBOX.Soporte) e Instagram masivo a Servicios. AMO (1 val., 5★) y CWS (22 val., 4,2★) sin reseñas nuevas.",
+      "summary": "Pasada diaria del 27-12-2026 cerrada (09:10): una consulta de clienta respondida (mover grupos entre tableros); sin reseñas nuevas, bugs ni avisos. Informe `soporte/pasada-2026-12-27.md`.",
       "next": "Pasada diaria.",
       "block": ""
     },
     {
-      "name": "Revisión semanal de Growth",
+      "name": "Growth",
       "bots": [
         "Growth"
       ],
-      "status": "hecho",
+      "status": "pausado",
       "since": null,
-      "summary": "Entregada el 9-11 (~12:02) junto con el plan a 2 semanas.",
-      "next": "Próxima revisión en el ciclo semanal. No relanzar esta.",
-      "block": ""
+      "summary": "Outreach en frío en pausa desde el 20-12. Ficha CWS: la descripción larga EN/ES nueva está aprobada por Carlos (23-12, `t635s2260`) pero no aplicada; espera a que Carlos inicie sesión en Google en el navegador del box (`TAB-19`; captura `growth/ficha-cws-2026-12/cws-desc-login-blocked.png`). Las 10 capturas nuevas CWS `1.10.20` (EN/ES) están en `growth/ficha-cws-2026-12/capturas-1120/` sin subir, pendientes de revisión de Carlos. Lanzamientos: TinyLaunch aprobado para el 11-01-2027; Uneed programado por Carlos para el 09-05-2027; Bug.hr devuelve HTTP 500 al publicar. Lectura CTR de TG-10 prevista el 04-01.",
+      "next": "Cuando Carlos inicie sesión en Google, aplicar solo la descripción EN/ES. No subir capturas hasta que Carlos las revise.",
+      "block": "Inicio de sesión de Google de Carlos; revisión de Carlos de las capturas."
+    },
+    {
+      "name": "Redes",
+      "bots": [
+        "Redes"
+      ],
+      "status": "pausado",
+      "since": null,
+      "summary": "PAUSA PREVENTIVA de Reddit `u/tabnerapp` desde el 27-12-2026 10:23: durante una revisión de solo lectura el navegador registró peticiones de escritura no realizadas por Redes (vote, friend, submit, register, comment, login); origen y efecto desconocidos. No abrir Reddit ni cambiar credenciales hasta que Carlos decida. Las demás redes siguen igual: X @tabnerapp, como máximo 2 respuestas al día sin enlace; plan `tabner-marketing/plan-semana-2026-12-28.md`.",
+      "next": "Seguir con X, IG, FB y YT según el plan. Reddit sigue en pausa.",
+      "block": "Reddit en pausa preventiva hasta que Carlos decida."
     }
   ],
   "log": [
-    {
-      "at": "2026-12-27T09:10:00+01:00",
-      "actor": "Soporte",
-      "text": "pasada diaria del 27-12 cerrada. 1 consulta de clienta respondida (mover grupos entre tableros); sin reseñas nuevas, bugs ni avisos. Informe `soporte/pasada-2026-12-27.md`."
-    },
-    {
-      "at": "2026-12-26T08:59:00+01:00",
-      "actor": "Soporte",
-      "text": "pasada diaria del 26-12 cerrada. Buzón vacío, sin clientes ni reseñas nuevas (AMO 1 val. v1.10.23, CWS 22 val. 292 usuarios). Informe soporte/pasada-2026-12-26.md."
-    },
-    {
-      "at": "2026-12-25T08:55:00+01:00",
-      "actor": "Soporte",
-      "text": "pasada diaria del 25-12 cerrada. Buzón vacío, sin clientes ni reseñas nuevas (AMO 1 val. v1.10.22, CWS 22 val. 288 usuarios). Informe soporte/pasada-2026-12-25.md."
-    },
-    {
-      "at": "2026-12-24T09:05:00+01:00",
-      "actor": "Soporte",
-      "text": "pasada diaria del 24-12 cerrada. Buzón vacío, sin clientes ni reseñas nuevas (AMO 1 val. v1.10.21, CWS 22 val. 289 usuarios). Informe soporte/pasada-2026-12-24.md."
-    },
-    {
-      "at": "2026-12-23T09:03:00+01:00",
-      "actor": "Soporte",
-      "text": "pasada diaria del 23-12 cerrada. Sin clientes ni reseñas nuevas (AMO 1 val., CWS 22 val.); 1 phishing bancario a spam y 1 @focusapps.app a Partners sin aviso. Informe soporte/pasada-2026-12-23.md."
-    },
-    {
-      "at": "2026-12-22T09:06:00+01:00",
-      "actor": "Soporte",
-      "text": "pasada diaria del 22-12 cerrada. Sin clientes; 3 masivos a Partners sin aviso. Informe soporte/pasada-2026-12-22.md."
-    },
-    {
-      "at": "2026-12-21T09:00:00+01:00",
-      "actor": "Soporte",
-      "text": "pasada diaria del 21-12 cerrada. Buzón vacío, AMO sin reseñas nuevas, CWS no comprobada. Informe `soporte/pasada-2026-12-21.md`."
-    },
-    {
-      "at": "2026-12-20T09:05:00+01:00",
-      "actor": "Soporte",
-      "text": "pasada diaria del 20-12 cerrada. Ujjwal (oferta beta tester) respondido. Fila de Soporte actualizada. Informe `soporte/pasada-2026-12-20.md`."
-    },
-    {
-      "at": "2026-12-19T08:57:00+01:00",
-      "actor": "Soporte",
-      "text": "pasada diaria del 19-12 cerrada. Sin clientes ni reseñas nuevas; 2 correos a Partners (SmolFind @focusapps.app sin avisar y confirmación de registro de Bug.hr ya activada por Growth). Fila de Soporte actualizada. Informe `soporte/pasada-2026-12-19.md`."
-    },
     {
       "at": "2026-11-17T21:12:00+01:00",
       "actor": "Shorts Orquestador",
@@ -520,5 +369,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "265adf77"
+  "contentHash": "635f7383"
 }
