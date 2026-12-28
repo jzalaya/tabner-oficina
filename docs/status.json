@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T10:25:37+01:00",
-  "sourceMtime": "2026-12-28T10:25:28+01:00",
+  "generatedAt": "2026-12-28T18:30:25+01:00",
+  "sourceMtime": "2026-12-28T18:30:16+01:00",
   "bots": [
     {
       "id": "dev",
@@ -38,8 +38,8 @@
       "status": "pausado",
       "task": "Growth",
       "since": null,
-      "detail": "Semanal 28-12: export CWS BLOQUEADO (el panel pide reautenticación de Google a las 10:12, `growth/cws-login-2026-12-28.webp`; mismo bloqueo que `TAB-19`), sin fila 20-26-12 en `semanal.csv`. Search Console, semana 20-26-12: 10 clics, 3.489 impresiones, posición 8,9 (antes 8 / 2.481 / 9,1). Ficha pública CWS 1.10.23: 287 usuarios. AMO: 2. historico.csv sin fotos del 22 al 27-12. Outreach en frío en pausa desde el 20-12. Ficha CWS: la descripción larga EN/ES nueva está aprobada por Carlos (23-12, `t635s2260`) pero no aplicada; espera a que Carlos inicie sesión en Google en el navegador del box (`TAB-19`; captura `growth/ficha-cws-2026-12/cws-desc-login-blocked.png`). Las 10 capturas nuevas CWS `1.10.20` (EN/ES) están en `growth/ficha-cws-2026-12/capturas-1120/` sin subir, pendientes de revisión de Carlos. Lanzamientos: TinyLaunch aprobado para el 11-01-2027; Uneed programado por Carlos para el 09-05-2027; Bug.hr devuelve HTTP 500 al publicar. Lectura CTR de TG-10 prevista el 04-01.",
-      "next": "Cuando Carlos inicie sesión en Google, aplicar solo la descripción EN/ES. No subir capturas hasta que Carlos las revise.",
+      "detail": "Oleada de conversión y SEO desplegada el 28-12 (`tabner-web` `8061b3b`, `deploy.yml` `52347550965` `success`, todas las URLs verificadas HTTP 200, sitemap 123 URLs): home EN/ES renovada con copy `1.10.23`, bloques `mid-cta` en 14 guías/alternativas EN/ES, nueva guía `/es/mejor-gestor-de-pestanas-chrome/` (con hreflang a EN) y limpieza de la insignia `⚠ Beta` en 35 capturas WebP de los 9 idiomas. AMO (`1.10.23`) actualizado vía API v5 (HTTP 200) con descripciones EN (5.001 car.) y ES (5.389 car.) adaptadas a Firefox. Recomendaciones listas para Tabby sobre `extName`/`extDescription` (`1.10.24`), rehacer capturas con UI `1.10.23` y palancas gratuitas. Sigue pendiente: export CWS bloqueado por reautenticación de Google (`TAB-19`, sin fila 20-26-12 en `semanal.csv`), lectura CTR `TG-10` el 04-01, TinyLaunch 11-01-2027, Uneed 09-05-2027, Bug.hr HTTP 500 y outreach frío en pausa desde el 20-12.",
+      "next": "Coordinar con Tabby las capturas `1.10.23` (y vídeo corto 40 s / directorios gratuitos) y retomar export CWS cuando haya sesión de Google; lectura CTR `TG-10` el 04-01.",
       "block": null
     },
     {
@@ -306,9 +306,9 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "Semanal 28-12: export CWS BLOQUEADO (el panel pide reautenticación de Google a las 10:12, `growth/cws-login-2026-12-28.webp`; mismo bloqueo que `TAB-19`), sin fila 20-26-12 en `semanal.csv`. Search Console, semana 20-26-12: 10 clics, 3.489 impresiones, posición 8,9 (antes 8 / 2.481 / 9,1). Ficha pública CWS 1.10.23: 287 usuarios. AMO: 2. historico.csv sin fotos del 22 al 27-12. Outreach en frío en pausa desde el 20-12. Ficha CWS: la descripción larga EN/ES nueva está aprobada por Carlos (23-12, `t635s2260`) pero no aplicada; espera a que Carlos inicie sesión en Google en el navegador del box (`TAB-19`; captura `growth/ficha-cws-2026-12/cws-desc-login-blocked.png`). Las 10 capturas nuevas CWS `1.10.20` (EN/ES) están en `growth/ficha-cws-2026-12/capturas-1120/` sin subir, pendientes de revisión de Carlos. Lanzamientos: TinyLaunch aprobado para el 11-01-2027; Uneed programado por Carlos para el 09-05-2027; Bug.hr devuelve HTTP 500 al publicar. Lectura CTR de TG-10 prevista el 04-01.",
-      "next": "Cuando Carlos inicie sesión en Google, aplicar solo la descripción EN/ES. No subir capturas hasta que Carlos las revise.",
-      "block": "Inicio de sesión de Google de Carlos; revisión de Carlos de las capturas."
+      "summary": "Oleada de conversión y SEO desplegada el 28-12 (`tabner-web` `8061b3b`, `deploy.yml` `52347550965` `success`, todas las URLs verificadas HTTP 200, sitemap 123 URLs): home EN/ES renovada con copy `1.10.23`, bloques `mid-cta` en 14 guías/alternativas EN/ES, nueva guía `/es/mejor-gestor-de-pestanas-chrome/` (con hreflang a EN) y limpieza de la insignia `⚠ Beta` en 35 capturas WebP de los 9 idiomas. AMO (`1.10.23`) actualizado vía API v5 (HTTP 200) con descripciones EN (5.001 car.) y ES (5.389 car.) adaptadas a Firefox. Recomendaciones listas para Tabby sobre `extName`/`extDescription` (`1.10.24`), rehacer capturas con UI `1.10.23` y palancas gratuitas. Sigue pendiente: export CWS bloqueado por reautenticación de Google (`TAB-19`, sin fila 20-26-12 en `semanal.csv`), lectura CTR `TG-10` el 04-01, TinyLaunch 11-01-2027, Uneed 09-05-2027, Bug.hr HTTP 500 y outreach frío en pausa desde el 20-12.",
+      "next": "Coordinar con Tabby las capturas `1.10.23` (y vídeo corto 40 s / directorios gratuitos) y retomar export CWS cuando haya sesión de Google; lectura CTR `TG-10` el 04-01.",
+      "block": "Reautenticación de Google para export CWS (`TAB-19`); Bug.hr HTTP 500."
     },
     {
       "name": "Redes",
@@ -369,5 +369,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "75308af8"
+  "contentHash": "bc24f3f0"
 }
