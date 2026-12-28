@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T18:35:40+01:00",
+  "generatedAt": "2026-12-28T18:37:55+01:00",
   "sourceMtime": "2026-12-28T18:30:16+01:00",
   "bots": [
     {
@@ -35,10 +35,10 @@
     {
       "id": "growth",
       "name": "Growth",
-      "status": "activo",
+      "status": "pausado",
       "task": "Growth",
-      "since": "2026-12-28T18:35:35+01:00",
-      "detail": "Turno GROWTH desde 2026-12-28T18:35:35+01:00",
+      "since": null,
+      "detail": "Oleada de conversión y SEO desplegada el 28-12 (`tabner-web` `8061b3b`, `deploy.yml` `52347550965` `success`, todas las URLs verificadas HTTP 200, sitemap 123 URLs): home EN/ES renovada con copy `1.10.23`, bloques `mid-cta` en 14 guías/alternativas EN/ES, nueva guía `/es/mejor-gestor-de-pestanas-chrome/` (con hreflang a EN) y limpieza de la insignia `⚠ Beta` en 35 capturas WebP de los 9 idiomas. AMO (`1.10.23`) actualizado vía API v5 (HTTP 200) con descripciones EN (5.001 car.) y ES (5.389 car.) adaptadas a Firefox. Recomendaciones listas para Tabby sobre `extName`/`extDescription` (`1.10.24`), rehacer capturas con UI `1.10.23` y palancas gratuitas. Sigue pendiente: export CWS bloqueado por reautenticación de Google (`TAB-19`, sin fila 20-26-12 en `semanal.csv`), lectura CTR `TG-10` el 04-01, TinyLaunch 11-01-2027, Uneed 09-05-2027, Bug.hr HTTP 500 y outreach frío en pausa desde el 20-12.",
       "next": "Coordinar con Tabby las capturas `1.10.23` (y vídeo corto 40 s / directorios gratuitos) y retomar export CWS cuando haya sesión de Google; lectura CTR `TG-10` el 04-01.",
       "block": null
     },
@@ -369,5 +369,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "a1c08807"
+  "contentHash": "bc24f3f0"
 }
