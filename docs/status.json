@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T17:53:44+01:00",
-  "sourceMtime": "2026-12-29T17:53:33+01:00",
+  "generatedAt": "2026-12-29T17:56:44+01:00",
+  "sourceMtime": "2026-12-29T17:56:01+01:00",
   "bots": [
     {
       "id": "dev",
@@ -8,8 +8,8 @@
       "status": "pausado",
       "task": "Tabner Dev",
       "since": null,
-      "detail": "informe `dev/1124/corte-r1-75fc071.md`. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline. Borrado automático de perfiles `f4m1` activo (`ffperf-*`, `*-ext` y `*-prof` del propio lote). Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
-      "next": "Esperar veredicto de QA sobre la `1.10.24` r1 (`75fc07150b24`).",
+      "detail": "Corte `r1` de `1.10.24` (`75fc07150b24`, rama `dev/1124`) retenido para auditoría independiente y rehacer la verificación; no entregado a QA. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline. Borrado automático de perfiles `f4m1` activo (`ffperf-*`, `*-ext` y `*-prof` del propio lote). Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
+      "next": "Auditar diff contra criterios UX-1229-01..05 y M1–M3, corregir defectos, calibrar y ejecutar verificación honesta y dejar listo el corte para QA.",
       "block": null
     },
     {
@@ -262,8 +262,8 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "informe `dev/1124/corte-r1-75fc071.md`. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline. Borrado automático de perfiles `f4m1` activo (`ffperf-*`, `*-ext` y `*-prof` del propio lote). Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
-      "next": "Esperar veredicto de QA sobre la `1.10.24` r1 (`75fc07150b24`).",
+      "summary": "Corte `r1` de `1.10.24` (`75fc07150b24`, rama `dev/1124`) retenido para auditoría independiente y rehacer la verificación; no entregado a QA. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline. Borrado automático de perfiles `f4m1` activo (`ffperf-*`, `*-ext` y `*-prof` del propio lote). Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
+      "next": "Auditar diff contra criterios UX-1229-01..05 y M1–M3, corregir defectos, calibrar y ejecutar verificación honesta y dejar listo el corte para QA.",
       "block": ""
     },
     {
@@ -369,5 +369,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "307480c1"
+  "contentHash": "e2fdc1e7"
 }
