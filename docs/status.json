@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T18:34:30+01:00",
+  "generatedAt": "2026-12-29T18:36:00+01:00",
   "sourceMtime": "2026-12-29T17:56:01+01:00",
   "bots": [
     {
@@ -7,8 +7,8 @@
       "name": "Dev",
       "status": "activo",
       "task": "Tabner Dev",
-      "since": "2026-12-29T18:33:47+01:00",
-      "detail": "Turno DEV desde 2026-12-29T18:33:47+01:00",
+      "since": "2026-12-29T18:35:57+01:00",
+      "detail": "Turno DEV desde 2026-12-29T18:35:57+01:00",
       "next": "Auditar diff contra criterios UX-1229-01..05 y M1–M3, corregir defectos, calibrar y ejecutar verificación honesta y dejar listo el corte para QA.",
       "block": null
     },
@@ -369,5 +369,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "ee19b143"
+  "contentHash": "5b469791"
 }
