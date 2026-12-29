@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-29T17:46:13+01:00",
-  "sourceMtime": "2026-12-29T17:08:56+01:00",
+  "generatedAt": "2026-12-29T17:53:44+01:00",
+  "sourceMtime": "2026-12-29T17:53:33+01:00",
   "bots": [
     {
       "id": "dev",
       "name": "Dev",
-      "status": "activo",
+      "status": "pausado",
       "task": "Tabner Dev",
       "since": null,
-      "detail": "En curso `dev/1124` (`1.10.24`, `DECISIONES.md` `f897100` + `25549a4`): `UX-1229-01` a `05` hechos (`d0037cfba23a`); implementando C6 M1, C7 M2 y C8 M3, ampliando verificación real y cerrando corte `r1` para QA. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline de la `1.10.24`. Borrado automático de perfiles `f4m1` activo (`ffperf-*`, `*-ext` y `*-prof` del propio lote). Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
-      "next": "Completar M1–M3, verificación real (incluido popup real), suite completa única (`ab097f3`), smoke Chrome/Firefox y paquete `r1`.",
+      "detail": "informe `dev/1124/corte-r1-75fc071.md`. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline. Borrado automático de perfiles `f4m1` activo (`ffperf-*`, `*-ext` y `*-prof` del propio lote). Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
+      "next": "Esperar veredicto de QA sobre la `1.10.24` r1 (`75fc07150b24`).",
       "block": null
     },
     {
@@ -260,10 +260,10 @@
       "bots": [
         "Dev"
       ],
-      "status": "activo",
+      "status": "pausado",
       "since": null,
-      "summary": "En curso `dev/1124` (`1.10.24`, `DECISIONES.md` `f897100` + `25549a4`): `UX-1229-01` a `05` hechos (`d0037cfba23a`); implementando C6 M1, C7 M2 y C8 M3, ampliando verificación real y cerrando corte `r1` para QA. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline de la `1.10.24`. Borrado automático de perfiles `f4m1` activo (`ffperf-*`, `*-ext` y `*-prof` del propio lote). Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
-      "next": "Completar M1–M3, verificación real (incluido popup real), suite completa única (`ab097f3`), smoke Chrome/Firefox y paquete `r1`.",
+      "summary": "informe `dev/1124/corte-r1-75fc071.md`. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline. Borrado automático de perfiles `f4m1` activo (`ffperf-*`, `*-ext` y `*-prof` del propio lote). Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
+      "next": "Esperar veredicto de QA sobre la `1.10.24` r1 (`75fc07150b24`).",
       "block": ""
     },
     {
@@ -369,5 +369,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "fff5b08e"
+  "contentHash": "307480c1"
 }
