@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:50:18+01:00",
+  "generatedAt": "2026-12-29T20:12:49+01:00",
   "sourceMtime": "2026-12-29T19:12:16+01:00",
   "bots": [
     {
@@ -16,9 +16,9 @@
       "id": "qa",
       "name": "QA",
       "status": "activo",
-      "task": "1.10.24 r1 E2E Chrome fase 2b",
-      "since": "2026-12-29T19:50:15+01:00",
-      "detail": "Turno QA desde 2026-12-29T19:50:15+01:00: 1.10.24 r1 E2E Chrome fase 2b",
+      "task": "1.10.24 r1 fase 2c Chrome cierre y Firefox",
+      "since": "2026-12-29T20:12:46+01:00",
+      "detail": "Turno QA desde 2026-12-29T20:12:46+01:00: 1.10.24 r1 fase 2c Chrome cierre y Firefox",
       "next": "E2E en navegador real, rendimiento estricto `0ce7224`/`c123b4c` y veredicto en `qa/1.10.24.md`.",
       "block": null
     },
@@ -369,5 +369,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "1598b35"
+  "contentHash": "e7d0a0c5"
 }
