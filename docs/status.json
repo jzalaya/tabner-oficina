@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T10:30:09+01:00",
-  "sourceMtime": "2026-12-29T10:29:40+01:00",
+  "generatedAt": "2026-12-29T14:38:01+01:00",
+  "sourceMtime": "2026-12-29T14:37:19+01:00",
   "bots": [
     {
       "id": "dev",
@@ -8,7 +8,7 @@
       "status": "pausado",
       "task": "Tabner Dev",
       "since": null,
-      "detail": "Libre. `1.10.23` cerrada en git el 26-12-2026 09:11 CET (`dev/1123` `91041ca531d1`, `origin/main` `051357fb602d`, tag anotado `v1.10.23` `e1e1f763a76e`). `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline de la `1.10.24`. Hecho el 28-12-2026 (decisión de Carlos `t80s478`, `DECISIONES.md` `ea95905`): el borrado automático al final de cada lote de `f4m1` cubre `ffperf-*`, `*-ext` y `*-prof`, solo los perfiles que creó el propio lote, después de cerrar el navegador y guardar los resultados, también si el lote falla. Cambiado en `ffqa/scripts/ffperf-e3e-v5.py`, `v6`, `v7`, `ffqa/scripts-qa-lagff/lag-check-ff.py`, `ffqa/scripts/e2lib.py` y `cr/scripts/e2lib.py` y sus copias `scripts-qa-fc4f704` y `scripts-qa-lag` (en Chromium el borrado pasa de `close()` al final del proceso). Pruebas sintéticas: 63 comprobaciones, 0 fallos. Log `dev/limpieza-f4m1-2026-12-28/verificacion.log`. Sin unidad nueva hasta definir el alcance de la `1.10.24`.",
+      "detail": "Libre. `1.10.23` cerrada en git el 26-12-2026. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline de la `1.10.24`. Borrado automático de perfiles `f4m1` hecho el 28-12: al final de cada lote se borran solo los perfiles `ffperf-*`, `*-ext` y `*-prof` que creó el propio lote. Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
       "next": "Esperar el alcance de la `1.10.24`.",
       "block": null
     },
@@ -18,7 +18,7 @@
       "status": "pausado",
       "task": "Tabner QA",
       "since": null,
-      "detail": "Sin versión candidata. Último veredicto: `1.10.23` r10 (`3ac96610a54c`) APROBADO, versión APTA, el 26-12-2026 04:18 CET (`qa/1.10.23.md`). `turno.py ver`: libre.",
+      "detail": "Sin versión candidata. Último veredicto: `1.10.23` r10 (`3ac96610a54c`) APROBADO, versión APTA, el 26-12-2026 04:18 CET (`qa/1.10.23.md`). Regla vigente: `turno.py` en vigor (`turno.py ver`: libre).",
       "next": "Esperar la próxima entrega de Dev de la `1.10.24`.",
       "block": null
     },
@@ -35,11 +35,11 @@
     {
       "id": "growth",
       "name": "Growth",
-      "status": "activo",
+      "status": "pausado",
       "task": "Growth",
       "since": null,
-      "detail": "Completado el 28-12: `tabner.es` commit `8061b3b` (home EN/ES con copy `1.10.23`, bloques `.mid-cta`, nueva `/es/mejor-gestor-de-pestanas-chrome/`, sin `⚠ Beta`) + commit `acda5e2` (2 guías SEO EN `/tab-session-manager-alternative/` y `/chrome-too-many-tabs/`, sitemap reenviado en GSC HTTP 204) + commit `d535061` (capturas EN/ES de la home, boards y sessions, actualizadas a la UI `1.10.23`; `deploy.yml` `52350540217` `success`, HTTP 200 y WebP verificadas en vivo). AMO: descripciones EN/ES `1.10.23` + 5 previews `1.10.23` (`502594–502598`). 10 capturas `1.10.23` EN/ES en `growth/ficha-cws-2026-12/capturas-1123/`. Vídeo promocional v3 (https://youtu.be/Y0rycABE5UM) desplegado en las portadas de los 9 idiomas de `tabner.es` (en, es, de, fr, pt-br, it, zh-cn, ja, ko; `tabner-web` `8390445`, `deploy.yml` `52406407060` `success`, HTTP 200 y vídeo verificados en vivo en las 9): sección «See Tabner in 40 seconds» / «Mira Tabner en 40 segundos» tras el hero, facade ligera con póster WebP local de 12 KB y `youtube-nocookie.com` solo al clic. Ambos (10 capturas `1.10.23` + vídeo https://youtu.be/Y0rycABE5UM) quedan listos para subir a la ficha CWS en cuanto se apruebe la revisión en curso. 2 PRs a awesome lists abiertos: `gendotnew/chrome-extensions#177` y `YSGStudyHards/Awesome-Tools#606`. Pendiente: ficha CWS enviada por Tabby el 28-12 en «Pendiente de revisión» (subir `capturas-1123/` a CWS solo cuando se apruebe, para no pisarla); `extName`/`extDescription` sin cambios 28 días; vídeo 40 s EN publicado por Redes en YouTube e integrado en tabner.es; lectura CTR de las guías de problemas el 04-01-2027; TinyLaunch 11-01-2027; LogicielPro esperando confirmación directa de Carlos en el chat de Growth; Bug.hr reintento otro día; outreach en frío y Reddit en pausa; `turno.py` libre.",
-      "next": "Subir `capturas-1123/` y el vídeo https://youtu.be/Y0rycABE5UM a CWS cuando se apruebe la revisión en curso; seguir PRs de awesome lists; lectura CTR el 04-01-2027.",
+      "detail": "Hecho el 28-12: `tabner.es` con copy y capturas `1.10.23` y 2 guías SEO EN (`8061b3b`, `acda5e2`, `d535061`); AMO con descripciones EN/ES y 5 previews `1.10.23`. 10 capturas `1.10.23` EN/ES en `growth/ficha-cws-2026-12/capturas-1123/`. El vídeo promocional v3 (https://youtu.be/Y0rycABE5UM) lo subió Tabby a YouTube; Growth lo publicó en las portadas de los 9 idiomas de `tabner.es` (`8390445`, 29-12). 2 PRs a awesome lists abiertos: `gendotnew/chrome-extensions#177` y `YSGStudyHards/Awesome-Tools#606`. Pendientes: `extName`/`extDescription` sin cambios durante 28 días desde el 28-12; lectura CTR de las guías de problemas el 04-01-2027; TinyLaunch 11-01-2027; Uneed 09-05-2027 (programado por Carlos); Bug.hr devolvió HTTP 500, reintentar otro día. Reglas vigentes: outreach en frío en pausa; Reddit en pausa.",
+      "next": "Seguir los PRs de awesome lists; lectura CTR el 04-01-2027; TinyLaunch el 11-01-2027. Cuando se apruebe la revisión de la ficha CWS, Tabby (no Growth) enlaza el vídeo https://youtu.be/Y0rycABE5UM y sube `capturas-1123/`.",
       "block": null
     },
     {
@@ -48,7 +48,7 @@
       "status": "pausado",
       "task": "Redes",
       "since": null,
-      "detail": "PAUSA PREVENTIVA de Reddit `u/tabnerapp` desde el 27-12-2026 10:23: durante una revisión de solo lectura el navegador registró peticiones de escritura no realizadas por Redes (vote, friend, submit, register, comment, login); origen y efecto desconocidos. No abrir Reddit ni cambiar credenciales hasta que Carlos decida. Las demás redes siguen igual. 29-12: carrusel «Limpieza de fin de año para tus pestañas» en IG (https://www.instagram.com/p/DhhwOfNm2DA/) y Página FB (permalink en tracker.csv), por separado y sin promoción; 1 respuesta útil en X sin enlace (https://x.com/tabnerapp/status/2137843372991946960), cuenta comprobada, sin avisos; impresiones recientes 2-18. Ritmo X: X @tabnerapp, como máximo 2 respuestas al día sin enlace; plan `tabner-marketing/plan-semana-2026-12-28.md`.",
+      "detail": "PAUSA PREVENTIVA de Reddit `u/tabnerapp` desde el 27-12-2026 10:23: durante una revisión de solo lectura el navegador registró peticiones de escritura no realizadas por Redes (vote, friend, submit, register, comment, login); origen y efecto desconocidos. No abrir Reddit ni cambiar credenciales hasta que Carlos decida. Las demás redes siguen igual. 29-12: carrusel «Limpieza de fin de año para tus pestañas» en IG (https://www.instagram.com/p/DhhwOfNm2DA/) y Página FB, sin promoción; 1 respuesta útil en X sin enlace. Ritmo de X: @tabnerapp, como máximo 2 respuestas al día sin enlace; plan `tabner-marketing/plan-semana-2026-12-28.md`.",
       "next": "Seguir con X, IG, FB y YT según el plan. Reddit sigue en pausa.",
       "block": null
     },
@@ -58,8 +58,8 @@
       "status": "pausado",
       "task": "Tabby",
       "since": null,
-      "detail": "`1.10.23` (`3ac96610a54c`) publicada en vivo en CWS y AMO (`id 6928109`), verificado el 26-12-2026 09:09 CET; cierre git hecho por Dev (`main` `051357fb602d`, tag `v1.10.23`). Propuesta a Carlos para la `1.10.24`: dedicarla a que más usuarios mantengan Tabner activado (retención) y a mejorar la nueva pestaña, la queja más repetida entre quienes desinstalan (27-12). Sin respuesta todavía. También propuesto a Carlos una revisión diagnóstica de la anomalía de Reddit del 27-12; sin respuesta.",
-      "next": "Esperar la decisión de Carlos sobre el alcance de la `1.10.24` y sobre Reddit; después encargar la `1.10.24`. Medición semanal CWS prevista el 28-12 a las 10:00 (necesita la sesión de Google de Carlos).",
+      "detail": "`1.10.23` (`3ac96610a54c`) publicada en CWS y AMO el 26-12-2026 y cerrada en git (`main` `051357fb602d`, tag `v1.10.23`). Propuesta a Carlos para la `1.10.24`: retención y mejora de la nueva pestaña; sin respuesta. Propuesta a Carlos una revisión diagnóstica de la anomalía de Reddit del 27-12; sin respuesta. Medición semanal CWS del 28-12 hecha (`387df76`). Ficha CWS: descripción y capturas resueltas con la carta blanca `91a7cc0`; Tabby envió la ficha a revisión el 28-12.",
+      "next": "Esperar la decisión de Carlos sobre el alcance de la `1.10.24` y sobre Reddit; después encargar la `1.10.24`. Cuando termine la revisión de la ficha CWS, Tabby enlaza en la ficha el vídeo https://youtu.be/Y0rycABE5UM y sube las 10 capturas `1.10.23` de `growth/ficha-cws-2026-12/capturas-1123/` (`dba3326`). Siguiente medición semanal CWS el lunes 04-01-2027.",
       "block": null
     },
     {
@@ -251,9 +251,9 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "`1.10.23` (`3ac96610a54c`) publicada en vivo en CWS y AMO (`id 6928109`), verificado el 26-12-2026 09:09 CET; cierre git hecho por Dev (`main` `051357fb602d`, tag `v1.10.23`). Propuesta a Carlos para la `1.10.24`: dedicarla a que más usuarios mantengan Tabner activado (retención) y a mejorar la nueva pestaña, la queja más repetida entre quienes desinstalan (27-12). Sin respuesta todavía. También propuesto a Carlos una revisión diagnóstica de la anomalía de Reddit del 27-12; sin respuesta.",
-      "next": "Esperar la decisión de Carlos sobre el alcance de la `1.10.24` y sobre Reddit; después encargar la `1.10.24`. Medición semanal CWS prevista el 28-12 a las 10:00 (necesita la sesión de Google de Carlos).",
-      "block": "Decisiones de Carlos pendientes: alcance `1.10.24`, Reddit, descripción y capturas de la ficha CWS."
+      "summary": "`1.10.23` (`3ac96610a54c`) publicada en CWS y AMO el 26-12-2026 y cerrada en git (`main` `051357fb602d`, tag `v1.10.23`). Propuesta a Carlos para la `1.10.24`: retención y mejora de la nueva pestaña; sin respuesta. Propuesta a Carlos una revisión diagnóstica de la anomalía de Reddit del 27-12; sin respuesta. Medición semanal CWS del 28-12 hecha (`387df76`). Ficha CWS: descripción y capturas resueltas con la carta blanca `91a7cc0`; Tabby envió la ficha a revisión el 28-12.",
+      "next": "Esperar la decisión de Carlos sobre el alcance de la `1.10.24` y sobre Reddit; después encargar la `1.10.24`. Cuando termine la revisión de la ficha CWS, Tabby enlaza en la ficha el vídeo https://youtu.be/Y0rycABE5UM y sube las 10 capturas `1.10.23` de `growth/ficha-cws-2026-12/capturas-1123/` (`dba3326`). Siguiente medición semanal CWS el lunes 04-01-2027.",
+      "block": "Decisiones de Carlos pendientes: alcance de la `1.10.24` y revisión diagnóstica de Reddit."
     },
     {
       "name": "Tabner Dev",
@@ -262,7 +262,7 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "Libre. `1.10.23` cerrada en git el 26-12-2026 09:11 CET (`dev/1123` `91041ca531d1`, `origin/main` `051357fb602d`, tag anotado `v1.10.23` `e1e1f763a76e`). `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline de la `1.10.24`. Hecho el 28-12-2026 (decisión de Carlos `t80s478`, `DECISIONES.md` `ea95905`): el borrado automático al final de cada lote de `f4m1` cubre `ffperf-*`, `*-ext` y `*-prof`, solo los perfiles que creó el propio lote, después de cerrar el navegador y guardar los resultados, también si el lote falla. Cambiado en `ffqa/scripts/ffperf-e3e-v5.py`, `v6`, `v7`, `ffqa/scripts-qa-lagff/lag-check-ff.py`, `ffqa/scripts/e2lib.py` y `cr/scripts/e2lib.py` y sus copias `scripts-qa-fc4f704` y `scripts-qa-lag` (en Chromium el borrado pasa de `close()` al final del proceso). Pruebas sintéticas: 63 comprobaciones, 0 fallos. Log `dev/limpieza-f4m1-2026-12-28/verificacion.log`. Sin unidad nueva hasta definir el alcance de la `1.10.24`.",
+      "summary": "Libre. `1.10.23` cerrada en git el 26-12-2026. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline de la `1.10.24`. Borrado automático de perfiles `f4m1` hecho el 28-12: al final de cada lote se borran solo los perfiles `ffperf-*`, `*-ext` y `*-prof` que creó el propio lote. Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
       "next": "Esperar el alcance de la `1.10.24`.",
       "block": "Alcance de la `1.10.24` sin definir."
     },
@@ -273,7 +273,7 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "Sin versión candidata. Último veredicto: `1.10.23` r10 (`3ac96610a54c`) APROBADO, versión APTA, el 26-12-2026 04:18 CET (`qa/1.10.23.md`). `turno.py ver`: libre.",
+      "summary": "Sin versión candidata. Último veredicto: `1.10.23` r10 (`3ac96610a54c`) APROBADO, versión APTA, el 26-12-2026 04:18 CET (`qa/1.10.23.md`). Regla vigente: `turno.py` en vigor (`turno.py ver`: libre).",
       "next": "Esperar la próxima entrega de Dev de la `1.10.24`.",
       "block": ""
     },
@@ -304,10 +304,10 @@
       "bots": [
         "Growth"
       ],
-      "status": "activo",
+      "status": "pausado",
       "since": null,
-      "summary": "Completado el 28-12: `tabner.es` commit `8061b3b` (home EN/ES con copy `1.10.23`, bloques `.mid-cta`, nueva `/es/mejor-gestor-de-pestanas-chrome/`, sin `⚠ Beta`) + commit `acda5e2` (2 guías SEO EN `/tab-session-manager-alternative/` y `/chrome-too-many-tabs/`, sitemap reenviado en GSC HTTP 204) + commit `d535061` (capturas EN/ES de la home, boards y sessions, actualizadas a la UI `1.10.23`; `deploy.yml` `52350540217` `success`, HTTP 200 y WebP verificadas en vivo). AMO: descripciones EN/ES `1.10.23` + 5 previews `1.10.23` (`502594–502598`). 10 capturas `1.10.23` EN/ES en `growth/ficha-cws-2026-12/capturas-1123/`. Vídeo promocional v3 (https://youtu.be/Y0rycABE5UM) desplegado en las portadas de los 9 idiomas de `tabner.es` (en, es, de, fr, pt-br, it, zh-cn, ja, ko; `tabner-web` `8390445`, `deploy.yml` `52406407060` `success`, HTTP 200 y vídeo verificados en vivo en las 9): sección «See Tabner in 40 seconds» / «Mira Tabner en 40 segundos» tras el hero, facade ligera con póster WebP local de 12 KB y `youtube-nocookie.com` solo al clic. Ambos (10 capturas `1.10.23` + vídeo https://youtu.be/Y0rycABE5UM) quedan listos para subir a la ficha CWS en cuanto se apruebe la revisión en curso. 2 PRs a awesome lists abiertos: `gendotnew/chrome-extensions#177` y `YSGStudyHards/Awesome-Tools#606`. Pendiente: ficha CWS enviada por Tabby el 28-12 en «Pendiente de revisión» (subir `capturas-1123/` a CWS solo cuando se apruebe, para no pisarla); `extName`/`extDescription` sin cambios 28 días; vídeo 40 s EN publicado por Redes en YouTube e integrado en tabner.es; lectura CTR de las guías de problemas el 04-01-2027; TinyLaunch 11-01-2027; LogicielPro esperando confirmación directa de Carlos en el chat de Growth; Bug.hr reintento otro día; outreach en frío y Reddit en pausa; `turno.py` libre.",
-      "next": "Subir `capturas-1123/` y el vídeo https://youtu.be/Y0rycABE5UM a CWS cuando se apruebe la revisión en curso; seguir PRs de awesome lists; lectura CTR el 04-01-2027.",
+      "summary": "Hecho el 28-12: `tabner.es` con copy y capturas `1.10.23` y 2 guías SEO EN (`8061b3b`, `acda5e2`, `d535061`); AMO con descripciones EN/ES y 5 previews `1.10.23`. 10 capturas `1.10.23` EN/ES en `growth/ficha-cws-2026-12/capturas-1123/`. El vídeo promocional v3 (https://youtu.be/Y0rycABE5UM) lo subió Tabby a YouTube; Growth lo publicó en las portadas de los 9 idiomas de `tabner.es` (`8390445`, 29-12). 2 PRs a awesome lists abiertos: `gendotnew/chrome-extensions#177` y `YSGStudyHards/Awesome-Tools#606`. Pendientes: `extName`/`extDescription` sin cambios durante 28 días desde el 28-12; lectura CTR de las guías de problemas el 04-01-2027; TinyLaunch 11-01-2027; Uneed 09-05-2027 (programado por Carlos); Bug.hr devolvió HTTP 500, reintentar otro día. Reglas vigentes: outreach en frío en pausa; Reddit en pausa.",
+      "next": "Seguir los PRs de awesome lists; lectura CTR el 04-01-2027; TinyLaunch el 11-01-2027. Cuando se apruebe la revisión de la ficha CWS, Tabby (no Growth) enlaza el vídeo https://youtu.be/Y0rycABE5UM y sube `capturas-1123/`.",
       "block": "LogicielPro pendiente de confirmación directa de Carlos; outreach en frío y Reddit en pausa."
     },
     {
@@ -317,7 +317,7 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "PAUSA PREVENTIVA de Reddit `u/tabnerapp` desde el 27-12-2026 10:23: durante una revisión de solo lectura el navegador registró peticiones de escritura no realizadas por Redes (vote, friend, submit, register, comment, login); origen y efecto desconocidos. No abrir Reddit ni cambiar credenciales hasta que Carlos decida. Las demás redes siguen igual. 29-12: carrusel «Limpieza de fin de año para tus pestañas» en IG (https://www.instagram.com/p/DhhwOfNm2DA/) y Página FB (permalink en tracker.csv), por separado y sin promoción; 1 respuesta útil en X sin enlace (https://x.com/tabnerapp/status/2137843372991946960), cuenta comprobada, sin avisos; impresiones recientes 2-18. Ritmo X: X @tabnerapp, como máximo 2 respuestas al día sin enlace; plan `tabner-marketing/plan-semana-2026-12-28.md`.",
+      "summary": "PAUSA PREVENTIVA de Reddit `u/tabnerapp` desde el 27-12-2026 10:23: durante una revisión de solo lectura el navegador registró peticiones de escritura no realizadas por Redes (vote, friend, submit, register, comment, login); origen y efecto desconocidos. No abrir Reddit ni cambiar credenciales hasta que Carlos decida. Las demás redes siguen igual. 29-12: carrusel «Limpieza de fin de año para tus pestañas» en IG (https://www.instagram.com/p/DhhwOfNm2DA/) y Página FB, sin promoción; 1 respuesta útil en X sin enlace. Ritmo de X: @tabnerapp, como máximo 2 respuestas al día sin enlace; plan `tabner-marketing/plan-semana-2026-12-28.md`.",
       "next": "Seguir con X, IG, FB y YT según el plan. Reddit sigue en pausa.",
       "block": "Reddit en pausa preventiva hasta que Carlos decida."
     }
@@ -369,5 +369,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "a45a4a5e"
+  "contentHash": "3779f19b"
 }
