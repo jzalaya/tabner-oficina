@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T14:38:01+01:00",
-  "sourceMtime": "2026-12-29T14:37:19+01:00",
+  "generatedAt": "2026-12-29T16:17:40+01:00",
+  "sourceMtime": "2026-12-29T16:17:16+01:00",
   "bots": [
     {
       "id": "dev",
@@ -28,8 +28,8 @@
       "status": "pausado",
       "task": "Tabner UX",
       "since": null,
-      "detail": "Sin encargo en marcha. Última entrega: paquete de criterio y textos de la `1.10.23` (24-12 22:58). La ronda UX semanal toca el martes 29-12.",
-      "next": "Ronda semanal del 29-12; criterio de la `1.10.24` cuando se defina su alcance.",
+      "detail": "Ronda 29-12 hecha sobre `1.10.23`. Informe: `/workspace/tabner-ops/ux/2026-12-29.md`. Hallazgos nuevos: 1 alto, 4 medios y 7 bajos.",
+      "next": "Criterio de la `1.10.24` cuando se defina.",
       "block": null
     },
     {
@@ -284,8 +284,8 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "Sin encargo en marcha. Última entrega: paquete de criterio y textos de la `1.10.23` (24-12 22:58). La ronda UX semanal toca el martes 29-12.",
-      "next": "Ronda semanal del 29-12; criterio de la `1.10.24` cuando se defina su alcance.",
+      "summary": "Ronda 29-12 hecha sobre `1.10.23`. Informe: `/workspace/tabner-ops/ux/2026-12-29.md`. Hallazgos nuevos: 1 alto, 4 medios y 7 bajos.",
+      "next": "Criterio de la `1.10.24` cuando se defina.",
       "block": ""
     },
     {
@@ -369,5 +369,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "3779f19b"
+  "contentHash": "cc0ff8e0"
 }
