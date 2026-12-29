@@ -256,6 +256,7 @@ const ROSTER = [
   { id: "vision-monetizacion", name: "Vision Monetización", task: "Modelo de negocio de Vision" },
   { id: "vision-retencion", name: "Vision Retención", task: "Uso continuado de Vision" },
   { id: "vision-diseno", name: "Vision Diseño", task: "Marca y diseño de Vision" },
+  { id: "vision-desarrollo", name: "Vision Desarrollo", task: "Desarrollo de Vision" },
 ];
 const NO_PARTE = "Sin parte reciente en el tablero.";
 
