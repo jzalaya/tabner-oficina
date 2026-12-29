@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:01:57+01:00",
+  "generatedAt": "2026-12-29T17:02:42+01:00",
   "sourceMtime": "2026-12-29T16:57:51+01:00",
   "bots": [
     {
@@ -7,8 +7,8 @@
       "name": "Dev",
       "status": "activo",
       "task": "Tabner Dev",
-      "since": "2026-12-29T17:01:15+01:00",
-      "detail": "Turno DEV desde 2026-12-29T17:01:15+01:00",
+      "since": "2026-12-29T17:02:36+01:00",
+      "detail": "Turno DEV desde 2026-12-29T17:02:36+01:00",
       "next": "Completar `UX-1229-01` a `05` y sumar M1, M2 y M3 cuando UX entregue su criterio; después cerrar el corte y entregarlo a QA.",
       "block": null
     },
@@ -369,5 +369,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "cee01633"
+  "contentHash": "8d9a5077"
 }
