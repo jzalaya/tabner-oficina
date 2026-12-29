@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T19:12:02+01:00",
-  "sourceMtime": "2026-12-29T19:11:47+01:00",
+  "generatedAt": "2026-12-29T19:12:47+01:00",
+  "sourceMtime": "2026-12-29T19:12:16+01:00",
   "bots": [
     {
       "id": "dev",
@@ -15,11 +15,11 @@
     {
       "id": "qa",
       "name": "QA",
-      "status": "pausado",
-      "task": "Tabner QA",
-      "since": null,
-      "detail": "Sin versión candidata. Último veredicto: `1.10.23` r10 (`3ac96610a54c`) APROBADO, versión APTA, el 26-12-2026 04:18 CET (`qa/1.10.23.md`). Regla vigente: `turno.py` en vigor (`turno.py ver`: libre).",
-      "next": "Esperar la próxima entrega de Dev de la `1.10.24`.",
+      "status": "activo",
+      "task": "limpieza profiles 1.10.23 (421d84b)",
+      "since": "2026-12-29T19:12:15+01:00",
+      "detail": "Turno QA desde 2026-12-29T19:12:15+01:00: limpieza profiles 1.10.23 (421d84b)",
+      "next": "E2E en navegador real, rendimiento estricto `0ce7224`/`c123b4c` y veredicto en `qa/1.10.24.md`.",
       "block": null
     },
     {
@@ -271,10 +271,10 @@
       "bots": [
         "QA"
       ],
-      "status": "pausado",
+      "status": "activo",
       "since": null,
-      "summary": "Sin versión candidata. Último veredicto: `1.10.23` r10 (`3ac96610a54c`) APROBADO, versión APTA, el 26-12-2026 04:18 CET (`qa/1.10.23.md`). Regla vigente: `turno.py` en vigor (`turno.py ver`: libre).",
-      "next": "Esperar la próxima entrega de Dev de la `1.10.24`.",
+      "summary": "QA del corte `r1` de `1.10.24` (`38482ffa6a24`) en curso: fase 1 (paquete, diff, suite y criterios UX). Perfiles de `1.10.23` borrados (`421d84b`), `/workspace` 43% (51G) → 43% (51G). Regla vigente: `turno.py` en vigor.",
+      "next": "E2E en navegador real, rendimiento estricto `0ce7224`/`c123b4c` y veredicto en `qa/1.10.24.md`.",
       "block": ""
     },
     {
@@ -369,5 +369,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "e4ef5f8a"
+  "contentHash": "fbf45a9d"
 }
