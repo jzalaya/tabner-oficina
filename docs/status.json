@@ -1,26 +1,26 @@
 {
-  "generatedAt": "2026-12-29T21:42:52+01:00",
-  "sourceMtime": "2026-12-29T19:12:16+01:00",
+  "generatedAt": "2026-12-30T00:10:58+01:00",
+  "sourceMtime": "2026-12-29T22:27:13+01:00",
   "bots": [
     {
       "id": "dev",
       "name": "Dev",
-      "status": "pausado",
+      "status": "activo",
       "task": "Tabner Dev",
-      "since": null,
-      "detail": "Corte `r1` auditado de `1.10.24` (`38482ffa6a24`, rama `dev/1124`, paquete `/workspace/tabner-release/1.10.24/corte-38482ff/`, informe `dev/1124/corte-r1-38482ff.md`) entregado a QA; sustituye a `75fc071` y `2ff79a0`. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline. Borrado automático de perfiles `f4m1` activo (`ffperf-*`, `*-ext` y `*-prof` del propio lote). Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
-      "next": "Esperar el veredicto de QA sobre `38482ffa6a24` (funcional y rendimiento `0ce7224`/`c123b4c`).",
+      "since": "2026-12-30T00:08:24+01:00",
+      "detail": "Turno DEV desde 2026-12-30T00:08:24+01:00",
+      "next": "Aplicar ajuste M2 en commit propio, diagnosticar M6 con sondas cortas, optimizar memoria retenida, verificar en navegador, empaquetar `r2` y pasar Chrome F4 9p + lag rápido Edge/Firefox (`aee56cb`).",
       "block": null
     },
     {
       "id": "qa",
       "name": "QA",
-      "status": "activo",
-      "task": "1.10.24 r1 Chrome F4 l1",
-      "since": "2026-12-29T21:42:18+01:00",
-      "detail": "Turno QA desde 2026-12-29T21:42:18+01:00: 1.10.24 r1 Chrome F4 l1",
-      "next": "E2E en navegador real, rendimiento estricto `0ce7224`/`c123b4c` y veredicto en `qa/1.10.24.md`.",
-      "block": null
+      "status": "bloqueado",
+      "task": "Tabner QA",
+      "since": null,
+      "detail": "QA del corte `r1` de `1.10.24` (`38482ffa6a24`) cerrado: **BLOQUEADO** por Chrome F4 `M6_carga_MB` y `M6_5busquedas_MB` (prueba de signos, B peor 9/9; `l1` 6/8). E2E en Chrome, Firefox y Edge sin bloqueantes; Firefox F4 PASA por la regla (b). M2 reclasificado como observación no bloqueante. Veredicto en `qa/1.10.24.md`; informe `/workspace/tabner-qa/1.10.24/corte-r1/QA-corte-38482ffa6a24.md`. Regla vigente: `turno.py` en vigor.",
+      "next": "Re-probar `r2` cuando Dev lo entregue, con la batería completa de rendimiento.",
+      "block": "`1.10.24 r1` bloqueada por Chrome F4 M6."
     },
     {
       "id": "ux",
@@ -241,6 +241,16 @@
       "detail": "Sin parte reciente en el tablero.",
       "next": "",
       "block": null
+    },
+    {
+      "id": "vision-desarrollo",
+      "name": "Vision Desarrollo",
+      "status": "pausado",
+      "task": "Desarrollo de Vision",
+      "since": null,
+      "detail": "Sin parte reciente en el tablero.",
+      "next": "",
+      "block": null
     }
   ],
   "tasks": [
@@ -262,8 +272,8 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "Corte `r1` auditado de `1.10.24` (`38482ffa6a24`, rama `dev/1124`, paquete `/workspace/tabner-release/1.10.24/corte-38482ff/`, informe `dev/1124/corte-r1-38482ff.md`) entregado a QA; sustituye a `75fc071` y `2ff79a0`. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline. Borrado automático de perfiles `f4m1` activo (`ffperf-*`, `*-ext` y `*-prof` del propio lote). Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
-      "next": "Esperar el veredicto de QA sobre `38482ffa6a24` (funcional y rendimiento `0ce7224`/`c123b4c`).",
+      "summary": "Preparando `1.10.24 r2` en `dev/1124` (base `38482ffa6a24`): ajuste M2 pedido por Tabby y diagnóstico Chrome F4 M6 (+0,05 MB, 9/9) para reducir memoria retenida sin afectar Lag ni RSS Firefox. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline. Borrado automático de perfiles `f4m1` activo (`ffperf-*`, `*-ext` y `*-prof` del propio lote). Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
+      "next": "Aplicar ajuste M2 en commit propio, diagnosticar M6 con sondas cortas, optimizar memoria retenida, verificar en navegador, empaquetar `r2` y pasar Chrome F4 9p + lag rápido Edge/Firefox (`aee56cb`).",
       "block": ""
     },
     {
@@ -271,11 +281,11 @@
       "bots": [
         "QA"
       ],
-      "status": "activo",
+      "status": "bloqueado",
       "since": null,
-      "summary": "QA del corte `r1` de `1.10.24` (`38482ffa6a24`) en curso: fase 1 (paquete, diff, suite y criterios UX). Perfiles de `1.10.23` borrados (`421d84b`), `/workspace` 43% (51G) → 43% (51G). Regla vigente: `turno.py` en vigor.",
-      "next": "E2E en navegador real, rendimiento estricto `0ce7224`/`c123b4c` y veredicto en `qa/1.10.24.md`.",
-      "block": ""
+      "summary": "QA del corte `r1` de `1.10.24` (`38482ffa6a24`) cerrado: **BLOQUEADO** por Chrome F4 `M6_carga_MB` y `M6_5busquedas_MB` (prueba de signos, B peor 9/9; `l1` 6/8). E2E en Chrome, Firefox y Edge sin bloqueantes; Firefox F4 PASA por la regla (b). M2 reclasificado como observación no bloqueante. Veredicto en `qa/1.10.24.md`; informe `/workspace/tabner-qa/1.10.24/corte-r1/QA-corte-38482ffa6a24.md`. Regla vigente: `turno.py` en vigor.",
+      "next": "Re-probar `r2` cuando Dev lo entregue, con la batería completa de rendimiento.",
+      "block": "`1.10.24 r1` bloqueada por Chrome F4 M6."
     },
     {
       "name": "Tabner UX",
@@ -369,5 +379,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "5d95ba1"
+  "contentHash": "fd916a74"
 }
