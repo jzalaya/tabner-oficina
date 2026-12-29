@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T19:05:16+01:00",
-  "sourceMtime": "2026-12-29T18:50:11+01:00",
+  "generatedAt": "2026-12-29T19:10:32+01:00",
+  "sourceMtime": "2026-12-29T19:10:10+01:00",
   "bots": [
     {
       "id": "dev",
@@ -8,8 +8,8 @@
       "status": "pausado",
       "task": "Tabner Dev",
       "since": null,
-      "detail": "Corte `r1` de `1.10.24` (`2ff79a09ce63`, rama `dev/1124`) sigue retenido completando pruebas (store/GroupCard, tests unitarios de huecos M1/M2/C5, C4 Firefox 4 resoluciones y `de`/`fr` con descripción, arrastre real M2); no entregado a QA. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline. Borrado automático de perfiles `f4m1` activo (`ffperf-*`, `*-ext` y `*-prof` del propio lote). Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
-      "next": "Completar batería de pruebas, corregir huecos y reempaquetar corte final para QA.",
+      "detail": "Corte `r1` auditado de `1.10.24` (`38482ffa6a24`, rama `dev/1124`, paquete `/workspace/tabner-release/1.10.24/corte-38482ff/`, informe `dev/1124/corte-r1-38482ff.md`) listo para entrega a QA; sustituye a `75fc071` y `2ff79a0`. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline. Borrado automático de perfiles `f4m1` activo (`ffperf-*`, `*-ext` y `*-prof` del propio lote). Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
+      "next": "Entregar `38482ffa6a24` a Tabner QA para validación funcional y de rendimiento (`0ce7224`/`c123b4c`).",
       "block": null
     },
     {
@@ -262,8 +262,8 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "Corte `r1` de `1.10.24` (`2ff79a09ce63`, rama `dev/1124`) sigue retenido completando pruebas (store/GroupCard, tests unitarios de huecos M1/M2/C5, C4 Firefox 4 resoluciones y `de`/`fr` con descripción, arrastre real M2); no entregado a QA. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline. Borrado automático de perfiles `f4m1` activo (`ffperf-*`, `*-ext` y `*-prof` del propio lote). Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
-      "next": "Completar batería de pruebas, corregir huecos y reempaquetar corte final para QA.",
+      "summary": "Corte `r1` auditado de `1.10.24` (`38482ffa6a24`, rama `dev/1124`, paquete `/workspace/tabner-release/1.10.24/corte-38482ff/`, informe `dev/1124/corte-r1-38482ff.md`) listo para entrega a QA; sustituye a `75fc071` y `2ff79a0`. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline. Borrado automático de perfiles `f4m1` activo (`ffperf-*`, `*-ext` y `*-prof` del propio lote). Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
+      "next": "Entregar `38482ffa6a24` a Tabner QA para validación funcional y de rendimiento (`0ce7224`/`c123b4c`).",
       "block": ""
     },
     {
@@ -369,5 +369,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "5387dbdf"
+  "contentHash": "36f7aa53"
 }
