@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T08:56:58+01:00",
-  "sourceMtime": "2026-12-29T08:56:42+01:00",
+  "generatedAt": "2026-12-29T10:30:09+01:00",
+  "sourceMtime": "2026-12-29T10:29:40+01:00",
   "bots": [
     {
       "id": "dev",
@@ -48,7 +48,7 @@
       "status": "pausado",
       "task": "Redes",
       "since": null,
-      "detail": "PAUSA PREVENTIVA de Reddit `u/tabnerapp` desde el 27-12-2026 10:23: durante una revisión de solo lectura el navegador registró peticiones de escritura no realizadas por Redes (vote, friend, submit, register, comment, login); origen y efecto desconocidos. No abrir Reddit ni cambiar credenciales hasta que Carlos decida. Las demás redes siguen igual. 28-12: 1 respuesta útil en X sin enlace (https://x.com/tabnerapp/status/2137479972071854573), cuenta comprobada, sin avisos; impresiones recientes 2-6; plan sin IG/FB/YT hoy. Ritmo X: X @tabnerapp, como máximo 2 respuestas al día sin enlace; plan `tabner-marketing/plan-semana-2026-12-28.md`.",
+      "detail": "PAUSA PREVENTIVA de Reddit `u/tabnerapp` desde el 27-12-2026 10:23: durante una revisión de solo lectura el navegador registró peticiones de escritura no realizadas por Redes (vote, friend, submit, register, comment, login); origen y efecto desconocidos. No abrir Reddit ni cambiar credenciales hasta que Carlos decida. Las demás redes siguen igual. 29-12: carrusel «Limpieza de fin de año para tus pestañas» en IG (https://www.instagram.com/p/DhhwOfNm2DA/) y Página FB (permalink en tracker.csv), por separado y sin promoción; 1 respuesta útil en X sin enlace (https://x.com/tabnerapp/status/2137843372991946960), cuenta comprobada, sin avisos; impresiones recientes 2-18. Ritmo X: X @tabnerapp, como máximo 2 respuestas al día sin enlace; plan `tabner-marketing/plan-semana-2026-12-28.md`.",
       "next": "Seguir con X, IG, FB y YT según el plan. Reddit sigue en pausa.",
       "block": null
     },
@@ -317,7 +317,7 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "PAUSA PREVENTIVA de Reddit `u/tabnerapp` desde el 27-12-2026 10:23: durante una revisión de solo lectura el navegador registró peticiones de escritura no realizadas por Redes (vote, friend, submit, register, comment, login); origen y efecto desconocidos. No abrir Reddit ni cambiar credenciales hasta que Carlos decida. Las demás redes siguen igual. 28-12: 1 respuesta útil en X sin enlace (https://x.com/tabnerapp/status/2137479972071854573), cuenta comprobada, sin avisos; impresiones recientes 2-6; plan sin IG/FB/YT hoy. Ritmo X: X @tabnerapp, como máximo 2 respuestas al día sin enlace; plan `tabner-marketing/plan-semana-2026-12-28.md`.",
+      "summary": "PAUSA PREVENTIVA de Reddit `u/tabnerapp` desde el 27-12-2026 10:23: durante una revisión de solo lectura el navegador registró peticiones de escritura no realizadas por Redes (vote, friend, submit, register, comment, login); origen y efecto desconocidos. No abrir Reddit ni cambiar credenciales hasta que Carlos decida. Las demás redes siguen igual. 29-12: carrusel «Limpieza de fin de año para tus pestañas» en IG (https://www.instagram.com/p/DhhwOfNm2DA/) y Página FB (permalink en tracker.csv), por separado y sin promoción; 1 respuesta útil en X sin enlace (https://x.com/tabnerapp/status/2137843372991946960), cuenta comprobada, sin avisos; impresiones recientes 2-18. Ritmo X: X @tabnerapp, como máximo 2 respuestas al día sin enlace; plan `tabner-marketing/plan-semana-2026-12-28.md`.",
       "next": "Seguir con X, IG, FB y YT según el plan. Reddit sigue en pausa.",
       "block": "Reddit en pausa preventiva hasta que Carlos decida."
     }
@@ -369,5 +369,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "391fc331"
+  "contentHash": "a45a4a5e"
 }
