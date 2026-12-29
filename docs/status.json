@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T16:36:26+01:00",
-  "sourceMtime": "2026-12-29T16:35:43+01:00",
+  "generatedAt": "2026-12-29T16:43:56+01:00",
+  "sourceMtime": "2026-12-29T16:43:20+01:00",
   "bots": [
     {
       "id": "dev",
@@ -28,8 +28,8 @@
       "status": "pausado",
       "task": "Tabner UX",
       "since": null,
-      "detail": "Encargo de la `1.10.24` recibido el 29-12 (`t706s2549`). Informe base: `ux/2026-12-29.md`.",
-      "next": "Entregar a Dev criterio y textos en 9 idiomas de `UX-1229-01` a `05`; después, propuesta de retención y nueva pestaña para Tabby.",
+      "detail": "Criterio y textos de la `1.10.24` (`UX-1229-01` a `05`) entregados a Dev: `ux/2026-12-29-1.10.24-criterio.md` y `ux/2026-12-29-1.10.24-textos.json`. En preparación la propuesta de retención y nueva pestaña (`t706s2549`).",
+      "next": "Entregar solo a Tabby la propuesta de retención y nueva pestaña.",
       "block": null
     },
     {
@@ -284,8 +284,8 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "Encargo de la `1.10.24` recibido el 29-12 (`t706s2549`). Informe base: `ux/2026-12-29.md`.",
-      "next": "Entregar a Dev criterio y textos en 9 idiomas de `UX-1229-01` a `05`; después, propuesta de retención y nueva pestaña para Tabby.",
+      "summary": "Criterio y textos de la `1.10.24` (`UX-1229-01` a `05`) entregados a Dev: `ux/2026-12-29-1.10.24-criterio.md` y `ux/2026-12-29-1.10.24-textos.json`. En preparación la propuesta de retención y nueva pestaña (`t706s2549`).",
+      "next": "Entregar solo a Tabby la propuesta de retención y nueva pestaña.",
       "block": ""
     },
     {
@@ -369,5 +369,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "506651f5"
+  "contentHash": "74c6d88d"
 }
