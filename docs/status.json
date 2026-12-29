@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-29T19:03:01+01:00",
+  "generatedAt": "2026-12-29T19:03:46+01:00",
   "sourceMtime": "2026-12-29T18:50:11+01:00",
   "bots": [
     {
       "id": "dev",
       "name": "Dev",
-      "status": "pausado",
+      "status": "activo",
       "task": "Tabner Dev",
-      "since": null,
-      "detail": "Corte `r1` de `1.10.24` (`2ff79a09ce63`, rama `dev/1124`) sigue retenido completando pruebas (store/GroupCard, tests unitarios de huecos M1/M2/C5, C4 Firefox 4 resoluciones y `de`/`fr` con descripción, arrastre real M2); no entregado a QA. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline. Borrado automático de perfiles `f4m1` activo (`ffperf-*`, `*-ext` y `*-prof` del propio lote). Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
+      "since": "2026-12-29T19:03:46+01:00",
+      "detail": "Turno DEV desde 2026-12-29T19:03:46+01:00",
       "next": "Completar batería de pruebas, corregir huecos y reempaquetar corte final para QA.",
       "block": null
     },
@@ -369,5 +369,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "5387dbdf"
+  "contentHash": "3542af0d"
 }
