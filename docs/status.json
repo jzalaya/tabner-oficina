@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T17:34:13+01:00",
+  "generatedAt": "2026-12-29T17:35:43+01:00",
   "sourceMtime": "2026-12-29T17:08:56+01:00",
   "bots": [
     {
@@ -7,8 +7,8 @@
       "name": "Dev",
       "status": "activo",
       "task": "Tabner Dev",
-      "since": "2026-12-29T17:33:53+01:00",
-      "detail": "Turno DEV desde 2026-12-29T17:33:53+01:00",
+      "since": "2026-12-29T17:35:19+01:00",
+      "detail": "Turno DEV desde 2026-12-29T17:35:19+01:00",
       "next": "Completar M1–M3, verificación real (incluido popup real), suite completa única (`ab097f3`), smoke Chrome/Firefox y paquete `r1`.",
       "block": null
     },
@@ -369,5 +369,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "22688696"
+  "contentHash": "5409d312"
 }
