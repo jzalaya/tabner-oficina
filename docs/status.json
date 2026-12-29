@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-29T16:43:56+01:00",
-  "sourceMtime": "2026-12-29T16:43:20+01:00",
+  "generatedAt": "2026-12-29T16:46:56+01:00",
+  "sourceMtime": "2026-12-29T16:46:24+01:00",
   "bots": [
     {
       "id": "dev",
       "name": "Dev",
-      "status": "pausado",
+      "status": "activo",
       "task": "Tabner Dev",
       "since": null,
-      "detail": "Libre. `1.10.23` cerrada en git el 26-12-2026. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline de la `1.10.24`. Borrado automático de perfiles `f4m1` hecho el 28-12: al final de cada lote se borran solo los perfiles `ffperf-*`, `*-ext` y `*-prof` que creó el propio lote. Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
-      "next": "Implementar en `dev/1124` los arreglos `UX-1229-01` a `05` cuando UX entregue criterio y textos.",
+      "detail": "En curso `dev/1124` (`1.10.24`, `DECISIONES.md` `f897100`): implementando a mano `UX-1229-01` a `05` en `/workspace/wt/dev-1124` sin cerrar el corte final. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline de la `1.10.24`. Borrado automático de perfiles `f4m1` activo (`ffperf-*`, `*-ext` y `*-prof` del propio lote). Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
+      "next": "Completar `UX-1229-01` a `05`, verificar en tests focales y navegador real en las 5 resoluciones y esperar confirmación de Tabby sobre si se suman mejoras antes de cerrar el corte.",
       "block": null
     },
     {
@@ -260,10 +260,10 @@
       "bots": [
         "Dev"
       ],
-      "status": "pausado",
+      "status": "activo",
       "since": null,
-      "summary": "Libre. `1.10.23` cerrada en git el 26-12-2026. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline de la `1.10.24`. Borrado automático de perfiles `f4m1` hecho el 28-12: al final de cada lote se borran solo los perfiles `ffperf-*`, `*-ext` y `*-prof` que creó el propio lote. Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
-      "next": "Implementar en `dev/1124` los arreglos `UX-1229-01` a `05` cuando UX entregue criterio y textos.",
+      "summary": "En curso `dev/1124` (`1.10.24`, `DECISIONES.md` `f897100`): implementando a mano `UX-1229-01` a `05` en `/workspace/wt/dev-1124` sin cerrar el corte final. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline de la `1.10.24`. Borrado automático de perfiles `f4m1` activo (`ffperf-*`, `*-ext` y `*-prof` del propio lote). Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
+      "next": "Completar `UX-1229-01` a `05`, verificar en tests focales y navegador real en las 5 resoluciones y esperar confirmación de Tabby sobre si se suman mejoras antes de cerrar el corte.",
       "block": ""
     },
     {
@@ -369,5 +369,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "74c6d88d"
+  "contentHash": "c34c4130"
 }
