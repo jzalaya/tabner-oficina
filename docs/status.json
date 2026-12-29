@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T16:57:27+01:00",
-  "sourceMtime": "2026-12-29T16:57:13+01:00",
+  "generatedAt": "2026-12-29T16:58:12+01:00",
+  "sourceMtime": "2026-12-29T16:57:51+01:00",
   "bots": [
     {
       "id": "dev",
@@ -8,8 +8,8 @@
       "status": "activo",
       "task": "Tabner Dev",
       "since": null,
-      "detail": "En curso `dev/1124` (`1.10.24`, `DECISIONES.md` `f897100`): implementando a mano `UX-1229-01` a `05` en `/workspace/wt/dev-1124` sin cerrar el corte final. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline de la `1.10.24`. Borrado automático de perfiles `f4m1` activo (`ffperf-*`, `*-ext` y `*-prof` del propio lote). Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
-      "next": "Completar `UX-1229-01` a `05`, verificar en tests focales y navegador real en las 5 resoluciones y esperar confirmación de Tabby sobre si se suman mejoras antes de cerrar el corte.",
+      "detail": "En curso `dev/1124` (`1.10.24`, `DECISIONES.md` `f897100`): implementando a mano `UX-1229-01` a `05` en `/workspace/wt/dev-1124`. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline de la `1.10.24`. Borrado automático de perfiles `f4m1` activo (`ffperf-*`, `*-ext` y `*-prof` del propio lote). Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
+      "next": "Completar `UX-1229-01` a `05` y sumar M1, M2 y M3 cuando UX entregue su criterio; después cerrar el corte y entregarlo a QA.",
       "block": null
     },
     {
@@ -28,8 +28,8 @@
       "status": "pausado",
       "task": "Tabner UX",
       "since": null,
-      "detail": "Criterio y textos de la `1.10.24` entregados a Dev (`ux/2026-12-29-1.10.24-criterio.md`). Propuesta de retención y nueva pestaña entregada a Tabby (`ux/2026-12-29-propuesta-retencion-nueva-pestana.md`).",
-      "next": "Si Carlos elige alguna mejora de la propuesta, preparar su criterio y textos. Si no, ronda semanal del 05-01-2027.",
+      "detail": "Carlos eligió M1, M2 y M3 para la `1.10.24` (`t707s2557`). Criterio de `UX-1229-01` a `05` ya entregado a Dev.",
+      "next": "Entregar a Dev criterio y textos en 9 idiomas de M1, M2 y M3.",
       "block": null
     },
     {
@@ -58,8 +58,8 @@
       "status": "pausado",
       "task": "Tabby",
       "since": null,
-      "detail": "`1.10.23` (`3ac96610a54c`) publicada en CWS y AMO el 26-12-2026 y cerrada en git (`main` `051357fb602d`, tag `v1.10.23`). `1.10.24` aprobada el 29-12 (`t706s2549`): arreglos `UX-1229-01` a `05` y propuesta de mejoras de retención y nueva pestaña. Propuesta a Carlos una revisión diagnóstica de la anomalía de Reddit del 27-12; sin respuesta. Medición semanal CWS del 28-12 hecha (`387df76`). Ficha CWS: descripción y capturas resueltas con la carta blanca `91a7cc0`; Tabby envió la ficha a revisión el 28-12.",
-      "next": "Cuando Carlos elija entre M1–M3 (`ux/2026-12-29-propuesta-retencion-nueva-pestana.md`), confirmar a Dev el alcance final de la `1.10.24`; esperar su decisión sobre Reddit. Cuando termine la revisión de la ficha CWS, Tabby enlaza en la ficha el vídeo https://youtu.be/Y0rycABE5UM y sube las 10 capturas `1.10.23` de `growth/ficha-cws-2026-12/capturas-1123/` (`dba3326`). Siguiente medición semanal CWS el lunes 04-01-2027.",
+      "detail": "`1.10.23` (`3ac96610a54c`) publicada en CWS y AMO el 26-12-2026 y cerrada en git (`main` `051357fb602d`, tag `v1.10.23`). `1.10.24` aprobada el 29-12 (`t706s2549`): arreglos `UX-1229-01` a `05` más M1, M2 y M3 (`t707s2557`). Propuesta a Carlos una revisión diagnóstica de la anomalía de Reddit del 27-12; sin respuesta. Medición semanal CWS del 28-12 hecha (`387df76`). Ficha CWS: descripción y capturas resueltas con la carta blanca `91a7cc0`; Tabby envió la ficha a revisión el 28-12.",
+      "next": "Esperar el veredicto de QA sobre la `1.10.24`; esperar su decisión sobre Reddit. Cuando termine la revisión de la ficha CWS, Tabby enlaza en la ficha el vídeo https://youtu.be/Y0rycABE5UM y sube las 10 capturas `1.10.23` de `growth/ficha-cws-2026-12/capturas-1123/` (`dba3326`). Siguiente medición semanal CWS el lunes 04-01-2027.",
       "block": null
     },
     {
@@ -251,9 +251,9 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "`1.10.23` (`3ac96610a54c`) publicada en CWS y AMO el 26-12-2026 y cerrada en git (`main` `051357fb602d`, tag `v1.10.23`). `1.10.24` aprobada el 29-12 (`t706s2549`): arreglos `UX-1229-01` a `05` y propuesta de mejoras de retención y nueva pestaña. Propuesta a Carlos una revisión diagnóstica de la anomalía de Reddit del 27-12; sin respuesta. Medición semanal CWS del 28-12 hecha (`387df76`). Ficha CWS: descripción y capturas resueltas con la carta blanca `91a7cc0`; Tabby envió la ficha a revisión el 28-12.",
-      "next": "Cuando Carlos elija entre M1–M3 (`ux/2026-12-29-propuesta-retencion-nueva-pestana.md`), confirmar a Dev el alcance final de la `1.10.24`; esperar su decisión sobre Reddit. Cuando termine la revisión de la ficha CWS, Tabby enlaza en la ficha el vídeo https://youtu.be/Y0rycABE5UM y sube las 10 capturas `1.10.23` de `growth/ficha-cws-2026-12/capturas-1123/` (`dba3326`). Siguiente medición semanal CWS el lunes 04-01-2027.",
-      "block": "Decisiones de Carlos pendientes: mejoras M1–M3 para la `1.10.24` y revisión diagnóstica de Reddit."
+      "summary": "`1.10.23` (`3ac96610a54c`) publicada en CWS y AMO el 26-12-2026 y cerrada en git (`main` `051357fb602d`, tag `v1.10.23`). `1.10.24` aprobada el 29-12 (`t706s2549`): arreglos `UX-1229-01` a `05` más M1, M2 y M3 (`t707s2557`). Propuesta a Carlos una revisión diagnóstica de la anomalía de Reddit del 27-12; sin respuesta. Medición semanal CWS del 28-12 hecha (`387df76`). Ficha CWS: descripción y capturas resueltas con la carta blanca `91a7cc0`; Tabby envió la ficha a revisión el 28-12.",
+      "next": "Esperar el veredicto de QA sobre la `1.10.24`; esperar su decisión sobre Reddit. Cuando termine la revisión de la ficha CWS, Tabby enlaza en la ficha el vídeo https://youtu.be/Y0rycABE5UM y sube las 10 capturas `1.10.23` de `growth/ficha-cws-2026-12/capturas-1123/` (`dba3326`). Siguiente medición semanal CWS el lunes 04-01-2027.",
+      "block": "Decisión de Carlos pendiente: revisión diagnóstica de Reddit."
     },
     {
       "name": "Tabner Dev",
@@ -262,8 +262,8 @@
       ],
       "status": "activo",
       "since": null,
-      "summary": "En curso `dev/1124` (`1.10.24`, `DECISIONES.md` `f897100`): implementando a mano `UX-1229-01` a `05` en `/workspace/wt/dev-1124` sin cerrar el corte final. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline de la `1.10.24`. Borrado automático de perfiles `f4m1` activo (`ffperf-*`, `*-ext` y `*-prof` del propio lote). Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
-      "next": "Completar `UX-1229-01` a `05`, verificar en tests focales y navegador real en las 5 resoluciones y esperar confirmación de Tabby sobre si se suman mejoras antes de cerrar el corte.",
+      "summary": "En curso `dev/1124` (`1.10.24`, `DECISIONES.md` `f897100`): implementando a mano `UX-1229-01` a `05` en `/workspace/wt/dev-1124`. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline de la `1.10.24`. Borrado automático de perfiles `f4m1` activo (`ffperf-*`, `*-ext` y `*-prof` del propio lote). Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
+      "next": "Completar `UX-1229-01` a `05` y sumar M1, M2 y M3 cuando UX entregue su criterio; después cerrar el corte y entregarlo a QA.",
       "block": ""
     },
     {
@@ -284,8 +284,8 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "Criterio y textos de la `1.10.24` entregados a Dev (`ux/2026-12-29-1.10.24-criterio.md`). Propuesta de retención y nueva pestaña entregada a Tabby (`ux/2026-12-29-propuesta-retencion-nueva-pestana.md`).",
-      "next": "Si Carlos elige alguna mejora de la propuesta, preparar su criterio y textos. Si no, ronda semanal del 05-01-2027.",
+      "summary": "Carlos eligió M1, M2 y M3 para la `1.10.24` (`t707s2557`). Criterio de `UX-1229-01` a `05` ya entregado a Dev.",
+      "next": "Entregar a Dev criterio y textos en 9 idiomas de M1, M2 y M3.",
       "block": ""
     },
     {
@@ -369,5 +369,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "cbeb736b"
+  "contentHash": "ffcffd80"
 }
