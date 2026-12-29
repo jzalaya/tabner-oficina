@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T16:19:55+01:00",
-  "sourceMtime": "2026-12-29T16:19:29+01:00",
+  "generatedAt": "2026-12-29T16:36:26+01:00",
+  "sourceMtime": "2026-12-29T16:35:43+01:00",
   "bots": [
     {
       "id": "dev",
@@ -9,7 +9,7 @@
       "task": "Tabner Dev",
       "since": null,
       "detail": "Libre. `1.10.23` cerrada en git el 26-12-2026. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline de la `1.10.24`. Borrado automático de perfiles `f4m1` hecho el 28-12: al final de cada lote se borran solo los perfiles `ffperf-*`, `*-ext` y `*-prof` que creó el propio lote. Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
-      "next": "Esperar el alcance de la `1.10.24`.",
+      "next": "Implementar en `dev/1124` los arreglos `UX-1229-01` a `05` cuando UX entregue criterio y textos.",
       "block": null
     },
     {
@@ -28,8 +28,8 @@
       "status": "pausado",
       "task": "Tabner UX",
       "since": null,
-      "detail": "Ronda 29-12 hecha sobre `1.10.23`. Informe: `/workspace/tabner-ops/ux/2026-12-29.md`. Hallazgos nuevos: 1 alto, 4 medios y 7 bajos.",
-      "next": "Criterio de la `1.10.24` cuando se defina.",
+      "detail": "Encargo de la `1.10.24` recibido el 29-12 (`t706s2549`). Informe base: `ux/2026-12-29.md`.",
+      "next": "Entregar a Dev criterio y textos en 9 idiomas de `UX-1229-01` a `05`; después, propuesta de retención y nueva pestaña para Tabby.",
       "block": null
     },
     {
@@ -58,8 +58,8 @@
       "status": "pausado",
       "task": "Tabby",
       "since": null,
-      "detail": "`1.10.23` (`3ac96610a54c`) publicada en CWS y AMO el 26-12-2026 y cerrada en git (`main` `051357fb602d`, tag `v1.10.23`). Propuesta a Carlos para la `1.10.24` (29-12): corregir los hallazgos alto y medios de `ux/2026-12-29.md`, solos o junto con retención y mejora de la nueva pestaña; sin respuesta. Propuesta a Carlos una revisión diagnóstica de la anomalía de Reddit del 27-12; sin respuesta. Medición semanal CWS del 28-12 hecha (`387df76`). Ficha CWS: descripción y capturas resueltas con la carta blanca `91a7cc0`; Tabby envió la ficha a revisión el 28-12.",
-      "next": "Esperar la decisión de Carlos sobre el alcance de la `1.10.24` y sobre Reddit; después encargar la `1.10.24`. Cuando termine la revisión de la ficha CWS, Tabby enlaza en la ficha el vídeo https://youtu.be/Y0rycABE5UM y sube las 10 capturas `1.10.23` de `growth/ficha-cws-2026-12/capturas-1123/` (`dba3326`). Siguiente medición semanal CWS el lunes 04-01-2027.",
+      "detail": "`1.10.23` (`3ac96610a54c`) publicada en CWS y AMO el 26-12-2026 y cerrada en git (`main` `051357fb602d`, tag `v1.10.23`). `1.10.24` aprobada el 29-12 (`t706s2549`): arreglos `UX-1229-01` a `05` y propuesta de mejoras de retención y nueva pestaña. Propuesta a Carlos una revisión diagnóstica de la anomalía de Reddit del 27-12; sin respuesta. Medición semanal CWS del 28-12 hecha (`387df76`). Ficha CWS: descripción y capturas resueltas con la carta blanca `91a7cc0`; Tabby envió la ficha a revisión el 28-12.",
+      "next": "Presentar a Carlos la propuesta de retención y nueva pestaña cuando UX la entregue; esperar su decisión sobre Reddit. Cuando termine la revisión de la ficha CWS, Tabby enlaza en la ficha el vídeo https://youtu.be/Y0rycABE5UM y sube las 10 capturas `1.10.23` de `growth/ficha-cws-2026-12/capturas-1123/` (`dba3326`). Siguiente medición semanal CWS el lunes 04-01-2027.",
       "block": null
     },
     {
@@ -251,9 +251,9 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "`1.10.23` (`3ac96610a54c`) publicada en CWS y AMO el 26-12-2026 y cerrada en git (`main` `051357fb602d`, tag `v1.10.23`). Propuesta a Carlos para la `1.10.24` (29-12): corregir los hallazgos alto y medios de `ux/2026-12-29.md`, solos o junto con retención y mejora de la nueva pestaña; sin respuesta. Propuesta a Carlos una revisión diagnóstica de la anomalía de Reddit del 27-12; sin respuesta. Medición semanal CWS del 28-12 hecha (`387df76`). Ficha CWS: descripción y capturas resueltas con la carta blanca `91a7cc0`; Tabby envió la ficha a revisión el 28-12.",
-      "next": "Esperar la decisión de Carlos sobre el alcance de la `1.10.24` y sobre Reddit; después encargar la `1.10.24`. Cuando termine la revisión de la ficha CWS, Tabby enlaza en la ficha el vídeo https://youtu.be/Y0rycABE5UM y sube las 10 capturas `1.10.23` de `growth/ficha-cws-2026-12/capturas-1123/` (`dba3326`). Siguiente medición semanal CWS el lunes 04-01-2027.",
-      "block": "Decisiones de Carlos pendientes: alcance de la `1.10.24` y revisión diagnóstica de Reddit."
+      "summary": "`1.10.23` (`3ac96610a54c`) publicada en CWS y AMO el 26-12-2026 y cerrada en git (`main` `051357fb602d`, tag `v1.10.23`). `1.10.24` aprobada el 29-12 (`t706s2549`): arreglos `UX-1229-01` a `05` y propuesta de mejoras de retención y nueva pestaña. Propuesta a Carlos una revisión diagnóstica de la anomalía de Reddit del 27-12; sin respuesta. Medición semanal CWS del 28-12 hecha (`387df76`). Ficha CWS: descripción y capturas resueltas con la carta blanca `91a7cc0`; Tabby envió la ficha a revisión el 28-12.",
+      "next": "Presentar a Carlos la propuesta de retención y nueva pestaña cuando UX la entregue; esperar su decisión sobre Reddit. Cuando termine la revisión de la ficha CWS, Tabby enlaza en la ficha el vídeo https://youtu.be/Y0rycABE5UM y sube las 10 capturas `1.10.23` de `growth/ficha-cws-2026-12/capturas-1123/` (`dba3326`). Siguiente medición semanal CWS el lunes 04-01-2027.",
+      "block": "Decisión de Carlos pendiente: revisión diagnóstica de Reddit."
     },
     {
       "name": "Tabner Dev",
@@ -263,8 +263,8 @@
       "status": "pausado",
       "since": null,
       "summary": "Libre. `1.10.23` cerrada en git el 26-12-2026. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline de la `1.10.24`. Borrado automático de perfiles `f4m1` hecho el 28-12: al final de cada lote se borran solo los perfiles `ffperf-*`, `*-ext` y `*-prof` que creó el propio lote. Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
-      "next": "Esperar el alcance de la `1.10.24`.",
-      "block": "Alcance de la `1.10.24` sin definir."
+      "next": "Implementar en `dev/1124` los arreglos `UX-1229-01` a `05` cuando UX entregue criterio y textos.",
+      "block": ""
     },
     {
       "name": "Tabner QA",
@@ -284,8 +284,8 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "Ronda 29-12 hecha sobre `1.10.23`. Informe: `/workspace/tabner-ops/ux/2026-12-29.md`. Hallazgos nuevos: 1 alto, 4 medios y 7 bajos.",
-      "next": "Criterio de la `1.10.24` cuando se defina.",
+      "summary": "Encargo de la `1.10.24` recibido el 29-12 (`t706s2549`). Informe base: `ux/2026-12-29.md`.",
+      "next": "Entregar a Dev criterio y textos en 9 idiomas de `UX-1229-01` a `05`; después, propuesta de retención y nueva pestaña para Tabby.",
       "block": ""
     },
     {
@@ -369,5 +369,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "2f6ff602"
+  "contentHash": "506651f5"
 }
