@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T17:03:27+01:00",
-  "sourceMtime": "2026-12-29T16:57:51+01:00",
+  "generatedAt": "2026-12-29T17:04:57+01:00",
+  "sourceMtime": "2026-12-29T17:04:52+01:00",
   "bots": [
     {
       "id": "dev",
@@ -8,8 +8,8 @@
       "status": "activo",
       "task": "Tabner Dev",
       "since": null,
-      "detail": "En curso `dev/1124` (`1.10.24`, `DECISIONES.md` `f897100`): implementando a mano `UX-1229-01` a `05` en `/workspace/wt/dev-1124`. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline de la `1.10.24`. Borrado automático de perfiles `f4m1` activo (`ffperf-*`, `*-ext` y `*-prof` del propio lote). Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
-      "next": "Completar `UX-1229-01` a `05` y sumar M1, M2 y M3 cuando UX entregue su criterio; después cerrar el corte y entregarlo a QA.",
+      "detail": "`dev/1124` (`1.10.24`, `d0037cfba23a`, `DECISIONES.md` `f897100`) con `UX-1229-01` a `05` implementados a mano, verificados en tests focales, `typecheck` y Chrome real en las 5 resoluciones (`dev/1124/INFORME.md`), y subidos a `origin/dev/1124`. Corte final aún abierto. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline de la `1.10.24`. Borrado automático de perfiles `f4m1` activo (`ffperf-*`, `*-ext` y `*-prof` del propio lote). Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
+      "next": "Esperar confirmación de Tabby sobre si se suman mejoras de retención y nueva pestaña antes de cerrar el corte para QA.",
       "block": null
     },
     {
@@ -28,8 +28,8 @@
       "status": "pausado",
       "task": "Tabner UX",
       "since": null,
-      "detail": "Carlos eligió M1, M2 y M3 para la `1.10.24` (`t707s2557`). Criterio de `UX-1229-01` a `05` ya entregado a Dev.",
-      "next": "Entregar a Dev criterio y textos en 9 idiomas de M1, M2 y M3.",
+      "detail": "Criterio y textos completos de la `1.10.24` entregados a Dev: `ux/2026-12-29-1.10.24-criterio.md` (`UX-1229-01` a `05`) y `ux/2026-12-29-1.10.24-criterio-m1-m3.md` (M1–M3).",
+      "next": "Ronda semanal del 05-01-2027 o revisión previa a la publicación si se encarga.",
       "block": null
     },
     {
@@ -262,8 +262,8 @@
       ],
       "status": "activo",
       "since": null,
-      "summary": "En curso `dev/1124` (`1.10.24`, `DECISIONES.md` `f897100`): implementando a mano `UX-1229-01` a `05` en `/workspace/wt/dev-1124`. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline de la `1.10.24`. Borrado automático de perfiles `f4m1` activo (`ffperf-*`, `*-ext` y `*-prof` del propio lote). Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
-      "next": "Completar `UX-1229-01` a `05` y sumar M1, M2 y M3 cuando UX entregue su criterio; después cerrar el corte y entregarlo a QA.",
+      "summary": "`dev/1124` (`1.10.24`, `d0037cfba23a`, `DECISIONES.md` `f897100`) con `UX-1229-01` a `05` implementados a mano, verificados en tests focales, `typecheck` y Chrome real en las 5 resoluciones (`dev/1124/INFORME.md`), y subidos a `origin/dev/1124`. Corte final aún abierto. `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto como baseline de la `1.10.24`. Borrado automático de perfiles `f4m1` activo (`ffperf-*`, `*-ext` y `*-prof` del propio lote). Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
+      "next": "Esperar confirmación de Tabby sobre si se suman mejoras de retención y nueva pestaña antes de cerrar el corte para QA.",
       "block": ""
     },
     {
@@ -284,8 +284,8 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "Carlos eligió M1, M2 y M3 para la `1.10.24` (`t707s2557`). Criterio de `UX-1229-01` a `05` ya entregado a Dev.",
-      "next": "Entregar a Dev criterio y textos en 9 idiomas de M1, M2 y M3.",
+      "summary": "Criterio y textos completos de la `1.10.24` entregados a Dev: `ux/2026-12-29-1.10.24-criterio.md` (`UX-1229-01` a `05`) y `ux/2026-12-29-1.10.24-criterio-m1-m3.md` (M1–M3).",
+      "next": "Ronda semanal del 05-01-2027 o revisión previa a la publicación si se encarga.",
       "block": ""
     },
     {
@@ -369,5 +369,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "ffcffd80"
+  "contentHash": "3a3b5f54"
 }
