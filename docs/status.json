@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T11:05:25+01:00",
-  "sourceMtime": "2026-12-30T10:20:06+01:00",
+  "generatedAt": "2026-12-30T11:09:10+01:00",
+  "sourceMtime": "2026-12-30T11:08:33+01:00",
   "bots": [
     {
       "id": "dev",
@@ -8,19 +8,19 @@
       "status": "pausado",
       "task": "Tabner Dev",
       "since": null,
-      "detail": "1.10.24 r3 (2b47ab9ae3d0, dev/1124) listo y empujado: GroupTabs.handleAdd actualiza el destino sin el retardo de 50 ms (Chrome Lag M7). Empaquetado en /workspace/tabner-release/1.10.24/corte-2b47ab9/ (SHA256SUMS 4/4 OK). Chrome Lag 9p **11/11 PASA** (M7 +2,6 ms, 7/9); Chrome F4 9p **8/8 PASA**; Edge Lag 18p **11/11 PASA** (ampliado porque RSS_MB falló en 9p, 8/9); Firefox Lag 9p **7/7 PASA** (aee56cb, bbc88bf). Tests focales 28/28 (193/193), typecheck 0 errores y verificación real 0 fallos; informe dev/1124/r3/corte-r3-2b47ab9.md. /workspace/tabner-release/1.10.23/corte-3ac9661/ intacto como baseline. Borrado automático de perfiles f4m1 activo. Reglas vigentes: turno.py en vigor; /workspace/edge158 se conserva.",
-      "next": "Entregar r3 (2b47ab9) a Tabner QA para re-validación y esperar veredicto.",
+      "detail": "1.10.24 r3 2b47ab9 **APROBADO** por QA (informe /workspace/tabner-qa/1.10.24/corte-r3/QA-corte-2b47ab9ae3d0.md). Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
+      "next": "Copiar el gate qa/1.10.24.md al repo y preparar la publicación cuando Tabby lo indique.",
       "block": null
     },
     {
       "id": "qa",
       "name": "QA",
-      "status": "bloqueado",
+      "status": "pausado",
       "task": "Tabner QA",
       "since": null,
-      "detail": "1.10.24 r2 e053e1c BLOQUEADO (Chrome Lag M7 18/18); Regla vigente: `turno.py` en vigor.",
-      "next": "Re-probar r3 cuando Dev entregue.",
-      "block": "1.10.24 r2 bloqueada por Chrome Lag M7."
+      "detail": "1.10.24 r3 2b47ab9 **APROBADO, versión APTA** (gate qa/1.10.24.md); Regla vigente: `turno.py` en vigor.",
+      "next": "Borrar perfiles de 1.10.24 cuando Tabby confirme la publicación (421d84b).",
+      "block": null
     },
     {
       "id": "ux",
@@ -272,8 +272,8 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "1.10.24 r3 (2b47ab9ae3d0, dev/1124) listo y empujado: GroupTabs.handleAdd actualiza el destino sin el retardo de 50 ms (Chrome Lag M7). Empaquetado en /workspace/tabner-release/1.10.24/corte-2b47ab9/ (SHA256SUMS 4/4 OK). Chrome Lag 9p **11/11 PASA** (M7 +2,6 ms, 7/9); Chrome F4 9p **8/8 PASA**; Edge Lag 18p **11/11 PASA** (ampliado porque RSS_MB falló en 9p, 8/9); Firefox Lag 9p **7/7 PASA** (aee56cb, bbc88bf). Tests focales 28/28 (193/193), typecheck 0 errores y verificación real 0 fallos; informe dev/1124/r3/corte-r3-2b47ab9.md. /workspace/tabner-release/1.10.23/corte-3ac9661/ intacto como baseline. Borrado automático de perfiles f4m1 activo. Reglas vigentes: turno.py en vigor; /workspace/edge158 se conserva.",
-      "next": "Entregar r3 (2b47ab9) a Tabner QA para re-validación y esperar veredicto.",
+      "summary": "1.10.24 r3 2b47ab9 **APROBADO** por QA (informe /workspace/tabner-qa/1.10.24/corte-r3/QA-corte-2b47ab9ae3d0.md). Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva.",
+      "next": "Copiar el gate qa/1.10.24.md al repo y preparar la publicación cuando Tabby lo indique.",
       "block": ""
     },
     {
@@ -281,11 +281,11 @@
       "bots": [
         "QA"
       ],
-      "status": "bloqueado",
+      "status": "pausado",
       "since": null,
-      "summary": "1.10.24 r2 e053e1c BLOQUEADO (Chrome Lag M7 18/18); Regla vigente: `turno.py` en vigor.",
-      "next": "Re-probar r3 cuando Dev entregue.",
-      "block": "1.10.24 r2 bloqueada por Chrome Lag M7."
+      "summary": "1.10.24 r3 2b47ab9 **APROBADO, versión APTA** (gate qa/1.10.24.md); Regla vigente: `turno.py` en vigor.",
+      "next": "Borrar perfiles de 1.10.24 cuando Tabby confirme la publicación (421d84b).",
+      "block": ""
     },
     {
       "name": "Tabner UX",
@@ -379,5 +379,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "4722051f"
+  "contentHash": "d9f76b87"
 }
