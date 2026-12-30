@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T09:36:52+01:00",
+  "generatedAt": "2026-12-30T09:45:07+01:00",
   "sourceMtime": "2026-12-30T09:36:35+01:00",
   "bots": [
     {
@@ -15,12 +15,12 @@
     {
       "id": "qa",
       "name": "QA",
-      "status": "bloqueado",
-      "task": "Tabner QA",
-      "since": null,
-      "detail": "1.10.24 r2 e053e1c BLOQUEADO (Chrome Lag M7 18/18); Regla vigente: `turno.py` en vigor.",
+      "status": "activo",
+      "task": "1.10.24 r3 F2",
+      "since": "2026-12-30T09:44:43+01:00",
+      "detail": "Turno QA desde 2026-12-30T09:44:43+01:00: 1.10.24 r3 F2",
       "next": "Re-probar r3 cuando Dev entregue.",
-      "block": "1.10.24 r2 bloqueada por Chrome Lag M7."
+      "block": null
     },
     {
       "id": "ux",
@@ -379,5 +379,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "e1a3dcfe"
+  "contentHash": "12bebcf9"
 }
