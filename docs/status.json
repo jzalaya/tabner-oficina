@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T02:04:19+01:00",
+  "generatedAt": "2026-12-30T02:38:50+01:00",
   "sourceMtime": "2026-12-30T00:54:40+01:00",
   "bots": [
     {
@@ -15,12 +15,12 @@
     {
       "id": "qa",
       "name": "QA",
-      "status": "activo",
-      "task": "1.10.24 r2 Edge Lag l2",
-      "since": "2026-12-30T02:03:39+01:00",
-      "detail": "Turno QA desde 2026-12-30T02:03:39+01:00: 1.10.24 r2 Edge Lag l2",
+      "status": "bloqueado",
+      "task": "Tabner QA",
+      "since": null,
+      "detail": "QA del corte `r1` de `1.10.24` (`38482ffa6a24`) cerrado: **BLOQUEADO** por Chrome F4 `M6_carga_MB` y `M6_5busquedas_MB` (prueba de signos, B peor 9/9; `l1` 6/8). E2E en Chrome, Firefox y Edge sin bloqueantes; Firefox F4 PASA por la regla (b). M2 reclasificado como observación no bloqueante. Veredicto en `qa/1.10.24.md`; informe `/workspace/tabner-qa/1.10.24/corte-r1/QA-corte-38482ffa6a24.md`. Regla vigente: `turno.py` en vigor.",
       "next": "Re-probar `r2` cuando Dev lo entregue, con la batería completa de rendimiento.",
-      "block": null
+      "block": "`1.10.24 r1` bloqueada por Chrome F4 M6."
     },
     {
       "id": "ux",
@@ -379,5 +379,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "362b31b5"
+  "contentHash": "4eb7e0cf"
 }
