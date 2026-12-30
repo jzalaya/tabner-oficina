@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T08:41:19+01:00",
+  "generatedAt": "2026-12-30T08:48:05+01:00",
   "sourceMtime": "2026-12-30T06:21:44+01:00",
   "bots": [
     {
@@ -7,8 +7,8 @@
       "name": "Dev",
       "status": "activo",
       "task": "Tabner Dev",
-      "since": "2026-12-30T08:41:13+01:00",
-      "detail": "Turno DEV desde 2026-12-30T08:41:13+01:00",
+      "since": "2026-12-30T08:47:59+01:00",
+      "detail": "Turno DEV desde 2026-12-30T08:47:59+01:00",
       "next": "Arreglar M7 en Chrome y entregar r3; ver informe QA `/workspace/tabner-qa/1.10.24/corte-r2/QA-corte-e053e1ce1061.md`.",
       "block": null
     },
@@ -379,5 +379,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "b70edf08"
+  "contentHash": "c61a1068"
 }
