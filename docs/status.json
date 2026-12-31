@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T16:28:30+01:00",
-  "sourceMtime": "2026-12-31T16:28:10+01:00",
+  "generatedAt": "2026-12-31T16:29:15+01:00",
+  "sourceMtime": "2026-12-31T16:28:35+01:00",
   "bots": [
     {
       "id": "dev",
@@ -8,8 +8,8 @@
       "status": "pausado",
       "task": "Tabner Dev",
       "since": null,
-      "detail": "`1.10.24 r3` (`2b47ab9ae3d0`) **APTA** por QA (`qa/1.10.24.md` `74f2dc69d537`, ops `d535f11`); acta copiada en `origin/dev/1124` @ `2454ce7da354`. Paquete `/workspace/tabner-release/1.10.24/corte-2b47ab9/` (`SHA256SUMS` `5431699206eb`, 4/4 OK). Baseline `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto. Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva; borrado automático de perfiles `f4m1` activo.",
-      "next": "Tabby lanza el envío a tiendas; tras la confirmación en vivo, cierre git (`dev/1124` → `main` `--no-ff` y tag `v1.10.24`) cuando Tabby lo indique.",
+      "detail": "`1.10.24` publicada (CWS y AMO, `DECISIONES` `e4d07e7`) y cerrada en git: `origin/main` `faf1965b4ff1` (merge `--no-ff` de `dev/1124` `2454ce7da354`), tag anotado `v1.10.24` `fbebc9a44e6c`. Baseline de la siguiente versión: `/workspace/tabner-release/1.10.24/corte-2b47ab9/`; `corte-3ac9661` se conserva hasta que Tabby diga. Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva; borrado automático de perfiles `f4m1` activo.",
+      "next": "Sin unidad abierta; esperar el alcance de la siguiente versión de Tabby.",
       "block": null
     },
     {
@@ -272,8 +272,8 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "`1.10.24 r3` (`2b47ab9ae3d0`) **APTA** por QA (`qa/1.10.24.md` `74f2dc69d537`, ops `d535f11`); acta copiada en `origin/dev/1124` @ `2454ce7da354`. Paquete `/workspace/tabner-release/1.10.24/corte-2b47ab9/` (`SHA256SUMS` `5431699206eb`, 4/4 OK). Baseline `/workspace/tabner-release/1.10.23/corte-3ac9661/` intacto. Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva; borrado automático de perfiles `f4m1` activo.",
-      "next": "Tabby lanza el envío a tiendas; tras la confirmación en vivo, cierre git (`dev/1124` → `main` `--no-ff` y tag `v1.10.24`) cuando Tabby lo indique.",
+      "summary": "`1.10.24` publicada (CWS y AMO, `DECISIONES` `e4d07e7`) y cerrada en git: `origin/main` `faf1965b4ff1` (merge `--no-ff` de `dev/1124` `2454ce7da354`), tag anotado `v1.10.24` `fbebc9a44e6c`. Baseline de la siguiente versión: `/workspace/tabner-release/1.10.24/corte-2b47ab9/`; `corte-3ac9661` se conserva hasta que Tabby diga. Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva; borrado automático de perfiles `f4m1` activo.",
+      "next": "Sin unidad abierta; esperar el alcance de la siguiente versión de Tabby.",
       "block": ""
     },
     {
@@ -379,5 +379,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "2adfca36"
+  "contentHash": "9ac8d8eb"
 }
