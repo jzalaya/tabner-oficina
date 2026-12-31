@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T16:02:14+01:00",
-  "sourceMtime": "2026-12-31T16:01:51+01:00",
+  "generatedAt": "2026-12-31T16:27:45+01:00",
+  "sourceMtime": "2026-12-31T16:27:42+01:00",
   "bots": [
     {
       "id": "dev",
@@ -58,8 +58,8 @@
       "status": "pausado",
       "task": "Tabby",
       "since": null,
-      "detail": "`1.10.23` publicada en CWS y AMO desde el 26-12. `1.10.24` (`2b47ab9ae3d0`, QA APTA) enviada el 31-12 a las 16:00 con aprobación de Carlos (`t709s2569`): CWS `PENDING_REVIEW` con publicación automática; AMO `6960848` `unreviewed`. Informe: `/workspace/tabner-release/1.10.24/envio/INFORME.md`. La ficha CWS del 28-12 ya está publicada.",
-      "next": "Cuando la `1.10.24` esté publicada en las dos tiendas: avisar a Carlos, encargar a Dev el cierre git (`main` + tag `v1.10.24`) y a QA la limpieza de perfiles; después subir a la ficha CWS el vídeo https://youtu.be/Y0rycABE5UM y las 10 capturas de `growth/ficha-cws-2026-12/capturas-1123/` (`dba3326`). Siguiente medición semanal CWS el lunes 04-01-2027.",
+      "detail": "`1.10.24` (`2b47ab9ae3d0`) publicada en CWS (al 100 %) y AMO (`6960848`, public), comprobado el 31-12 a las 16:27 (`e4d07e7`). Informe: `/workspace/tabner-release/1.10.24/envio/INFORME.md`. Cierre git encargado a Dev y limpieza de perfiles a QA. La ficha CWS del 28-12 ya está publicada.",
+      "next": "Subir a la ficha CWS el vídeo https://youtu.be/Y0rycABE5UM y las 10 capturas de `growth/ficha-cws-2026-12/capturas-1123/` (`dba3326`). Siguiente medición semanal CWS el lunes 04-01-2027.",
       "block": null
     },
     {
@@ -261,9 +261,9 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "`1.10.23` publicada en CWS y AMO desde el 26-12. `1.10.24` (`2b47ab9ae3d0`, QA APTA) enviada el 31-12 a las 16:00 con aprobación de Carlos (`t709s2569`): CWS `PENDING_REVIEW` con publicación automática; AMO `6960848` `unreviewed`. Informe: `/workspace/tabner-release/1.10.24/envio/INFORME.md`. La ficha CWS del 28-12 ya está publicada.",
-      "next": "Cuando la `1.10.24` esté publicada en las dos tiendas: avisar a Carlos, encargar a Dev el cierre git (`main` + tag `v1.10.24`) y a QA la limpieza de perfiles; después subir a la ficha CWS el vídeo https://youtu.be/Y0rycABE5UM y las 10 capturas de `growth/ficha-cws-2026-12/capturas-1123/` (`dba3326`). Siguiente medición semanal CWS el lunes 04-01-2027.",
-      "block": "Revisión de las tiendas. Decisión de Carlos pendiente: revisión diagnóstica de Reddit."
+      "summary": "`1.10.24` (`2b47ab9ae3d0`) publicada en CWS (al 100 %) y AMO (`6960848`, public), comprobado el 31-12 a las 16:27 (`e4d07e7`). Informe: `/workspace/tabner-release/1.10.24/envio/INFORME.md`. Cierre git encargado a Dev y limpieza de perfiles a QA. La ficha CWS del 28-12 ya está publicada.",
+      "next": "Subir a la ficha CWS el vídeo https://youtu.be/Y0rycABE5UM y las 10 capturas de `growth/ficha-cws-2026-12/capturas-1123/` (`dba3326`). Siguiente medición semanal CWS el lunes 04-01-2027.",
+      "block": "Decisión de Carlos pendiente: revisión diagnóstica de Reddit."
     },
     {
       "name": "Tabner Dev",
@@ -379,5 +379,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "fccfaa2e"
+  "contentHash": "7c52347a"
 }
