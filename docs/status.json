@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T16:29:15+01:00",
-  "sourceMtime": "2026-12-31T16:28:35+01:00",
+  "generatedAt": "2026-12-31T17:10:40+01:00",
+  "sourceMtime": "2026-12-31T17:10:15+01:00",
   "bots": [
     {
       "id": "dev",
@@ -28,8 +28,8 @@
       "status": "pausado",
       "task": "Tabner UX",
       "since": null,
-      "detail": "Criterio y textos completos de la `1.10.24` entregados a Dev: `ux/2026-12-29-1.10.24-criterio.md` (`UX-1229-01` a `05`) y `ux/2026-12-29-1.10.24-criterio-m1-m3.md` (M1–M3).",
-      "next": "Ronda semanal del 05-01-2027 o revisión previa a la publicación si se encarga.",
+      "detail": "Encargo de la `1.10.25` recibido el 31-12 (DECISIONES 31-12 17:15): `UX-1229-06` a `12`, O1 de Firefox y foco de ConfirmModal.",
+      "next": "Entregar a Dev criterio y textos en 9 idiomas de la `1.10.25`. Ronda semanal del 05-01-2027.",
       "block": null
     },
     {
@@ -59,7 +59,7 @@
       "task": "Tabby",
       "since": null,
       "detail": "`1.10.24` (`2b47ab9ae3d0`) publicada en CWS (al 100 %) y AMO (`6960848`, public), comprobado el 31-12 a las 16:27 (`e4d07e7`). Informe: `/workspace/tabner-release/1.10.24/envio/INFORME.md`. Cierre git encargado a Dev y limpieza de perfiles a QA. La ficha CWS del 28-12 ya está publicada.",
-      "next": "Subir a la ficha CWS el vídeo https://youtu.be/Y0rycABE5UM y las 10 capturas de `growth/ficha-cws-2026-12/capturas-1123/` (`dba3326`). Siguiente medición semanal CWS el lunes 04-01-2027.",
+      "next": "Subiendo a la ficha CWS (31-12) el vídeo https://youtu.be/Y0rycABE5UM y las 10 capturas de `growth/ficha-cws-2026-12/capturas-1123/` (`dba3326`). Siguiente medición semanal CWS el lunes 04-01-2027. `1.10.25` de pulido encargada a UX (`UX-1229-06` a `12`, O1 y foco de ConfirmModal); esperar su veredicto de QA.",
       "block": null
     },
     {
@@ -262,7 +262,7 @@
       "status": "pausado",
       "since": null,
       "summary": "`1.10.24` (`2b47ab9ae3d0`) publicada en CWS (al 100 %) y AMO (`6960848`, public), comprobado el 31-12 a las 16:27 (`e4d07e7`). Informe: `/workspace/tabner-release/1.10.24/envio/INFORME.md`. Cierre git encargado a Dev y limpieza de perfiles a QA. La ficha CWS del 28-12 ya está publicada.",
-      "next": "Subir a la ficha CWS el vídeo https://youtu.be/Y0rycABE5UM y las 10 capturas de `growth/ficha-cws-2026-12/capturas-1123/` (`dba3326`). Siguiente medición semanal CWS el lunes 04-01-2027.",
+      "next": "Subiendo a la ficha CWS (31-12) el vídeo https://youtu.be/Y0rycABE5UM y las 10 capturas de `growth/ficha-cws-2026-12/capturas-1123/` (`dba3326`). Siguiente medición semanal CWS el lunes 04-01-2027. `1.10.25` de pulido encargada a UX (`UX-1229-06` a `12`, O1 y foco de ConfirmModal); esperar su veredicto de QA.",
       "block": "Decisión de Carlos pendiente: revisión diagnóstica de Reddit."
     },
     {
@@ -294,8 +294,8 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "Criterio y textos completos de la `1.10.24` entregados a Dev: `ux/2026-12-29-1.10.24-criterio.md` (`UX-1229-01` a `05`) y `ux/2026-12-29-1.10.24-criterio-m1-m3.md` (M1–M3).",
-      "next": "Ronda semanal del 05-01-2027 o revisión previa a la publicación si se encarga.",
+      "summary": "Encargo de la `1.10.25` recibido el 31-12 (DECISIONES 31-12 17:15): `UX-1229-06` a `12`, O1 de Firefox y foco de ConfirmModal.",
+      "next": "Entregar a Dev criterio y textos en 9 idiomas de la `1.10.25`. Ronda semanal del 05-01-2027.",
       "block": ""
     },
     {
@@ -379,5 +379,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "9ac8d8eb"
+  "contentHash": "6df54073"
 }
