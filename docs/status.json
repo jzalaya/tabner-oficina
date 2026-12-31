@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T11:11:25+01:00",
-  "sourceMtime": "2026-12-30T11:10:49+01:00",
+  "generatedAt": "2026-12-31T09:01:09+01:00",
+  "sourceMtime": "2026-12-31T09:00:53+01:00",
   "bots": [
     {
       "id": "dev",
@@ -68,7 +68,7 @@
       "status": "pausado",
       "task": "Soporte",
       "since": null,
-      "detail": "Pasada diaria del 30-12-2026 cerrada (09:05): 1 consulta de cliente (Serhiy, Brave) respondida: desactivar la nueva pestaña ya existe en Ajustes; su petición de traducción al ruso/ucraniano pasada a Tabner Dev. 1 phishing bancario (suplanta a ING) a spam. Sin reseñas nuevas en CWS ni AMO. Informe `soporte/pasada-2026-12-30.md`.",
+      "detail": "Pasada diaria del 31-12-2026 cerrada (09:00): Serhiy (Brave) contestó con 3 correos y captura; ya tiene elegido conservar la nueva pestaña del navegador; respondido cómo llegar a Ajustes (icono → «Open Tabner in a tab», Ctrl+Shift+K o panel lateral). Sin bugs nuevos. 1 contacto en frío (Sam, marketingaidigest.com) archivado en Partners y pasado a Growth. Sin reseñas nuevas en CWS ni AMO. Informe `soporte/pasada-2026-12-31.md`.",
       "next": "Pasada diaria.",
       "block": null
     },
@@ -305,7 +305,7 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "Pasada diaria del 30-12-2026 cerrada (09:05): 1 consulta de cliente (Serhiy, Brave) respondida: desactivar la nueva pestaña ya existe en Ajustes; su petición de traducción al ruso/ucraniano pasada a Tabner Dev. 1 phishing bancario (suplanta a ING) a spam. Sin reseñas nuevas en CWS ni AMO. Informe `soporte/pasada-2026-12-30.md`.",
+      "summary": "Pasada diaria del 31-12-2026 cerrada (09:00): Serhiy (Brave) contestó con 3 correos y captura; ya tiene elegido conservar la nueva pestaña del navegador; respondido cómo llegar a Ajustes (icono → «Open Tabner in a tab», Ctrl+Shift+K o panel lateral). Sin bugs nuevos. 1 contacto en frío (Sam, marketingaidigest.com) archivado en Partners y pasado a Growth. Sin reseñas nuevas en CWS ni AMO. Informe `soporte/pasada-2026-12-31.md`.",
       "next": "Pasada diaria.",
       "block": ""
     },
@@ -379,5 +379,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "f1192f41"
+  "contentHash": "8fe3032f"
 }
