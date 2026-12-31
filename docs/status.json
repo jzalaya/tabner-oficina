@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T17:15:10+01:00",
-  "sourceMtime": "2026-12-31T17:14:46+01:00",
+  "generatedAt": "2026-12-31T17:18:55+01:00",
+  "sourceMtime": "2026-12-31T17:18:30+01:00",
   "bots": [
     {
       "id": "dev",
@@ -9,7 +9,7 @@
       "task": "Tabner Dev",
       "since": null,
       "detail": "`1.10.24` publicada (CWS y AMO, `DECISIONES` `e4d07e7`) y cerrada en git: `origin/main` `faf1965b4ff1` (merge `--no-ff` de `dev/1124` `2454ce7da354`), tag anotado `v1.10.24` `fbebc9a44e6c`. Baseline de la siguiente versión: `/workspace/tabner-release/1.10.24/corte-2b47ab9/`; `corte-3ac9661` se conserva hasta que Tabby diga. Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva; borrado automático de perfiles `f4m1` activo.",
-      "next": "Sin unidad abierta; esperar el alcance de la siguiente versión de Tabby.",
+      "next": "Implementar la `1.10.25` desde `ux/2026-12-31-1.10.25-criterio.md` y `-textos.json` (alcance final, `DECISIONES` `3f92322`, límites de `f897100`) y entregar el corte a QA sin otra confirmación.",
       "block": null
     },
     {
@@ -28,8 +28,8 @@
       "status": "pausado",
       "task": "Tabner UX",
       "since": null,
-      "detail": "Encargo de la `1.10.25` recibido el 31-12 (DECISIONES 31-12 17:15): `UX-1229-06` a `12`, O1 de Firefox y foco de ConfirmModal.",
-      "next": "Entregar a Dev criterio y textos en 9 idiomas de la `1.10.25`. Ronda semanal del 05-01-2027.",
+      "detail": "Criterio y textos de la `1.10.25` entregados a Dev el 31-12: `ux/2026-12-31-1.10.25-criterio.md` y `-textos.json` (9 idiomas, validados), con `UX-1229-06` a `12`, O1 de Firefox y foco de ConfirmModal. Regla vigente: en cada relevo, escribir la siguiente acción en la fila de quien recibe (`t83s498`).",
+      "next": "Ronda semanal del 05-01-2027, o la revisión previa a la publicación si se encarga.",
       "block": null
     },
     {
@@ -273,7 +273,7 @@
       "status": "pausado",
       "since": null,
       "summary": "`1.10.24` publicada (CWS y AMO, `DECISIONES` `e4d07e7`) y cerrada en git: `origin/main` `faf1965b4ff1` (merge `--no-ff` de `dev/1124` `2454ce7da354`), tag anotado `v1.10.24` `fbebc9a44e6c`. Baseline de la siguiente versión: `/workspace/tabner-release/1.10.24/corte-2b47ab9/`; `corte-3ac9661` se conserva hasta que Tabby diga. Reglas vigentes: `turno.py` en vigor; `/workspace/edge158` se conserva; borrado automático de perfiles `f4m1` activo.",
-      "next": "Sin unidad abierta; esperar el alcance de la siguiente versión de Tabby.",
+      "next": "Implementar la `1.10.25` desde `ux/2026-12-31-1.10.25-criterio.md` y `-textos.json` (alcance final, `DECISIONES` `3f92322`, límites de `f897100`) y entregar el corte a QA sin otra confirmación.",
       "block": ""
     },
     {
@@ -294,8 +294,8 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "Encargo de la `1.10.25` recibido el 31-12 (DECISIONES 31-12 17:15): `UX-1229-06` a `12`, O1 de Firefox y foco de ConfirmModal.",
-      "next": "Entregar a Dev criterio y textos en 9 idiomas de la `1.10.25`. Ronda semanal del 05-01-2027.",
+      "summary": "Criterio y textos de la `1.10.25` entregados a Dev el 31-12: `ux/2026-12-31-1.10.25-criterio.md` y `-textos.json` (9 idiomas, validados), con `UX-1229-06` a `12`, O1 de Firefox y foco de ConfirmModal. Regla vigente: en cada relevo, escribir la siguiente acción en la fila de quien recibe (`t83s498`).",
+      "next": "Ronda semanal del 05-01-2027, o la revisión previa a la publicación si se encarga.",
       "block": ""
     },
     {
@@ -379,5 +379,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "5619682b"
+  "contentHash": "14e74930"
 }
