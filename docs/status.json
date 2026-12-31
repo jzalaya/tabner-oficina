@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T10:17:03+01:00",
-  "sourceMtime": "2026-12-31T10:16:46+01:00",
+  "generatedAt": "2026-12-31T16:02:14+01:00",
+  "sourceMtime": "2026-12-31T16:01:51+01:00",
   "bots": [
     {
       "id": "dev",
@@ -58,8 +58,8 @@
       "status": "pausado",
       "task": "Tabby",
       "since": null,
-      "detail": "`1.10.23` (`3ac96610a54c`) publicada en CWS y AMO el 26-12-2026 y cerrada en git (`main` `051357fb602d`, tag `v1.10.23`). `1.10.24` aprobada el 29-12 (`t706s2549`): arreglos `UX-1229-01` a `05` más M1, M2 y M3 (`t707s2557`). Propuesta a Carlos una revisión diagnóstica de la anomalía de Reddit del 27-12; sin respuesta. Medición semanal CWS del 28-12 hecha (`387df76`). Ficha CWS: descripción y capturas resueltas con la carta blanca `91a7cc0`; Tabby envió la ficha a revisión el 28-12.",
-      "next": "Esperar el veredicto de QA sobre la `1.10.24`; esperar su decisión sobre Reddit. Cuando termine la revisión de la ficha CWS, Tabby enlaza en la ficha el vídeo https://youtu.be/Y0rycABE5UM y sube las 10 capturas `1.10.23` de `growth/ficha-cws-2026-12/capturas-1123/` (`dba3326`). Siguiente medición semanal CWS el lunes 04-01-2027.",
+      "detail": "`1.10.23` publicada en CWS y AMO desde el 26-12. `1.10.24` (`2b47ab9ae3d0`, QA APTA) enviada el 31-12 a las 16:00 con aprobación de Carlos (`t709s2569`): CWS `PENDING_REVIEW` con publicación automática; AMO `6960848` `unreviewed`. Informe: `/workspace/tabner-release/1.10.24/envio/INFORME.md`. La ficha CWS del 28-12 ya está publicada.",
+      "next": "Cuando la `1.10.24` esté publicada en las dos tiendas: avisar a Carlos, encargar a Dev el cierre git (`main` + tag `v1.10.24`) y a QA la limpieza de perfiles; después subir a la ficha CWS el vídeo https://youtu.be/Y0rycABE5UM y las 10 capturas de `growth/ficha-cws-2026-12/capturas-1123/` (`dba3326`). Siguiente medición semanal CWS el lunes 04-01-2027.",
       "block": null
     },
     {
@@ -261,9 +261,9 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "`1.10.23` (`3ac96610a54c`) publicada en CWS y AMO el 26-12-2026 y cerrada en git (`main` `051357fb602d`, tag `v1.10.23`). `1.10.24` aprobada el 29-12 (`t706s2549`): arreglos `UX-1229-01` a `05` más M1, M2 y M3 (`t707s2557`). Propuesta a Carlos una revisión diagnóstica de la anomalía de Reddit del 27-12; sin respuesta. Medición semanal CWS del 28-12 hecha (`387df76`). Ficha CWS: descripción y capturas resueltas con la carta blanca `91a7cc0`; Tabby envió la ficha a revisión el 28-12.",
-      "next": "Esperar el veredicto de QA sobre la `1.10.24`; esperar su decisión sobre Reddit. Cuando termine la revisión de la ficha CWS, Tabby enlaza en la ficha el vídeo https://youtu.be/Y0rycABE5UM y sube las 10 capturas `1.10.23` de `growth/ficha-cws-2026-12/capturas-1123/` (`dba3326`). Siguiente medición semanal CWS el lunes 04-01-2027.",
-      "block": "Decisión de Carlos pendiente: revisión diagnóstica de Reddit."
+      "summary": "`1.10.23` publicada en CWS y AMO desde el 26-12. `1.10.24` (`2b47ab9ae3d0`, QA APTA) enviada el 31-12 a las 16:00 con aprobación de Carlos (`t709s2569`): CWS `PENDING_REVIEW` con publicación automática; AMO `6960848` `unreviewed`. Informe: `/workspace/tabner-release/1.10.24/envio/INFORME.md`. La ficha CWS del 28-12 ya está publicada.",
+      "next": "Cuando la `1.10.24` esté publicada en las dos tiendas: avisar a Carlos, encargar a Dev el cierre git (`main` + tag `v1.10.24`) y a QA la limpieza de perfiles; después subir a la ficha CWS el vídeo https://youtu.be/Y0rycABE5UM y las 10 capturas de `growth/ficha-cws-2026-12/capturas-1123/` (`dba3326`). Siguiente medición semanal CWS el lunes 04-01-2027.",
+      "block": "Revisión de las tiendas. Decisión de Carlos pendiente: revisión diagnóstica de Reddit."
     },
     {
       "name": "Tabner Dev",
@@ -379,5 +379,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "1be5ab58"
+  "contentHash": "fccfaa2e"
 }
