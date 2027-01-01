@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T08:32:55+01:00",
+  "generatedAt": "2027-01-01T08:33:40+01:00",
   "sourceMtime": "2027-01-01T03:28:50+01:00",
   "bots": [
     {
@@ -15,10 +15,10 @@
     {
       "id": "qa",
       "name": "QA",
-      "status": "pausado",
-      "task": "Tabner QA",
-      "since": null,
-      "detail": "1.10.24 APTA y publicada (31-12 16:27 CET); perfiles de 1.10.24 borrados (421d84b, /workspace 48 % → 46 %). Regla vigente: `turno.py` en vigor.",
+      "status": "activo",
+      "task": "1.10.25 r1 Edge Lag l1",
+      "since": "2027-01-01T08:33:37+01:00",
+      "detail": "Turno QA desde 2027-01-01T08:33:37+01:00: 1.10.25 r1 Edge Lag l1",
       "next": "revisar corte 5c56436 de 1.10.25",
       "block": null
     },
@@ -379,5 +379,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "6a85882a"
+  "contentHash": "f697ca60"
 }
