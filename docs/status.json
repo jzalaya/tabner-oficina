@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T11:26:17+01:00",
+  "generatedAt": "2027-01-01T11:27:47+01:00",
   "sourceMtime": "2027-01-01T10:18:07+01:00",
   "bots": [
     {
@@ -16,9 +16,9 @@
       "id": "qa",
       "name": "QA",
       "status": "activo",
-      "task": "1.10.25 r1 humo humo-firefox-fr-saltar",
-      "since": "2027-01-01T11:26:06+01:00",
-      "detail": "Turno QA desde 2027-01-01T11:26:06+01:00: 1.10.25 r1 humo humo-firefox-fr-saltar",
+      "task": "1.10.25 r1 humo humo-firefox-ja",
+      "since": "2027-01-01T11:27:29+01:00",
+      "detail": "Turno QA desde 2027-01-01T11:27:29+01:00: 1.10.25 r1 humo humo-firefox-ja",
       "next": "revisar corte 5c56436 de 1.10.25",
       "block": null
     },
@@ -379,5 +379,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "1ec83421"
+  "contentHash": "5a9b6a61"
 }
