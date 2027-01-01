@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T11:36:48+01:00",
-  "sourceMtime": "2027-01-01T10:18:07+01:00",
+  "generatedAt": "2027-01-01T11:38:18+01:00",
+  "sourceMtime": "2027-01-01T11:38:12+01:00",
   "bots": [
     {
       "id": "dev",
@@ -9,7 +9,7 @@
       "task": "Tabner Dev",
       "since": null,
       "detail": "Corte 5c56436 de la 1.10.25 en origin/dev/1125. Paquete /workspace/tabner-release/1.10.25/corte-5c56436/ con SHA256SUMS 4/4. Edge F4 9p 8/8 PASA; Chrome Lag 3p 11/11 PASA; Firefox Lag 9p 7/7 PASA. Suite 6702 OK. Informe en dev/1125/progreso.md. Baseline /workspace/tabner-release/1.10.24/corte-2b47ab9/; corte-3ac9661 se conserva. Reglas vigentes: turno.py en vigor; /workspace/edge158 se conserva; borrado automático de perfiles f4m1 activo.",
-      "next": "Esperar la revisión de QA del corte 5c56436 de la 1.10.25.",
+      "next": "Copiar qa/1.10.25.md al repo para el CI y preparar el envío de 1.10.25 (5c56436, APTA por QA; informe /workspace/tabner-qa/1.10.25/corte-r1/QA-corte-5c564367a141.md). Después: Esperar la revisión de QA del corte 5c56436 de la 1.10.25.",
       "block": null
     },
     {
@@ -18,8 +18,8 @@
       "status": "pausado",
       "task": "Tabner QA",
       "since": null,
-      "detail": "1.10.24 APTA y publicada (31-12 16:27 CET); perfiles de 1.10.24 borrados (421d84b, /workspace 48 % → 46 %). Regla vigente: `turno.py` en vigor.",
-      "next": "revisar corte 5c56436 de 1.10.25",
+      "detail": "1.10.25 r1 5c56436 **APROBADO, versión APTA** (gate qa/1.10.25.md, 01-01 11:40 CET). Regla vigente: `turno.py` en vigor.",
+      "next": "Borrar perfiles de 1.10.25 cuando Tabby confirme la publicación (421d84b).",
       "block": null
     },
     {
@@ -59,7 +59,7 @@
       "task": "Tabby",
       "since": null,
       "detail": "`1.10.24` (`2b47ab9ae3d0`) publicada en CWS (al 100 %) y AMO (`6960848`, public), comprobado el 31-12 a las 16:27 (`e4d07e7`). Informe: `/workspace/tabner-release/1.10.24/envio/INFORME.md`. Cierre git encargado a Dev y limpieza de perfiles a QA. La ficha CWS del 28-12 ya está publicada.",
-      "next": "Ficha CWS enviada a revisión el 31-12 17:18 con publicación automática: 10 capturas `capturas-1123/` (EN globales, ES localizadas) y vídeo https://www.youtube.com/watch?v=Y0rycABE5UM en EN y ES (`dba3326`); comprobar que pase la revisión. Siguiente medición semanal CWS el lunes 04-01-2027. `1.10.25` de pulido encargada a UX (`UX-1229-06` a `12`, O1 y foco de ConfirmModal); esperar su veredicto de QA.",
+      "next": "Publicar 1.10.25 (5c56436), APTA por QA el 01-01 11:40 CET (gate qa/1.10.25.md); avisar a QA al publicarse. Además: Ficha CWS enviada a revisión el 31-12 17:18 con publicación automática: 10 capturas `capturas-1123/` (EN globales, ES localizadas) y vídeo https://www.youtube.com/watch?v=Y0rycABE5UM en EN y ES (`dba3326`); comprobar que pase la revisión. Siguiente medición semanal CWS el lunes 04-01-2027. `1.10.25` de pulido encargada a UX (`UX-1229-06` a `12`, O1 y foco de ConfirmModal); esperar su veredicto de QA.",
       "block": null
     },
     {
@@ -262,7 +262,7 @@
       "status": "pausado",
       "since": null,
       "summary": "`1.10.24` (`2b47ab9ae3d0`) publicada en CWS (al 100 %) y AMO (`6960848`, public), comprobado el 31-12 a las 16:27 (`e4d07e7`). Informe: `/workspace/tabner-release/1.10.24/envio/INFORME.md`. Cierre git encargado a Dev y limpieza de perfiles a QA. La ficha CWS del 28-12 ya está publicada.",
-      "next": "Ficha CWS enviada a revisión el 31-12 17:18 con publicación automática: 10 capturas `capturas-1123/` (EN globales, ES localizadas) y vídeo https://www.youtube.com/watch?v=Y0rycABE5UM en EN y ES (`dba3326`); comprobar que pase la revisión. Siguiente medición semanal CWS el lunes 04-01-2027. `1.10.25` de pulido encargada a UX (`UX-1229-06` a `12`, O1 y foco de ConfirmModal); esperar su veredicto de QA.",
+      "next": "Publicar 1.10.25 (5c56436), APTA por QA el 01-01 11:40 CET (gate qa/1.10.25.md); avisar a QA al publicarse. Además: Ficha CWS enviada a revisión el 31-12 17:18 con publicación automática: 10 capturas `capturas-1123/` (EN globales, ES localizadas) y vídeo https://www.youtube.com/watch?v=Y0rycABE5UM en EN y ES (`dba3326`); comprobar que pase la revisión. Siguiente medición semanal CWS el lunes 04-01-2027. `1.10.25` de pulido encargada a UX (`UX-1229-06` a `12`, O1 y foco de ConfirmModal); esperar su veredicto de QA.",
       "block": "Decisión de Carlos pendiente: revisión diagnóstica de Reddit."
     },
     {
@@ -273,7 +273,7 @@
       "status": "pausado",
       "since": null,
       "summary": "Corte 5c56436 de la 1.10.25 en origin/dev/1125. Paquete /workspace/tabner-release/1.10.25/corte-5c56436/ con SHA256SUMS 4/4. Edge F4 9p 8/8 PASA; Chrome Lag 3p 11/11 PASA; Firefox Lag 9p 7/7 PASA. Suite 6702 OK. Informe en dev/1125/progreso.md. Baseline /workspace/tabner-release/1.10.24/corte-2b47ab9/; corte-3ac9661 se conserva. Reglas vigentes: turno.py en vigor; /workspace/edge158 se conserva; borrado automático de perfiles f4m1 activo.",
-      "next": "Esperar la revisión de QA del corte 5c56436 de la 1.10.25.",
+      "next": "Copiar qa/1.10.25.md al repo para el CI y preparar el envío de 1.10.25 (5c56436, APTA por QA; informe /workspace/tabner-qa/1.10.25/corte-r1/QA-corte-5c564367a141.md). Después: Esperar la revisión de QA del corte 5c56436 de la 1.10.25.",
       "block": ""
     },
     {
@@ -283,8 +283,8 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "1.10.24 APTA y publicada (31-12 16:27 CET); perfiles de 1.10.24 borrados (421d84b, /workspace 48 % → 46 %). Regla vigente: `turno.py` en vigor.",
-      "next": "revisar corte 5c56436 de 1.10.25",
+      "summary": "1.10.25 r1 5c56436 **APROBADO, versión APTA** (gate qa/1.10.25.md, 01-01 11:40 CET). Regla vigente: `turno.py` en vigor.",
+      "next": "Borrar perfiles de 1.10.25 cuando Tabby confirme la publicación (421d84b).",
       "block": ""
     },
     {
@@ -379,5 +379,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "eea2f3d3"
+  "contentHash": "115237ce"
 }
