@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T10:17:59+01:00",
-  "sourceMtime": "2027-01-01T09:04:26+01:00",
+  "generatedAt": "2027-01-01T10:18:44+01:00",
+  "sourceMtime": "2027-01-01T10:18:07+01:00",
   "bots": [
     {
       "id": "dev",
@@ -48,8 +48,8 @@
       "status": "pausado",
       "task": "Redes",
       "since": null,
-      "detail": "PAUSA PREVENTIVA de Reddit `u/tabnerapp` desde el 27-12-2026 10:23: durante una revisión de solo lectura el navegador registró peticiones de escritura no realizadas por Redes (vote, friend, submit, register, comment, login); origen y efecto desconocidos. No abrir Reddit ni cambiar credenciales hasta que Carlos decida. Las demás redes siguen igual. X: el 31-12 ~10:20 la sesión de x.com del navegador compartido apareció cerrada («Log in or sign up»); no se publicó nada (último publicado: 30-12, 1 respuesta sin enlace). IG/FB/YT sin pieza en el plan del 31-12. Ritmo de X: @tabnerapp, como máximo 2 respuestas al día sin enlace; plan `tabner-marketing/plan-semana-2026-12-28.md`.",
-      "next": "Cuando Carlos vuelva a iniciar sesión en x.com como @tabnerapp, retomar 1 respuesta útil al día. Seguir con IG, FB y YT según el plan. Reddit sigue en pausa.",
+      "detail": "PAUSA PREVENTIVA de Reddit `u/tabnerapp` desde el 27-12-2026 10:23: durante una revisión de solo lectura el navegador registró peticiones de escritura no realizadas por Redes (vote, friend, submit, register, comment, login); origen y efecto desconocidos. No abrir Reddit ni cambiar credenciales hasta que Carlos decida. Las demás redes siguen igual. X: el 01-01 ~10:20 la sesión de x.com del navegador compartido sigue cerrada («Log in or sign up», sin captcha ni aviso de cuenta), igual que el 31-12; no se publicó nada (último publicado: 30-12, 1 respuesta sin enlace). IG/FB/YT sin pieza en el plan del 01-01. Ritmo de X: @tabnerapp, como máximo 2 respuestas al día sin enlace (≥30 min); plan `tabner-marketing/plan-semana-2026-12-28.md`.",
+      "next": "Cuando Carlos vuelva a iniciar sesión en x.com como @tabnerapp, retomar 1 respuesta útil al día. Seguir con IG, FB y YT según el plan; el dom 03-01 revisión y plan de la semana del 04-01. Reddit sigue en pausa.",
       "block": null
     },
     {
@@ -327,9 +327,9 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "PAUSA PREVENTIVA de Reddit `u/tabnerapp` desde el 27-12-2026 10:23: durante una revisión de solo lectura el navegador registró peticiones de escritura no realizadas por Redes (vote, friend, submit, register, comment, login); origen y efecto desconocidos. No abrir Reddit ni cambiar credenciales hasta que Carlos decida. Las demás redes siguen igual. X: el 31-12 ~10:20 la sesión de x.com del navegador compartido apareció cerrada («Log in or sign up»); no se publicó nada (último publicado: 30-12, 1 respuesta sin enlace). IG/FB/YT sin pieza en el plan del 31-12. Ritmo de X: @tabnerapp, como máximo 2 respuestas al día sin enlace; plan `tabner-marketing/plan-semana-2026-12-28.md`.",
-      "next": "Cuando Carlos vuelva a iniciar sesión en x.com como @tabnerapp, retomar 1 respuesta útil al día. Seguir con IG, FB y YT según el plan. Reddit sigue en pausa.",
-      "block": "X: sesión cerrada en el navegador, necesita que Carlos inicie sesión como @tabnerapp. Reddit en pausa preventiva hasta que Carlos decida."
+      "summary": "PAUSA PREVENTIVA de Reddit `u/tabnerapp` desde el 27-12-2026 10:23: durante una revisión de solo lectura el navegador registró peticiones de escritura no realizadas por Redes (vote, friend, submit, register, comment, login); origen y efecto desconocidos. No abrir Reddit ni cambiar credenciales hasta que Carlos decida. Las demás redes siguen igual. X: el 01-01 ~10:20 la sesión de x.com del navegador compartido sigue cerrada («Log in or sign up», sin captcha ni aviso de cuenta), igual que el 31-12; no se publicó nada (último publicado: 30-12, 1 respuesta sin enlace). IG/FB/YT sin pieza en el plan del 01-01. Ritmo de X: @tabnerapp, como máximo 2 respuestas al día sin enlace (≥30 min); plan `tabner-marketing/plan-semana-2026-12-28.md`.",
+      "next": "Cuando Carlos vuelva a iniciar sesión en x.com como @tabnerapp, retomar 1 respuesta útil al día. Seguir con IG, FB y YT según el plan; el dom 03-01 revisión y plan de la semana del 04-01. Reddit sigue en pausa.",
+      "block": "X: sesión cerrada en el navegador desde el 31-12, necesita que Carlos inicie sesión como @tabnerapp. Reddit en pausa preventiva hasta que Carlos decida."
     }
   ],
   "log": [
@@ -379,5 +379,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "9e1b7b47"
+  "contentHash": "b353a5d1"
 }
