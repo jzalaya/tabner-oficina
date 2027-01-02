@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T12:09:49+01:00",
-  "sourceMtime": "2027-01-01T12:09:47+01:00",
+  "generatedAt": "2027-01-02T08:56:35+01:00",
+  "sourceMtime": "2027-01-02T08:56:00+01:00",
   "bots": [
     {
       "id": "dev",
@@ -68,7 +68,7 @@
       "status": "pausado",
       "task": "Soporte",
       "since": null,
-      "detail": "Pasada diaria del 01-01-2027 cerrada (09:05): bandeja de correo vacía, sin correos nuevos. Sin bugs ni peticiones nuevas. Sin reseñas nuevas en CWS (22 valoraciones, 4,2★) ni AMO (1, 5★). Informe `soporte/pasada-2027-01-01.md`.",
+      "detail": "Pasada diaria del 02-01-2027 cerrada (08:55): 2 correos nuevos; propuesta de vídeo de Meltica (correo) archivada en Partners y pasada a Growth, sin responder; aviso de Instagram a Servicios; bandeja vacía. Sin bugs ni peticiones nuevas. Sin reseñas nuevas en CWS (22 valoraciones, 4,2★) ni AMO (1, 5★). Informe `soporte/pasada-2027-01-02.md`.",
       "next": "Pasada diaria.",
       "block": null
     },
@@ -305,7 +305,7 @@
       ],
       "status": "pausado",
       "since": null,
-      "summary": "Pasada diaria del 01-01-2027 cerrada (09:05): bandeja de correo vacía, sin correos nuevos. Sin bugs ni peticiones nuevas. Sin reseñas nuevas en CWS (22 valoraciones, 4,2★) ni AMO (1, 5★). Informe `soporte/pasada-2027-01-01.md`.",
+      "summary": "Pasada diaria del 02-01-2027 cerrada (08:55): 2 correos nuevos; propuesta de vídeo de Meltica (correo) archivada en Partners y pasada a Growth, sin responder; aviso de Instagram a Servicios; bandeja vacía. Sin bugs ni peticiones nuevas. Sin reseñas nuevas en CWS (22 valoraciones, 4,2★) ni AMO (1, 5★). Informe `soporte/pasada-2027-01-02.md`.",
       "next": "Pasada diaria.",
       "block": ""
     },
@@ -379,5 +379,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "985b39d9"
+  "contentHash": "38ed63d2"
 }
