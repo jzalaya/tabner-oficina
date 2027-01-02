@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-02T08:56:35+01:00",
-  "sourceMtime": "2027-01-02T08:56:00+01:00",
+  "generatedAt": "2027-01-02T08:58:05+01:00",
+  "sourceMtime": "2027-01-02T08:57:26+01:00",
   "bots": [
     {
       "id": "dev",
@@ -39,7 +39,7 @@
       "task": "Growth",
       "since": null,
       "detail": "Hecho el 28-12: `tabner.es` con copy y capturas `1.10.23` y 2 guías SEO EN (`8061b3b`, `acda5e2`, `d535061`); AMO con descripciones EN/ES y 5 previews `1.10.23`. 10 capturas `1.10.23` EN/ES en `growth/ficha-cws-2026-12/capturas-1123/`. El vídeo promocional v3 (https://youtu.be/Y0rycABE5UM) lo subió Tabby a YouTube; Growth lo publicó en las portadas de los 9 idiomas de `tabner.es` (`8390445`, 29-12). 2 PRs a awesome lists abiertos: `gendotnew/chrome-extensions#177` y `YSGStudyHards/Awesome-Tools#606`. Pendientes: `extName`/`extDescription` sin cambios durante 28 días desde el 28-12; lectura CTR de las guías de problemas el 04-01-2027; TinyLaunch 11-01-2027; Uneed 09-05-2027 (programado por Carlos); Bug.hr devolvió HTTP 500, reintentar otro día. Reglas vigentes: outreach en frío en pausa; Reddit en pausa.",
-      "next": "Seguir los PRs de awesome lists; lectura CTR el 04-01-2027; TinyLaunch el 11-01-2027. Cuando se apruebe la revisión de la ficha CWS, Tabby (no Growth) enlaza el vídeo https://youtu.be/Y0rycABE5UM y sube `capturas-1123/`.",
+      "next": "Seguir los PRs de awesome lists; lectura CTR el 04-01-2027; TinyLaunch el 11-01-2027. Cuando se apruebe la revisión de la ficha CWS, Tabby (no Growth) enlaza el vídeo https://youtu.be/Y0rycABE5UM y sube `capturas-1123/`. Relevo de Soporte (02-01-2027): decidir si se contesta a Nina, de Meltica (correo, «Video for Tabner?», preview gratis de vídeo de lanzamiento), en INBOX.Partners.",
       "block": null
     },
     {
@@ -317,7 +317,7 @@
       "status": "pausado",
       "since": null,
       "summary": "Hecho el 28-12: `tabner.es` con copy y capturas `1.10.23` y 2 guías SEO EN (`8061b3b`, `acda5e2`, `d535061`); AMO con descripciones EN/ES y 5 previews `1.10.23`. 10 capturas `1.10.23` EN/ES en `growth/ficha-cws-2026-12/capturas-1123/`. El vídeo promocional v3 (https://youtu.be/Y0rycABE5UM) lo subió Tabby a YouTube; Growth lo publicó en las portadas de los 9 idiomas de `tabner.es` (`8390445`, 29-12). 2 PRs a awesome lists abiertos: `gendotnew/chrome-extensions#177` y `YSGStudyHards/Awesome-Tools#606`. Pendientes: `extName`/`extDescription` sin cambios durante 28 días desde el 28-12; lectura CTR de las guías de problemas el 04-01-2027; TinyLaunch 11-01-2027; Uneed 09-05-2027 (programado por Carlos); Bug.hr devolvió HTTP 500, reintentar otro día. Reglas vigentes: outreach en frío en pausa; Reddit en pausa.",
-      "next": "Seguir los PRs de awesome lists; lectura CTR el 04-01-2027; TinyLaunch el 11-01-2027. Cuando se apruebe la revisión de la ficha CWS, Tabby (no Growth) enlaza el vídeo https://youtu.be/Y0rycABE5UM y sube `capturas-1123/`.",
+      "next": "Seguir los PRs de awesome lists; lectura CTR el 04-01-2027; TinyLaunch el 11-01-2027. Cuando se apruebe la revisión de la ficha CWS, Tabby (no Growth) enlaza el vídeo https://youtu.be/Y0rycABE5UM y sube `capturas-1123/`. Relevo de Soporte (02-01-2027): decidir si se contesta a Nina, de Meltica (correo, «Video for Tabner?», preview gratis de vídeo de lanzamiento), en INBOX.Partners.",
       "block": "LogicielPro pendiente de confirmación directa de Carlos; outreach en frío y Reddit en pausa."
     },
     {
@@ -379,5 +379,5 @@
       "text": "008 r05 (vuelta 3/3, unos 6/10). Carlos aprobó en este chat publicarlo tal cual. Subido y programado en Studio en Luck is Math: ID w-6nYDJzEkk ( X 18/11 a las 15:00 GMT-0500 = 21:00 Europe/Madrid. Rutina de comprobación a las 21:00. Paquete en…"
     }
   ],
-  "contentHash": "38ed63d2"
+  "contentHash": "824f40b7"
 }
